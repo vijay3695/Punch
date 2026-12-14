@@ -1,34 +1,33 @@
 # Creator discovery — 14 December 2026
 
-Working creator lead register. News publishers are excluded. Unknown or conflicting material stays out of the public calendar.
+Working creator register for Punch Days. News publishers are excluded. Unknown or conflicting material stays out of the public calendar.
 
-## Newly added creator channels
+## Newly researched creators
 
-| Creator | Videos | Findings |
+| Creator | Video evidence | Findings |
 |---|---|---|
-| 青空aozora | [Feb 27 video](https://www.youtube.com/watch?v=EIhl43XC6nM) | Description explicitly states filming date 2026-02-27 and identifies Punch at Ichikawa City Zoo. Canonical channel URL still to confirm. |
-| HIRO@sea | [Channel](https://www.youtube.com/channel/UCBBZSH7mZvYhHJmnxQNuYFA) · [Feb 27 video](https://www.youtube.com/watch?v=t4VguKegkdI) | Explicit filming date 2026-02-27; creator says footage is original self-shot material. |
-| サラクール探検千旅チャンネル / ちたびチャンネル | [March 15 video A](https://www.youtube.com/watch?v=Ph8cQgxWmZU) · [March 15 video B](https://www.youtube.com/watch?v=JkmSWQJXuoU) | Two separate videos explicitly identify filming date 2026-03-15. One was uploaded March 14 and is filed under March 15. Channel description says travel/exploration and a visit to Punch. |
-| へんないきものチャンネル | [Video](https://www.youtube.com/watch?v=oawFnGSDESw) | Animal-focused commentary/education video about Punch; publication date used as labelled fallback. |
-| るいちゃんねる🍼 | [Video](https://www.youtube.com/watch?v=YqjJNT88sk0) | Punch-related Short; publication date used as labelled fallback because indexed description gives no filming date. |
+| 青空aozora | [Feb 27](https://www.youtube.com/watch?v=EIhl43XC6nM) | Description explicitly states filming date 2026-02-27. |
+| HIRO@sea | [Channel](https://www.youtube.com/channel/UCBBZSH7mZvYhHJmnxQNuYFA) · [Feb 27](https://www.youtube.com/watch?v=t4VguKegkdI) | Original self-shot footage; explicit filming date. |
+| サラクール探検千旅チャンネル / ちたびチャンネル | [March 15 A](https://www.youtube.com/watch?v=Ph8cQgxWmZU) · [March 15 B](https://www.youtube.com/watch?v=JkmSWQJXuoU) | Two videos explicitly filmed March 15; one was uploaded March 14 and is filed on filming date. |
+| へんないきものチャンネル | [Video](https://www.youtube.com/watch?v=oawFnGSDESw) | Animal-focused commentary about Punch; upload date used as labelled fallback. |
+| るいちゃんねる🍼 | [Short](https://www.youtube.com/watch?v=YqjJNT88sk0) | Punch-related Short; upload date used as labelled fallback. |
+| ABC movies | [Channel](https://www.youtube.com/channel/UCVuYWcbLhb40qNTPsfIiGiQ) | Personal animal-footage channel with a baby-monkey sub-channel; not a news publisher. Multiple additional June–December videos added. |
+| Panchi & Animals JP | [June 28](https://www.youtube.com/watch?v=aDNpSKzF9NY) · [May 24](https://www.youtube.com/watch?v=v7CWCSDrAgI) · [June 2](https://www.youtube.com/watch?v=nXx8oo0YyuQ) · [July 22](https://www.youtube.com/watch?v=pBGVE-6OMSA) | Four videos approved. June 28 and July 22 descriptions state filming dates; May 24 is in the title; June 2 uses upload-date fallback. Channel describes Japanese animal videos, not news. |
+| パンチくんの成長日記 (Punch's Growth Diary) | [Channel](https://www.youtube.com/channel/UCf77DCDDPdj4dNibziWKHHQ) · [July 11 Short](https://www.youtube.com/watch?v=lr4hXRYtKbc) · [July 8 Short](https://www.youtube.com/watch?v=CtitEbjGjHY) | Dedicated Punch growth diary. Two previously missing Shorts added; other reviewed July 7–12 entries were already indexed. |
 
-## Additional leads requiring review
+## Additional leads held for review
 
 | Creator / source | Lead | Reason held |
 |---|---|---|
-| ABC movies | [Feb 21 & 23 video](https://www.youtube.com/watch?v=j6D9S0pThVQ) | One video spans two stated filming dates; it is left unclassified rather than arbitrarily assigned to one calendar day. Channel classification remains pending. |
-| Panchi & Animals JP | [Video](https://www.youtube.com/watch?v=GleiY9LcHaA) | Punch is the subject, but precise filming date and channel provenance are not established. Check original footage versus compilation/re-upload. |
-| Travel japan 1m | [Channel video index](https://digitalcreators.jp/channel/ja/UCnwUec4-DeFiU43Onub6r9Q/videos/) | Hindi-language animal channel with Punch-related Shorts. Review provenance and reused footage before inclusion. |
-| Japan Animal Sanpo | [May 29 video](https://www.youtube.com/watch?v=8o_jhoCFWx4) | Description claims filming in early April 2025, before Punch's July 26, 2025 birth. Resolve chronology/subject conflict. |
+| ABC movies | [Feb 21 & 23](https://www.youtube.com/watch?v=j6D9S0pThVQ) | One video spans two filming dates; left unclassified rather than arbitrarily assigned to one day. |
+| Travel japan 1m | [Channel index](https://digitalcreators.jp/channel/ja/UCnwUec4-DeFiU43Onub6r9Q/videos/) | Punch-related Shorts found; review original footage versus reused material before inclusion. |
+| Japan Animal Sanpo | [Video](https://www.youtube.com/watch?v=8o_jhoCFWx4) | Description claims filming in early April 2025, before Punch's July 26, 2025 birth. Resolve the chronology/subject conflict. |
 
-## Research targets
-- Search Japanese terms for Punch-kun, filming date, Ichikawa City Zoo, Ganbare Punch, and Oran Mama, month by month.
-- Search each creator's Videos and Shorts tabs separately.
-- Check descriptions for filming dates even when upload is one day later.
-- Check channel About pages and upload history before classifying individual creator, official zoo/city, news publisher, or unclear channel.
-- Keep multi-date videos in review unless the site can represent their full date span accurately.
-- Never infer filming dates from thumbnails, upload time, or nearby videos.
+## Research priorities
 
-## ABC movies — creator verification update
-
-The ABC movies channel was reviewed beyond its name. Its own indexed video descriptions refer viewers to a dedicated baby-monkey sub-channel and state that its animal videos are not monetized; its catalogue is animal footage rather than current-affairs reporting. It is therefore classified as an individual animal-footage creator, not a news publisher. Four previously held September records have been approved, and two additional videos were added: [February 25](https://www.youtube.com/watch?v=dqMBZHizY_w) (filmed Feb 25, uploaded Feb 26) and [February 27](https://www.youtube.com/watch?v=BSWKU3E14Sw). The February 21 & 23 compilation remains unclassified because its single video spans two filming dates.
+- Search Japanese terms for Punch-kun, filming date, Ichikawa City Zoo, Ganbare Punch, and Oran Mama month by month.
+- Search creator Videos and Shorts tabs separately.
+- Prefer filming dates in titles/descriptions over upload dates.
+- Preserve title/description conflicts for manual review.
+- Keep multi-date videos unclassified unless the archive can represent the full date span accurately.
+- Never infer filming dates from thumbnails, upload times, or nearby videos.
