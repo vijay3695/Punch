@@ -1,4 +1,4 @@
-# Creator discovery — 14 December 2026
+# Creator discovery — 15 December 2026
 
 Working creator register for Punch Days. News publishers are excluded. Unknown or conflicting material stays out of the public calendar.
 
