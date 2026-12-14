@@ -99,7 +99,7 @@ def main() -> int:
                 if not video_id or video_id in seen:
                     continue
                 seen.add(video_id)
-                watch_url = entry.get("url") or f"https://www.youtube.com/watch?v={video_id}"
+                watch_url = f"https://www.youtube.com/watch?v={video_id}"
                 try:
                     detail = run_ytdlp([
                         "--dump-single-json", "--skip-download", "--no-warnings",
