@@ -17,6 +17,7 @@ Working creator register for Punch Days. News publishers are excluded. Unknown o
 
 | ゆるっとらべるちゃんねる | [Channel](https://www.youtube.com/channel/UC6RdvUW87A5L2RXxNss7Gig) · [September 18](https://www.youtube.com/watch?v=VmXGWKzY8ew) | New individual creator. Channel About explicitly says it shares Punch-kun's daily life and growth alongside travel vlogs. One video added using upload-date fallback because no filming date is stated in its indexed description. |
 | ぴよZOO | [Channel](https://www.youtube.com/@piyozoo6) · [June 15](https://www.youtube.com/watch?v=VqN1BA-OF6Q) · [July 16](https://www.youtube.com/watch?v=tqDCFJEP214) | New individual zoo-visit creator. Profile describes a zoo-visit photo/video diary and points to longer YouTube uploads. Both video descriptions explicitly state filming dates; both added. |
+| なみあのチャンネル | [Channel](https://www.youtube.com/channel/UCKz_2nmef4RmVqgPd8HGLsw) · [June 15](https://www.youtube.com/watch?v=f4NWkuqMy_8) · [August 30](https://www.youtube.com/watch?v=dxHz5qTrkRM) | New dedicated Punch growth channel. Channel About describes following Punch's growth; both video descriptions explicitly state filming dates. Two videos added. |
 
 ## Additional leads held for review
 
