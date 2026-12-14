@@ -28,3 +28,7 @@ Working creator lead register. News publishers are excluded. Unknown or conflict
 - Check channel About pages and upload history before classifying individual creator, official zoo/city, news publisher, or unclear channel.
 - Keep multi-date videos in review unless the site can represent their full date span accurately.
 - Never infer filming dates from thumbnails, upload time, or nearby videos.
+
+## ABC movies — creator verification update
+
+The ABC movies channel was reviewed beyond its name. Its own indexed video descriptions refer viewers to a dedicated baby-monkey sub-channel and state that its animal videos are not monetized; its catalogue is animal footage rather than current-affairs reporting. It is therefore classified as an individual animal-footage creator, not a news publisher. Four previously held September records have been approved, and two additional videos were added: [February 25](https://www.youtube.com/watch?v=dqMBZHizY_w) (filmed Feb 25, uploaded Feb 26) and [February 27](https://www.youtube.com/watch?v=BSWKU3E14Sw). The February 21 & 23 compilation remains unclassified because its single video spans two filming dates.
