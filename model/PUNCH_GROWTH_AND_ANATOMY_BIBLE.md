@@ -234,3 +234,26 @@ A stage is ready for review only when:
 - [ ] Uncertain details are documented rather than silently invented.
 
 **Final instruction to all agents:** Punch must be represented as the individual seen in the source material, across his real development from tiny infancy through 16 months. Accuracy, tenderness, and honesty are more important than spectacle.
+
+
+## Additional community photo archive — required research source
+
+The project owner supplied this additional reference collection:
+
+- **Thank You, Punch:** https://thankyou-punch.pages.dev/?lang=en
+- The site was described by its creator as a community collection where visitors can submit up to four favourite Punch photographs and browse the submitted photographs. A public announcement describes a capacity of up to 40,000 photos.
+- Treat it as a valuable supplementary visual archive, not as an automatically verified official chronology.
+
+### How research agents must use it
+
+1. Review the gallery for additional views missing from the repository: earliest tiny-infant appearance, intermediate growth, facial close-ups, side/rear views, hands/feet, tail, plush interactions, and distinctive poses.
+2. For each useful image, record the exact page/image URL or a stable source identifier, access date, visible subject, angle, pose, lighting, and which anatomical regions it helps inspect.
+3. Do not assume that a community caption, upload order, or gallery position proves the photograph's capture date or Punch's age. Seek original post dates and corroborating sources where possible.
+4. Mark identity confidence. Exclude uncertain group subjects from Punch-specific anatomy measurements unless identity can be independently established.
+5. Compare candidate images against the repository's existing references to detect duplicates, alternate crops, and contradictory visual evidence.
+6. Use the archive to discover references and build a research index. Do not download, redistribute, or add community photographs to this repository or the website without checking the source's usage terms and obtaining any required permission/consent.
+7. Keep this archive separate from official zoo/source material and from owner-supplied original references. Record provenance for every image.
+
+### Access/review status
+
+The URL has been identified as an important community photo archive, but the gallery's individual images have **not yet been inspected or catalogued in this repository**. Do not tell downstream agents that its images have already been reviewed. The next research pass should inspect the live gallery and create a dated, provenance-aware index before using its images for growth-stage decisions.
