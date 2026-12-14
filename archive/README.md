@@ -2,7 +2,7 @@
 
 ## Archive coverage
 
-**July 1, 2025 through December 11, 2026 (inclusive).**
+**July 26, 2025 through December 11, 2026 (inclusive).**
 
 This is the corrected project-wide date range. The calendar must contain every date in this interval, including dates with no indexed videos.
 
@@ -27,13 +27,13 @@ The CSV field `archive_date` is the date used to place the link on the calendar.
 
 ## Current dataset status
 
-`PUNCH_DAYS_VIDEO_INDEX.csv` is an **initial research batch**, not a complete archive. Its existing entries are mainly from 2026 and must not be mistaken for full coverage of the July 2025–December 11, 2026 interval.
+`PUNCH_DAYS_VIDEO_INDEX.csv` is an **initial research batch**, not a complete archive. Its existing entries are mainly from 2026 and must not be mistaken for full coverage of the July 26, 2025–December 11, 2026 interval.
 
-Research must continue month by month, including early infancy footage from July 2025 onward. Search results and third-party channel indexes are discovery aids; confirm the video title, description and publication date against the YouTube video or a reliable indexed copy before marking a record verified.
+Research must continue month by month, including early infancy footage from July 26, 2025 onward. Search results and third-party channel indexes are discovery aids; confirm the video title, description and publication date against the YouTube video or a reliable indexed copy before marking a record verified.
 
 ## Required final checks
 
-- Check every month from July 2025 through December 2026.
+- Check every month from July 26, 2025 through December 11, 2026.
 - Ensure the final month stops at December 11, 2026.
 - Deduplicate by YouTube video ID.
 - Keep every date in the calendar even when it has zero videos.
