@@ -31,6 +31,8 @@ The CSV field `archive_date` is the date used to place the link on the calendar.
 
 Research must continue month by month, including early infancy footage from July 26, 2025 onward. Search results and third-party channel indexes are discovery aids; confirm the video title, description and publication date against the YouTube video or a reliable indexed copy before marking a record verified.
 
+Latest update (2026-12-14): the index contains 25 candidate records. 18 are currently approved for the public calendar; 7 remain hidden for channel/date review. Five additional HIRO@sea videos from November 10–13, 2026 were added after confirming their filming dates in descriptions and checking their view counts on Yutura. HIRO@sea is classified as an individual wildlife videographer/creator based on its channel description and its statement that the Punch footage is original self-shot material. View counts retain their individual check dates.
+
 ## Required final checks
 
 - Check every month from July 26, 2025 through December 11, 2026.
