@@ -38,3 +38,33 @@ Research must continue month by month, including early infancy footage from July
 - Deduplicate by YouTube video ID.
 - Keep every date in the calendar even when it has zero videos.
 - Count records by month and date, and report unclassified/conflicting records separately.
+
+## Multiple videos on one date
+
+A date can contain any number of eligible videos. Do not limit a date to one video.
+
+For each date, present videos grouped by creator/channel. Within each creator group, sort by view count from highest to lowest. Preserve the view count and the date/time it was checked because YouTube view counts change. If view counts are unavailable, mark them as unavailable and place those entries after entries with known counts; never invent a count.
+
+Recommended display order:
+1. Date heading.
+2. Creator/channel name.
+3. Videos from that creator sorted by views (descending).
+4. Each entry shows original title, YouTube link, views checked, upload date, and filming-date evidence.
+
+## Channel eligibility and news exclusion
+
+Exclude news channels and news-media publishers from the memorial archive, even when they publish footage featuring Punch. This includes television news networks, newspaper/news websites, wire services, and channels whose primary purpose is reporting news/current affairs.
+
+Prefer original footage creators, zoo/official sources, and individual photographers or videographers. Do not classify a channel from its name alone. Check its About page, channel description, and the nature of its uploads. If the channel type is unclear, mark it `channel-review` and keep it out of the public-ready list until reviewed.
+
+Keep an internal exclusion log with channel name, channel URL, reason for exclusion, and review evidence. Do not silently delete evidence of a rejected candidate.
+
+## Additional data fields
+
+Track at least:
+- `creator` — channel/creator display name.
+- `creator_url` — channel URL.
+- `views_count` — observed YouTube view count.
+- `views_checked_at` — date the view count was checked.
+- `channel_type` — individual creator, zoo/official, news/media, or unknown.
+- `eligibility_status` — included, excluded-news, or channel-review.
