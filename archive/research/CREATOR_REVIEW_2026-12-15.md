@@ -163,3 +163,23 @@
 
 ## Punch icon asset
 - User selected the uploaded Punch portrait for the website identity. Added a small circular WebP derivative at `assets/punch-icon.webp` for the navigation icon, browser favicon and archive loading indicator. The full-resolution source remains the user-uploaded image; the compact derivative is optimized for interface use.
+
+## Fast follow-up verification — 2026-12-15 evening
+
+### Kae / kae_koushiki — stronger source confirmation
+- Kae is a recurring Punch videographer, not merely a fan account. A public creator profile describes Kae as Punch's uncle and says he visits weekly; a separate community media post explicitly credits a regular videographer as `YT: kae_koushiki`. Treat this as strong attribution evidence, while keeping the canonical YouTube channel URL unresolved.
+- Publicly indexed Kae posts include `UPDATE on Punch the monkey` (Instagram post dated 2026-02-23) and `Punch Today | March 15, 2026` (creator profile's top-performing video listing). These are titles/metadata leads; neither source exposes a verifiable YouTube video ID in this research pass. Do not turn them into CSV entries yet.
+- Additional Kae Instagram post dated 2026-11-23 describes Punch bringing younger monkeys closer and becoming a source of comfort. This is a creator-post date, not proof of the footage filming date.
+- Research sources: https://www.modash.io/find-influencers/tiktok/japan/funabashi ; https://imginn.com/p/DVGlMaCEWtT/ ; https://imginn.com/p/DgFIpcOtFwH/ ; https://www.teapaw.org/ticagg
+- Next: resolve the YouTube channel by following the exact `YT: kae_koushiki` credit and the original video link on the creator's Instagram/TikTok posts. Once identified, enumerate every Punch upload, including long-form recordings; inspect titles, full descriptions, upload date, thumbnail date and filming-date evidence.
+
+### Cheeky Punch — direct video still awaiting metadata
+- User-provided starting video: https://www.youtube.com/watch?v=rGE2ybb2pBQ (video ID `rGE2ybb2pBQ`). Direct YouTube page and exact-ID search were not readable by the available public research interface on 2026-12-15.
+- Keep the user-supplied video as an explicit discovery anchor in the creator directory. Do not infer the channel name, title, date, duration, or filming date from the URL alone.
+- Search terms expanded to include `Punch`, `Punch-kun`, `Punchkun`, `パンチくん`, `パンチ君`, `#punch`, `#PunchKun`, `#がんばれパンチ`, and `市川市動植物園`, as well as the video ID. Exact channel enumeration remains blocked until its creator identity is resolved.
+
+### Additional indexed discovery leads
+- HIRO@sea video https://www.youtube.com/watch?v=tkrMSi2OPxc: description explicitly says filmed 2026-03-17; published 2026-04-01. Check the CSV for this ID before adding to avoid duplicates. Description states the uploader and partner filmed the videos themselves.
+- HIRO@sea video https://www.youtube.com/watch?v=utRVOj7NW78: Yutura indexed it as a Short published 2026-12-09 and its description says filmed in November 2026 only. No exact day is given, so do not assign it to a calendar day.
+- ZOO GUIDE video https://www.youtube.com/watch?v=IjAgLOnEu5Y: long-form (chapters run to about 17 minutes), published 2026-04-19. Description says it is a record of Punch's growth and links to other videos, but this pass does not establish that the channel filmed the footage. Use it as a discovery/related-video lead only; trace footage credits to original creators before inclusion.
+- Exclude media/news channels and commentary/compilation channels from the original-footage archive. Their links can still reveal original uploader credits.
