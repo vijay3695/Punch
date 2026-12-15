@@ -154,3 +154,12 @@
 - For each channel, enumerate Videos, Shorts, Live and relevant playlists; search title/description text for Punch, Punch-kun, Punchkun, パンチくん, パンチ君, #punch, #がんばれパンチ, and 市川市動植物園.
 - Inspect full descriptions, upload date, explicit filming date, thumbnail date text, original uploader/provenance, duplicate IDs and cross-posts. Preserve the original Japanese title.
 - Do not claim a creator is fully reviewed until all relevant catalogue entries have been checked. Keep creator-level status separate from individual-video verification.
+## Kae / kae_koushiki — creator lead added (2026-12-15)
+- Creator identity: Kae, social handle `@kae_koushiki`; Instagram profile: https://www.instagram.com/kae_koushiki/ .
+- A creator profile describes Kae as Punch's uncle and says he visits Punch weekly; Modash lists the creator's social account with 46.5K followers and examples of Punch videos including `UPDATE on Punch the monkey` and `Punch Today | March 15, 2026`. This corroborates a recurring Punch videographer, but the Modash profile is categorized as TikTok, not proof of a canonical YouTube channel URL. https://www.modash.io/find-influencers/tiktok/japan/funabashi
+- Community posts explicitly credit Kae as a regular videographer and attribute video source as `YT: kae_koushiki`; an Instagram post dated February 23, 2026 is titled `UPDATE on Punch the monkey`, and another dated November 23, 2026 describes a full-circle moment. These are discovery leads, not enough to infer exact filming dates for archive entries. https://www.teapaw.org/ticagg
+- Add Kae as a separate creator lead; do not merge with HinaLeyi or other visitor creators. Search the full catalogue using `kae_koushiki`, `Punch`, `Punch-kun`, `パンチ君`, `パンチくん`, and hashtags. Enumerate all long and short videos and trace each source to its original upload.
+- YouTube canonical channel URL, channel ID, complete video IDs, video publication dates, filming dates and thumbnail date checks remain pending. Do not add individual CSV rows until exact YouTube video IDs and date evidence are verified.
+
+## Punch icon asset
+- User selected the uploaded Punch portrait for the website identity. Added a small circular WebP derivative at `assets/punch-icon.webp` for the navigation icon, browser favicon and archive loading indicator. The full-resolution source remains the user-uploaded image; the compact derivative is optimized for interface use.
