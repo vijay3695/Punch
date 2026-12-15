@@ -398,3 +398,8 @@ A date range or creator is only considered checked when:
 - A coverage report states exactly what was and was not checked.
 
 **The goal is a genuinely comprehensive archive. Thorough searching is required; invented completeness is not.**
+
+
+### Thumbnail date check (required)
+
+For every candidate, inspect the actual current YouTube thumbnail image as well as the title and full description. Look for printed filming dates, dates in corner labels, multi-day ranges, and date overlays that may not appear in the title. Record the exact visible date text and the video ID in the review notes. A thumbnail date is secondary evidence: compare it with the title, description, creator confirmation, and publication date; do not silently let a thumbnail override stronger contradictory evidence. If the thumbnail image cannot be retrieved or read clearly, mark thumbnail review as pending and do not claim it was checked. Never infer a date from the image's visual scene alone.
