@@ -186,16 +186,20 @@ For every candidate video, inspect:
 9. **Duplicate check**: search the video ID in the CSV before adding it.
 10. **Enclosure boundary**: if the claimed footage date is after December 8, 2026, check whether it is old footage, indoor/backstage footage, a retrospective, or an incorrect title/date. Do not silently assign it as a new enclosure visit.
 
-### Date evidence hierarchy
+### Date evidence and ambiguity rules
 
-Use this order:
+Do not treat this as a simple title-first ranking. Assess the source and wording together:
 
-1. Exact filming date in the title.
-2. Exact filming date in the description.
-3. Creator's own post or direct confirmation that identifies the specific video and recording date.
-4. YouTube publication date as a fallback, explicitly recorded as `upload-date`.
+1. A creator's direct confirmation, or a contemporaneous post that explicitly identifies the specific video/footage and filming date.
+2. An explicit filming-date statement in the full description.
+3. An unambiguous title that clearly labels the recording date (not merely an episode number, event date, re-edit label, compilation range, or publication date).
+4. YouTube publication date only as a fallback, explicitly recorded as `upload-date`.
 
-If title and description conflict, preserve both claims in `evidence` and hold for review. Do not automatically trust the title when the description contradicts it. The hierarchy is a default only when evidence is consistent; a direct conflict always requires review.
+An explicit date in a title can be valid evidence, but **a date-shaped string alone is not proof of filming date**. Inspect the complete title and description and check for labels such as `再編集` (re-edited), `再投稿` (reposted), `総集編` (compilation), episode/series numbers, multiple dates, and later publication dates. “Re-edited” does not mean “re-uploaded”, and neither label alone proves when the underlying footage was recorded.
+
+If title and description conflict, or if the title could be an episode label or a re-edit of older footage, preserve the competing claims in `evidence` and hold for review until corroborated. Do not automatically prefer the title or description when the sources disagree. A contemporaneous third-party post can corroborate a date only when it clearly connects that date to the specific creator/video/footage; record its URL and the exact wording.
+
+For ambiguous short dates such as `2/13`, establish the year and meaning independently. Do not infer the year from the upload date alone. If the evidence cannot distinguish a filming date from an episode/date label, leave `archive_date` blank and mark the record for review.
 
 If the title says “today” or “yesterday”, resolve it only if the publication date/time and local time context make the meaning unambiguous. Otherwise leave it unclassified.
 
@@ -235,7 +239,7 @@ The current CSV header is:
 archive_date,date_basis,upload_date,title,video_url,channel,evidence,review_status,creator_url,views_count,views_checked_at,channel_type,eligibility_status
 ```
 
-Use exactly these 13 columns, in this order. Do not rename, reorder, or add columns without updating the website parser and archive documentation in the same change.
+Use exactly these 13 columns, in this order. Do not rename, reorder, or add columns without updating the website parser and archive documentation in the same change. The live index contains 313 unique video IDs in the 2026-12-15 snapshot; use the generated reports and archive README for current counts rather than copying this number elsewhere.
 
 | Column | Required handling |
 |---|---|
