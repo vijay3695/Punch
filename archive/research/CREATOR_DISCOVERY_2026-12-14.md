@@ -58,3 +58,23 @@ The archive uses **8 December 2026 as the last confirmed enclosure day**. Public
 | Other approved creators | No post-8 December enclosure recording with a verified filming date was found in the current indexed batch. | Continue checking channel Videos and Shorts tabs; absence from this batch is not proof that no further upload exists. |
 
 The zoo's 9 December public update is the key date check: it states that Punch spent that day indoors from opening. Therefore, a video uploaded on 9 December may still belong to 8 December or earlier, but it must not be assigned to 9 December without independent filming evidence. The two unresolved zoo at home records are tracked with the status last-enclosure-day-review in the CSV.
+
+
+## December 8 enclosure-boundary audit — 15 December 2026
+
+The user confirms that **2026-12-08 was Punch-kun's final day in the enclosure**. Treat this as a hard evidence boundary. Videos uploaded on or after December 9 may still belong to December 8 when the title, description, or creator's own post explicitly identifies December 8 filming; upload date must remain separate.
+
+### Verified December 8 creator evidence
+
+- **ABC movies**: Existing YouTube entry [12/08 afternoon (1)](https://www.youtube.com/watch?v=SSDPfA3Q-Gg) is dated December 8 in its title and description. The creator's public social posts on December 11–12 explicitly state that the final footage they filmed was on the evening of December 8 and mention a separate close-up side-profile clip before snack time. These posts support the boundary, but the additional clip's YouTube URL/ID has not yet been confirmed. Do not create a guessed video record.
+- **おうちで動物園**: Five videos uploaded December 9 have titles explicitly stating December 8 footage and remain assigned to December 8: [54kDvCPNyZg](https://www.youtube.com/watch?v=54kDvCPNyZg), [LVFc5pBkqDE](https://www.youtube.com/watch?v=LVFc5pBkqDE), [NF7k-nNav80](https://www.youtube.com/watch?v=NF7k-nNav80), [6XuJLWFyDTI](https://www.youtube.com/watch?v=6XuJLWFyDTI), [Z-mT4WCv5vM](https://www.youtube.com/watch?v=Z-mT4WCv5vM). Three further uploads published December 8 have no separate filming date in the indexed descriptions; keep them labelled as upload-date fallbacks unless better evidence appears.
+- **gechu7**: Channel [@gechu7](https://www.youtube.com/@gechu7) is an individual zoo-visitor creator. Its current channel index exposes three regular videos labelled December 8 filming and multiple Shorts labelled December 8. The channel index does not expose stable video IDs in the available result, so these are discovery leads only and are not imported. Exact IDs, descriptions and duplicate checks are still required.
+- **パンチくんChannel**: A search result surfaced a December 8-dated title published December 7, which is a publication-before-stated-date conflict and the channel's original-footage status is unknown. Keep excluded pending channel and source-footage verification.
+
+### Date-boundary corrections
+
+Two **zoo at home** entries were previously assigned to December 9 because their titles say 2026年12月9日: [AdybfblwwEk](https://www.youtube.com/watch?v=AdybfblwwEk) and [TRWlISBSATQ](https://www.youtube.com/watch?v=TRWlISBSATQ). Since December 8 is the confirmed final enclosure day, these cannot be accepted as December 9 enclosure footage. They have been moved out of the public calendar and marked `date-boundary-review` until the creator/date meaning is clarified. No automatic reassignment to December 8 was made.
+
+### Audit limitation
+
+This is a focused audit of the latest indexed creator uploads and December 8 evidence, not yet a complete item-by-item verification of every upload across all 21 channel names in the main CSV. Older and sparse entries still need a fresh Videos + Shorts sweep and original-footage check. Do not describe all creators as fully verified until that sweep is complete.
