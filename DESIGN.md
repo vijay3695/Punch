@@ -3,6 +3,14 @@
 ## Product
 Punch Days is a public, evidence-led visual archive of Punch-kun's recorded life and the people who filmed and shared moments. It is not a SaaS dashboard, a news portal, or a generic fan landing page.
 
+## Design Read
+- **Identity:** a visitor-built natural-history record of Punch-kun, combining dated footage, keeper records, and community photographs.
+- **Personality:** observant, affectionate, calm, documentary rather than promotional.
+- **ENERGY:** 2/5. Quiet confidence; real photographs carry the emotional weight.
+- **RHYTHM:** 3/5. The early-life story, archive controls, calendar, and video feed each need a distinct composition because they serve different reading tasks.
+- **MOTION:** 1/5. Motion is limited to useful hover feedback and smooth navigation; reduced-motion preferences are respected.
+- **Identity motif:** a restrained field-note treatment for dates and source details, paired with an editorial serif for story headings. The calendar remains the central navigation device.
+
 ## Design thesis
 **A quiet, human-edited natural-history archive.** The interface should feel closer to a small museum's photographic journal or a carefully typeset field notebook than a template-driven startup website.
 
