@@ -89,3 +89,11 @@
 - **Already indexed — 2026-02-25:** https://www.youtube.com/watch?v=dqMBZHizY_w — title and description both identify 2026-02-25 afternoon; published 2026-02-26.
 - Thumbnail review is still open: the available indexed pages exposed titles/descriptions and publication dates, but did not expose a reliably inspectable copy of each YouTube thumbnail. No thumbnail date has been claimed as checked. Revisit thumbnails before closing this creator's backward pass.
 - This is a partial backward pass, not a complete ABC movies channel audit. Continue into older uploads, Shorts, and Live, and follow related-video leads.
+
+
+## HIRO@sea — oldest indexed Punch upload reviewed
+- Channel: https://www.youtube.com/channel/UCBBZSH7mZvYhHJmnxQNuYFA
+- The oldest Punch item currently indexed for this creator is https://www.youtube.com/watch?v=t4VguKegkdI.
+- Title ends with `2026年2月27日`; full description explicitly says `2026年2月27日撮影` (filmed February 27, 2026); YouTube publication date is also 2026-02-27. The archive date is correctly 2026-02-27; no upload/filming-date conflict.
+- Backward searches for February 22–26 and earlier February date variants did not surface an older HIRO@sea Punch upload in this pass. This is not proof the channel has no older footage; full Videos/Shorts/Live enumeration remains open.
+- Thumbnail date remains unchecked because the thumbnail image could not be retrieved in a form that could be read reliably. Do not close the thumbnail part of this creator review yet.
