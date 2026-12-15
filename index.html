@@ -33,7 +33,7 @@ h1 em{font-style:normal;color:#d6e3cb}
 .btn{height:43px;padding:0 17px;border-radius:12px;border:1px solid #ffffff32;background:#ffffff0c;color:#fff;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;font-size:11px;font-weight:650;cursor:pointer;transition:transform .18s,background .18s}
 .btn:hover{transform:translateY(-2px);background:#ffffff19}.btn.primary{background:#e6eddf;color:#18382d;border-color:#d7e2d2}
 .hero-visual{height:320px;position:relative;border-radius:25px;overflow:hidden;background:#294638;box-shadow:0 22px 54px rgba(7,20,13,.35)}
-.hero-visual:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#0e2119d9 0%,transparent 60%),url("https://i.ytimg.com/vi/t4VguKegkdI/maxresdefault.jpg") center 35%/cover no-repeat;transform:scale(1.01)}
+.hero-visual:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#0e2119d9 0%,transparent 60%),url("https://i.ytimg.com/vi/T32QoCtzmds/maxresdefault.jpg") center 35%/cover no-repeat;transform:scale(1.01)}
 .hero-visual:after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 0 1px #ffffff22;border-radius:25px}
 .visual-label{position:absolute;left:24px;bottom:21px;z-index:1}
 .visual-label small{font-size:9px;letter-spacing:2px;text-transform:uppercase;color:#d5dfd1}
@@ -150,14 +150,14 @@ footer{background:#edf0e8;color:#68776a;padding:27px 34px;font-size:10px}
 <body>
 <header class="top" id="top">
 <nav class="nav" aria-label="Main navigation">
-<a class="brand" href="#top"><span class="logo">🐒</span><span><span class="brand-name">Punch Days</span><span class="brand-tag">A little day, a lasting memory</span></span></a>
+<a class="brand" href="#top"><span class="logo" aria-hidden="true">P.</span><span><span class="brand-name">Punch Days</span><span class="brand-tag">A little day, a lasting memory</span></span></a>
 <div class="navlinks"><a href="#archive">Explore archive</a><a href="#calendar">Calendar</a><a href="#about">About</a></div>
 </nav>
 <section class="hero">
 <div>
 <div class="eyebrow">A collection of little moments</div>
-<h1>Every little<br><em>moment matters.</em></h1>
-<p class="hero-copy">A day-by-day collection of Punch-kun videos, gathered from the people who visited, watched, and shared these moments. Choose a day, find a creator, and revisit a little moment.</p>
+<h1>Punch, day<br><em>by day.</em></h1>
+<p class="hero-copy">A growing record of Punch-kun, from the first days in the keepers’ care to the videos shared by visitors around the world. Browse by the day the footage was made—not just the day it was uploaded.</p>
 <div class="hero-actions"><a class="btn primary" href="#archive">Explore the archive ↓</a><a class="btn" href="https://www.youtube.com/watch?v=ihGpTpAsOxk" target="_blank" rel="noopener">Official 365-day film ↗</a><a class="btn" href="https://www.youtube.com/watch?v=T32QoCtzmds" target="_blank" rel="noopener">Keeper footage ↗</a><button class="btn" id="latestBtn" type="button">Latest day →</button></div>
 <div class="stats" aria-live="polite">
 <div class="stat"><strong id="statVideos">—</strong><span>Videos indexed</span></div>
@@ -178,6 +178,7 @@ footer{background:#edf0e8;color:#68776a;padding:27px 34px;font-size:10px}
 <a class="early-card" href="https://www.youtube.com/watch?v=T32QoCtzmds" target="_blank" rel="noopener"><div class="early-image"><img src="https://i.ytimg.com/vi/T32QoCtzmds/hqdefault.jpg" alt="Official keeper footage of baby Punch" loading="lazy"></div><h3>His first little days</h3><p>Keeper commentary with the first photograph, early walking practice, milk feeds and the plush companion.</p><span class="source">Ichikawa City · Published May 1, 2026</span></a>
 <a class="early-card" href="https://www.youtube.com/watch?v=A3UiBjwT6TA" target="_blank" rel="noopener"><div class="early-image"><img src="https://i.ytimg.com/vi/A3UiBjwT6TA/hqdefault.jpg" alt="Official Ichikawa City documentary about Punch" loading="lazy"></div><h3>Keepers tell his story</h3><p>An official documentary about Punch and the people who cared for him at the zoo.</p><span class="source">Ichikawa City · Published April 2026</span></a>
 <a class="early-card" href="https://www.youtube.com/watch?v=ihGpTpAsOxk" target="_blank" rel="noopener"><div class="early-image"><img src="https://i.ytimg.com/vi/ihGpTpAsOxk/hqdefault.jpg" alt="Official 365-day Punch growth retrospective" loading="lazy"></div><h3>A year, in little moments</h3><p>The official 365-day retrospective, bringing together footage from across his first year.</p><span class="source">Ichikawa City · Published September 1, 2026</span></a>
+<a class="early-card" href="https://www.youtube.com/watch?v=MayJw9Rct68" target="_blank" rel="noopener"><div class="early-image"><img src="https://i.ytimg.com/vi/MayJw9Rct68/hqdefault.jpg" alt="Punch at around seven months old in original footage by HIRO at sea" loading="lazy"></div><h3>At around seven months</h3><p>HIRO@sea looks back at original footage from when Punch was still a baby. The description identifies his age, but not an exact filming day.</p><span class="source">HIRO@sea · Published July 7, 2026</span></a>
 </div>
 </div>
 </section>
@@ -232,7 +233,7 @@ $('next').onclick=()=>{let d=new Date(view.getFullYear(),view.getMonth()+1,1);if
 $('monthSelect').onchange=e=>{let a=e.target.value.split('-').map(Number);view=new Date(a[0],a[1],1);renderCalendar()};
 $('search').oninput=e=>{q=e.target.value;pageSize=36;renderResults()};
 $('creatorFilter').onchange=e=>{creator=e.target.value;pageSize=36;renderResults()};
-async function init(){try{let r=await fetch('archive/PUNCH_DAYS_VIDEO_INDEX.csv?v=20261215-earlylife2');if(!r.ok)throw Error('Archive request failed');records=parseCSV(await r.text());let dates=approved().map(r=>r.archive_date).sort();if(dates.length){END=new Date(dates.at(-1)+'T12:00:00');$('rangeNote').textContent='Timeline begins July 26, 2025 · verified video uploads and dated footage are shown separately';}let names=[...new Set(approved().map(r=>r.channel))].sort();$('creatorFilter').innerHTML='<option value="">All creators</option>'+names.map(n=>'<option value="'+esc(n)+'">'+esc(n)+'</option>').join('');$('statVideos').textContent=approved().length.toLocaleString();$('statCreators').textContent=names.length.toLocaleString();let days=(END-START)/86400000+1;$('statDays').textContent=days.toLocaleString();let latest=dates.at(-1)||'2026-12-11';selected=new Date(latest+'T12:00:00');view=new Date(selected.getFullYear(),selected.getMonth(),1);render()}catch(e){$('results').innerHTML='<div class="empty"><div class="leaf">📚</div><strong>Archive could not load</strong>Please refresh the page to try again.</div>'}}
+async function init(){try{let r=await fetch('archive/PUNCH_DAYS_VIDEO_INDEX.csv?v=20261215-editorial3');if(!r.ok)throw Error('Archive request failed');records=parseCSV(await r.text());let dates=approved().map(r=>r.archive_date).sort();if(dates.length){END=new Date(dates.at(-1)+'T12:00:00');$('rangeNote').textContent='Timeline begins July 26, 2025 · verified video uploads and dated footage are shown separately';}let names=[...new Set(approved().map(r=>r.channel))].sort();$('creatorFilter').innerHTML='<option value="">All creators</option>'+names.map(n=>'<option value="'+esc(n)+'">'+esc(n)+'</option>').join('');$('statVideos').textContent=approved().length.toLocaleString();$('statCreators').textContent=names.length.toLocaleString();let days=(END-START)/86400000+1;$('statDays').textContent=days.toLocaleString();let latest=dates.at(-1)||'2026-12-11';selected=new Date(latest+'T12:00:00');view=new Date(selected.getFullYear(),selected.getMonth(),1);render()}catch(e){$('results').innerHTML='<div class="empty"><div class="leaf">📚</div><strong>Archive could not load</strong>Please refresh the page to try again.</div>'}}
 init();
 </script>
 </body>
