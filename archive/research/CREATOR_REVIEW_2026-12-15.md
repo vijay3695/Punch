@@ -78,3 +78,14 @@
 
 - Additional Go, Punch, go! upload added after a wider indexed search: 2026-07-26 — https://www.youtube.com/watch?v=Vsqt1Dsq5cg (“Happy B-Day Punch! Special Hug & Lunch with Keeper!”). Published on Punch's birthday; no exact separate filming timestamp is stated, so publication-date fallback is used.
 - Important correction to research status: the four earlier rows were a partial sample, not a complete channel inventory. Do not describe this creator's catalogue as fully reviewed. Continue enumerating the complete Videos, Shorts and Live tabs and backfill all eligible Punch uploads, including delayed uploads with older filming dates.
+
+
+## ABC movies — backward review started
+- Channel: https://www.youtube.com/channel/UCVuYWcbLhb40qNTPsfIiGiQ
+- Review order: started from the oldest currently indexed Punch footage, then searched earlier dated uploads.
+- **Added — 2026-02-17:** https://www.youtube.com/watch?v=Ig2IRpcyQYg — title and description both say `2026.02.17午後`; YouTube publication date is 2026-02-19. Indexed on filming date, not upload date.
+- **Held — 2026-02-21 and 2026-02-23:** https://www.youtube.com/watch?v=j6D9S0pThVQ — title and description identify both `2026.02.21&23`; published 2026-02-23. One video covers two filming dates, so it remains `multi-date-review` rather than being assigned to one day or duplicated.
+- **Already indexed — 2026-02-13:** two September re-edits (`Gktj9P8VOnc` and `Y16sOfQcW1E`) explicitly say `再編集` (re-edited) and `2/13` in their titles. Their September upload dates remain separate from the February 13 footage date. The descriptions repeat the titles and link to the baby-monkey sub-channel; they do not provide a separate filming-date statement.
+- **Already indexed — 2026-02-25:** https://www.youtube.com/watch?v=dqMBZHizY_w — title and description both identify 2026-02-25 afternoon; published 2026-02-26.
+- Thumbnail review is still open: the available indexed pages exposed titles/descriptions and publication dates, but did not expose a reliably inspectable copy of each YouTube thumbnail. No thumbnail date has been claimed as checked. Revisit thumbnails before closing this creator's backward pass.
+- This is a partial backward pass, not a complete ABC movies channel audit. Continue into older uploads, Shorts, and Live, and follow related-video leads.
