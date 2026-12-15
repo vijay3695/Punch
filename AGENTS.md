@@ -1,41 +1,65 @@
-# Agent instructions for Punch Days
+# Agent instructions — Punch Days
 
-## Anti-AI-slop quality gate
+## Mission and collaboration
 
-This repository includes the MIT-licensed `muris11/anti-ai-slop` Agent Skills suite under `.codex/skills/` (upstream v2.1.0). For any UI, UX, visual design, copy, or frontend code task:
+Punch Days is an ongoing, evidence-led archive and website. Work collaboratively with the project owner and other agents; this is **not a handover**. The current ChatGPT project lead remains an active researcher, implementer, reviewer, and coordinator. Do not describe another agent as the new owner or assume responsibility has been transferred.
 
-1. Read and apply `.codex/skills/antislop/SKILL.md` first.
-2. Load relevant focused skills: `antislop-ui`, `antislop-layout`, `antislop-layoutmobile`, `antislop-mobile`, `antislop-imagery`, `antislop-human`, `antislop-nav`, `antislop-authenticity`, and `antislop-designsystem`. Use `antislop-master` for a full audit.
-3. Read `DESIGN.md` before changing the website. It defines the product-specific visual direction; do not substitute a generic template.
-4. State whether the work is DURING-build or AFTER-audit internally and follow the skill's corresponding workflow. For this ongoing redesign, use DURING.
-5. Do not claim a skill was applied unless its instructions were actually read and used.
-6. Before delivery, run the skill's delivery gate and report concrete checks, failures, and remaining limitations. Do not invent test results or screenshot validation.
+Before starting, read `README.md`, `DESIGN.md`, `archive/README.md`, and the relevant section of `archive/research/VIDEO_DISCOVERY_AND_CSV_PROTOCOL.md`. The canonical dataset is `archive/PUNCH_DAYS_VIDEO_INDEX.csv`; all reports must derive from it.
 
-Project-specific requirements in this repository take precedence over generic skill suggestions where they preserve user intent or factual integrity.
+## Shared-work safety
 
-<!-- antislop:start -->
-## anti-ai-slop (upstream v2.1.0, MIT)
+- Work on a clearly scoped task. Tell the coordinator which files you intend to edit before editing them.
+- Do not have two agents edit the same file at the same time. Assign exclusive file ownership for the duration of a task.
+- Prefer a separate branch/PR for independent agent work. Do not push competing changes directly to `main`.
+- Before every edit, fetch the latest file and its current SHA. Never overwrite a newer version with a stale copy.
+- The primary CSV, daily reports, monthly report, and website data loader are coordinated files. Only the designated data integrator should merge changes to these files.
+- Research agents should return candidate records and evidence in a separate task note or clearly scoped file. Do not independently rewrite the main CSV or aggregate reports.
+- If another agent changes a file you need, stop and coordinate; do not force-push, revert, or silently overwrite.
+- Make small, reviewable commits with factual commit messages. Report commit hashes and exact changed paths.
 
-For every UI, UX, visual design, copy, or frontend code task, apply the core filter and read `DESIGN.md` first. The suite is vendored under `.codex/skills/`.
+## Research integrity
 
-Load relevant skill files:
-- Core filter: `.codex/skills/antislop/SKILL.md`
-- Full taxonomy and audit: `.codex/skills/antislop-master/SKILL.md`
-- UI / visual: `.codex/skills/antislop-ui/SKILL.md`
-- Layout / composition: `.codex/skills/antislop-layout/SKILL.md`
-- Mobile responsive: `.codex/skills/antislop-layoutmobile/SKILL.md`
-- Mobile / native: `.codex/skills/antislop-mobile/SKILL.md`
-- Imagery: `.codex/skills/antislop-imagery/SKILL.md`
-- Accessibility / contrast: `.codex/skills/antislop-human/SKILL.md`
-- Navigation / footer: `.codex/skills/antislop-nav/SKILL.md`
-- Authenticity / evidence: `.codex/skills/antislop-authenticity/SKILL.md`
-- Design tokens: `.codex/skills/antislop-designsystem/SKILL.md`
-- Copy: `.codex/skills/antislop-copywriting/SKILL.md`
-- Data displays: `.codex/skills/antislop-dashboard/SKILL.md`
-- Forms and states: `.codex/skills/antislop-forms/SKILL.md`
-- Motion: `.codex/skills/antislop-motion/SKILL.md`
-- Code comments: `.codex/skills/antislop-code/SKILL.md`
-- Load all focused skills: `.codex/skills/slop/SKILL.md`
+- Search in Japanese and English. Inspect the full title, full description, upload/publication date, thumbnail when accessible, channel identity, and the actual video subject.
+- Include Shorts, long-form videos, and relevant livestream recordings. Do not impose a duration cutoff; give longer original recordings appropriate prominence in presentation.
+- Prefer original visitor footage and official zoo/keeper material. Exclude news/media publishers and repost/compilation channels from the original-footage calendar, but use them as leads to locate credited original creators.
+- Never invent video IDs, titles, dates, creators, view counts, channel URLs, filming claims, or evidence.
+- Keep filming date and upload date separate. Do not assign a filming date from a title alone when it could be a re-edit, re-upload, compilation, episode label, or ambiguous date. `再編集` means re-edited, not re-uploaded. Corroborate ambiguous dates with source descriptions, creator statements, contemporaneous posts, or footage-specific evidence.
+- If evidence conflicts, mark for review. If a video spans multiple dates or only identifies a month, do not force it into one calendar day.
+- Never claim a thumbnail or description was inspected unless it was actually accessible and reviewed.
+- Do not download or re-host YouTube videos. Keep links to originals.
+- An empty date means no verified eligible video is currently indexed, not that nobody filmed.
 
-At the start of each design session, ask whether the user wants DURING mode (apply the filter while designing and coding) or AFTER mode (audit first, report findings, wait for approval before fixes). Do not start UI work until the mode is clear. Finish with the Delivery Gate. Do not claim visual/browser tests unless actually run. Preserve factual integrity and the project-specific requirements in `DESIGN.md`.
-<!-- antislop:end -->
+## CSV and report rules
+
+- Preserve the exact 13-column schema in `archive/PUNCH_DAYS_VIDEO_INDEX.csv`.
+- Use a quote-aware CSV parser. Never split CSV rows naively on commas.
+- One row per unique YouTube video ID. Check duplicates before import.
+- Keep `archive_date` as the calendar placement date and `upload_date` as the publication date.
+- Only `eligibility_status=included` records with a valid exact date appear publicly.
+- After a CSV change, the data integrator must regenerate `DAILY_COVERAGE_AUDIT.csv`, `DAILY_VIDEO_COUNTS_2025-07-26_to_2026-12-11.csv`, and `MONTHLY_VIDEO_COUNTS_2025-07_to_2026-12.csv` from the canonical CSV, preserve search-status notes, validate totals, and bump the cache key in `index.html`.
+- Read `archive/README.md` for the current snapshot and exact integrity checks. Do not hardcode counts in code or documentation when they can be computed from the CSV.
+
+## Website and design work
+
+- The ongoing visual workflow is **DURING mode**: apply the anti-AI-slop filter while designing and coding. Do not stop to ask the user to choose DURING or AFTER.
+- Read `DESIGN.md` before any UI/UX/frontend change.
+- Read `.codex/skills/antislop/SKILL.md` first, then load relevant focused skills from `.codex/skills/` (UI, layout, mobile, imagery, accessibility, navigation, authenticity, design system, copy). Use the master skill for a full audit.
+- Keep the product a quiet, human-edited natural-history archive, not a generic SaaS dashboard. Use real source-backed imagery only; preserve Japanese titles; prioritize mobile readability, calendar usability, accessibility, and honest empty/loading/error states.
+- Do not claim browser tests, responsive screenshots, accessibility audits, or visual checks unless actually performed. Report actual checks and limitations.
+
+## Tooling and operational constraints
+
+- Do not use GitHub Actions for builds, research, or validation unless the project owner explicitly confirms the quota is available. The project's Actions quota has been exhausted.
+- Do not introduce a dependency on paid services or require the owner to run CLI commands for routine work when the connected repository tools can do the job.
+- Keep the static GitHub Pages deployment model unless the owner explicitly changes it.
+- Do not add tracking, fake counters, fabricated testimonials, or unsupported claims.
+
+## Completion report
+
+For each task, report only:
+1. What changed (paths and commit SHA).
+2. What was verified (specific checks actually run).
+3. What remains unresolved (specific blockers).
+4. Next concrete task.
+
+Do not pad the report with generic process narration. Do not claim completion of a whole creator catalogue or archive period after a partial search.
