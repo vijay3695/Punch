@@ -42,3 +42,19 @@ Working creator register for Punch Days. News publishers are excluded. Unknown o
 - Preserve title/description conflicts for manual review.
 - Keep multi-date videos unclassified unless the archive can represent the full date span accurately.
 - Never infer filming dates from thumbnails, upload times, or nearby videos.
+
+
+## Final enclosure-day audit — 15 December 2026
+
+The archive uses **8 December 2026 as the last confirmed enclosure day**. Publication date is not treated as a filming date. New uploads after that day are checked for an explicit filming date, reused/previously recorded footage, indoor/back-area updates, retrospectives, and videos where Punch is not actually visible.
+
+| Creator | Late-upload check | Archive treatment |
+|---|---|---|
+| おうちで動物園 (zoo at home) | Five videos published 9 December have titles explicitly dated 8 December: [54kDvCPNyZg](https://www.youtube.com/watch?v=54kDvCPNyZg), [LVFc5pBkqDE](https://www.youtube.com/watch?v=LVFc5pBkqDE), [NF7k-nNav80](https://www.youtube.com/watch?v=NF7k-nNav80), [6XuJLWFyDTI](https://www.youtube.com/watch?v=6XuJLWFyDTI), [Z-mT4WCv5vM](https://www.youtube.com/watch?v=Z-mT4WCv5vM). Two other uploads carry a 9 December title date: [AdybfblwwEk](https://www.youtube.com/watch?v=AdybfblwwEk) and [TRWlISBSATQ](https://www.youtube.com/watch?v=TRWlISBSATQ). Their descriptions do not confirm filming date, while the zoo's 9 December notice says Punch was indoors from opening. | Keep the five explicit 8 December recordings on 8 December. The two 9 December-title videos are unclassified pending creator confirmation; do not show them as 9 December enclosure footage. |
+| HIRO@sea | 9–10 December uploads include health/status commentary; another 9 December upload says it was filmed in November but gives no exact day. | Treat commentary as upload-date material only where retained; leave the November clip unclassified until an exact filming day is found. These are not evidence of a new enclosure visit after 8 December. |
+| パンチくんの成長日記 (Punch's Growth Diary) | Latest indexed enclosure footage in the creator feed is explicitly dated 6 December. Later uploads are visit/commentary material and do not establish a new enclosure filming date. | No post-8 December enclosure recording added. |
+| 動物日和Animal Days | The 10 December upload describes the zoo on that date and explicitly says Punch was not in the enclosure; the footage is of the other animals and zoo. | Do not treat it as a Punch enclosure recording. |
+| Travel japan 1m | The feed contains uploads after 8 December, including later Shorts and retrospective material. The channel remains under creator/footage-origin review; upload dates alone do not establish filming dates. | Keep pending review; do not import as verified original enclosure footage. |
+| Other approved creators | No post-8 December enclosure recording with a verified filming date was found in the current indexed batch. | Continue checking channel Videos and Shorts tabs; absence from this batch is not proof that no further upload exists. |
+
+The zoo's 9 December public update is the key date check: it states that Punch spent that day indoors from opening. Therefore, a video uploaded on 9 December may still belong to 8 December or earlier, but it must not be assigned to 9 December without independent filming evidence. The two unresolved zoo at home records are tracked with the status last-enclosure-day-review in the CSV.
