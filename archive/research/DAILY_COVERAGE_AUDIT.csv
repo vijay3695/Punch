@@ -201,7 +201,7 @@ date,indexed_video_records,coverage_status,day_search_status
 2026-02-10,0,no-verified-video-indexed,not-audited
 2026-02-11,0,no-verified-video-indexed,not-audited
 2026-02-12,0,no-verified-video-indexed,not-audited
-2026-02-13,2,video-indexed,creator-review-partial;ABC-movies-reedit-title-identifies-filming-date
+2026-02-13,0,no-verified-video-indexed,creator-review-partial;ABC-movies-reedit-title-identifies-filming-date
 2026-02-14,0,no-verified-video-indexed,not-audited
 2026-02-15,0,no-verified-video-indexed,not-audited
 2026-02-16,0,no-verified-video-indexed,not-audited
@@ -429,8 +429,8 @@ date,indexed_video_records,coverage_status,day_search_status
 2026-09-26,0,no-verified-video-indexed,not-audited
 2026-09-27,0,no-verified-video-indexed,not-audited
 2026-09-28,0,no-verified-video-indexed,not-audited
-2026-09-29,0,no-verified-video-indexed,not-audited
-2026-09-30,0,no-verified-video-indexed,not-audited
+2026-09-29,1,video-indexed,not-audited
+2026-09-30,1,video-indexed,not-audited
 2026-10-01,0,no-verified-video-indexed,not-audited
 2026-10-02,0,no-verified-video-indexed,not-audited
 2026-10-03,0,no-verified-video-indexed,not-audited
