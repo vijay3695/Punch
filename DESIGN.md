@@ -22,7 +22,7 @@ Punch Days is a public, evidence-led visual archive of Punch-kun's recorded life
 - The earliest baby footage and the February 2026 viral period both matter. Never hide the early timeline merely because fewer indexed uploads are currently available.
 
 ## Visual language
-- Use a restrained botanical palette: deep ink-green for identity and navigation, warm paper for the reading surface, quiet leaf/sage accents for selection, and a small amount of warm ochre for date markers.
+- Use a Punch-kun-inspired warm palette: deep chestnut brown for identity and navigation, soft cream/ivory for the reading surface, muted cinnamon/russet for selection, and a small amount of warm peach for date markers. The colors should echo the real macaque’s warm brown coat and peach-toned face without turning the interface into a bright orange theme.
 - Maintain strong contrast. Muted text must still be readable on mobile.
 - Use a display serif selectively for editorial headings and a highly legible system sans for controls, metadata, and Japanese text.
 - Keep borders, shadows, radii, badges, and decorative icons restrained. Avoid stacking multiple decorative treatments on the same element.
