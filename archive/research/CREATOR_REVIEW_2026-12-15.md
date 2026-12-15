@@ -97,3 +97,11 @@
 - Title ends with `2026年2月27日`; full description explicitly says `2026年2月27日撮影` (filmed February 27, 2026); YouTube publication date is also 2026-02-27. The archive date is correctly 2026-02-27; no upload/filming-date conflict.
 - Backward searches for February 22–26 and earlier February date variants did not surface an older HIRO@sea Punch upload in this pass. This is not proof the channel has no older footage; full Videos/Shorts/Live enumeration remains open.
 - Thumbnail date remains unchecked because the thumbnail image could not be retrieved in a form that could be read reliably. Do not close the thumbnail part of this creator review yet.
+
+
+### Cheeky Punch — user-supplied video anchor and expanded search
+- User supplied this direct video as the starting point: https://www.youtube.com/watch?v=rGE2ybb2pBQ
+- Search scope corrected: do not search only for the creator/channel name. Search the channel's full catalogue using Punch, Punch-kun, Punchkun, パンチくん, パンチ君, #punch, #PunchKun, #パンチくん, Ichikawa Zoo, and related terms; follow descriptions, playlists, related videos, and creator links.
+- Include every relevant format: Shorts and regular videos, with no duration cutoff. Give longer, substantive videos extra prominence in the website's discovery/sort order so viewers are encouraged to watch them; do not exclude short clips.
+- The direct YouTube watch page and alternative public frontends were inaccessible to the current research interface in this pass, and exact-ID searches did not expose the video's title/channel metadata. Therefore the supplied URL is a confirmed user-provided research lead, but its title, channel attribution, upload date, duration, filming date, thumbnail date, and footage provenance remain unverified. Do not create a CSV record until those fields are checked.
+- Continue searching by Punch terms and the video ID, not just the channel name. Once the source channel is identified, enumerate all Videos, Shorts, and Live entries, then inspect every Punch-relevant upload oldest-first and newest-first. Record original title, URL/ID, duration, upload date, filming-date evidence, thumbnail date, and whether footage appears original or reposted.
