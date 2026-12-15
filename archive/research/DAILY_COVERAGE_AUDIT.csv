@@ -364,7 +364,7 @@ date,indexed_video_records,coverage_status,day_search_status
 2026-07-23,0,no-verified-video-indexed,not-audited
 2026-07-24,1,video-indexed,not-audited
 2026-07-25,1,video-indexed,not-audited
-2026-07-26,2,video-indexed,not-audited
+2026-07-26,3,video-indexed,creator-sweep-partial
 2026-07-27,0,no-verified-video-indexed,not-audited
 2026-07-28,0,no-verified-video-indexed,not-audited
 2026-07-29,0,no-verified-video-indexed,not-audited
