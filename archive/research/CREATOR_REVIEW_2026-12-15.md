@@ -105,3 +105,52 @@
 - Include every relevant format: Shorts and regular videos, with no duration cutoff. Give longer, substantive videos extra prominence in the website's discovery/sort order so viewers are encouraged to watch them; do not exclude short clips.
 - The direct YouTube watch page and alternative public frontends were inaccessible to the current research interface in this pass, and exact-ID searches did not expose the video's title/channel metadata. Therefore the supplied URL is a confirmed user-provided research lead, but its title, channel attribution, upload date, duration, filming date, thumbnail date, and footage provenance remain unverified. Do not create a CSV record until those fields are checked.
 - Continue searching by Punch terms and the video ID, not just the channel name. Once the source channel is identified, enumerate all Videos, Shorts, and Live entries, then inspect every Punch-relevant upload oldest-first and newest-first. Record original title, URL/ID, duration, upload date, filming-date evidence, thumbnail date, and whether footage appears original or reposted.
+
+## User-supplied creator shortlist — verification pass (2026-12-15)
+
+### Go, Punch, go! — @go.punch2026
+- Keep as a separate creator. Existing CSV contains five known videos only; this is not a full channel inventory. Continue full Videos/Shorts/Live enumeration, preserving all formats and giving longer videos extra discovery prominence.
+
+### HinaLeyi / HINALEYI Official — @hinaleyi
+- Channel handle corroborated by Social Blade: https://www.youtube.com/@hinaleyi. Social Blade snapshot reports 622 channel uploads as of Dec 11, 2026; this is a channel-wide count, not a Punch-video count.
+- Community posts credit HinaLeyi for original Punch footage. Individual IDs and date evidence still need direct video-level verification. High-priority creator.
+
+### パンチくんの成長日記 (Punch's Growth Diary) — @panch-kun
+- Verified channel: https://www.youtube.com/@panch-kun (channel ID UCf77DCDDPdj4dNibziWKHHQ).
+- YouTube-indexed channel page reports 24.7K subscribers and 228 videos; its description says it has followed Punch's growth since March 2026.
+- Channel exposes month playlists for March–December 2026, including 13 videos in March, 15 in May, 15 in June, 20 in July, and 27 in August. It contains both substantial long-form diary videos and Shorts.
+- Existing archive already contains multiple videos from this channel, including July 20/25/26 and November dates. The 228 uploads are not all necessarily Punch videos; enumerate and deduplicate every relevant upload. The current list is incomplete.
+
+### Punchkun+go-chan — @punchkunfunny
+- Channel name is independently visible in a Japanese YouTube-channel growth ranking, with approximately 19K subscribers and rapid growth at the time of the snapshot. This establishes a relevant channel lead, but exact handle/channel ID and direct video catalogue have not yet been independently confirmed.
+- Search exact handle and channel title; verify whether uploads are original recordings, edited/reposted community footage, or mixed before eligibility.
+
+### パンチくん Punchkun_Fans — @PunchkunFans
+- Channel name appears in the same channel-ranking source, at approximately 19K subscribers in its snapshot. Exact channel ID, upload catalogue, and footage provenance remain unverified.
+- Treat as a discovery/credit lead, not automatically eligible original footage. Inspect descriptions and credits on every candidate.
+
+### StudySerafim — @StudySerafim
+- Independent reporting identifies StudySerafim as the YouTube source of a full Punch recording published by November 28, 2026; community posts also credit StudySerafim for dated Punch footage.
+- This is a strong original-source lead, especially for longer videos. Exact canonical channel URL, complete video list, and direct IDs/date/thumbnail verification remain to be collected. Follow the original-source attribution, not reposts.
+
+### Punch Safari — @PunchSafari
+- Exact-handle searches did not surface a reliable channel page or video catalogue in this pass. Keep as pending; retry with exact handle plus Punch, Punch-kun, パンチくん, and video search.
+
+### あつの気ままLIFE — @life_is_success
+- Verified channel: https://www.youtube.com/@life_is_success (channel ID UCu5SGJdoj43ATImndDQp4Wg).
+- The channel has a playlist titled かんばれ！パンチくん with 115 videos and a separate 市川市動植物園のショート動画 playlist. Its channel description explicitly says it posts long videos at 18:00 and Shorts at 19:00.
+- YouTube-indexed video verified and added to the archive: https://www.youtube.com/watch?v=SExGTv9Ztxc — がんばれ！パンチくん【2026年8月5日】, title filming date August 5, published August 9, 2026. Description includes Punch/Ichikawa Zoo identifiers. Thumbnail date not independently checked.
+- The creator has also publicly objected to unauthorized reuploads and says they film content themselves; keep source attribution clear and do not treat copies on other channels as original.
+- A related channel あつの動物バンザイ is described as the Punch-support/animal channel and should be separately investigated where it publishes original footage. Do not merge it with あつの気ままLIFE.
+
+### パンチくんChannel
+- Verified channel ID UCE7UGcNmOoQ_jAWYTuG3gGQ; channel URL: https://www.youtube.com/channel/UCE7UGcNmOoQ_jAWYTuG3gGQ
+- YouTube-indexed channel snapshot showed 99 videos and 1,482,777 views when crawled last month; a newer third-party snapshot reported 197 videos as of Dec 12, 2026. The discrepancy is likely crawl timing, so do not use either as a definitive catalogue count.
+- Its recent indexed catalogue is heavily long-form (roughly 9–20 minutes per listed video) and contains date-labelled Punch videos. However, the description is generic and the channel appears to narrate/republish footage; verify original filming/provenance and exact source credits before including its videos as original recordings. It may still be useful for discovery of dates and source credits.
+
+### Research and display priority
+- Include both Shorts and regular videos. No duration cutoff.
+- Prefer longer substantive recordings in discovery ordering/highlights, without excluding short clips.
+- For each channel, enumerate Videos, Shorts, Live and relevant playlists; search title/description text for Punch, Punch-kun, Punchkun, パンチくん, パンチ君, #punch, #がんばれパンチ, and 市川市動植物園.
+- Inspect full descriptions, upload date, explicit filming date, thumbnail date text, original uploader/provenance, duplicate IDs and cross-posts. Preserve the original Japanese title.
+- Do not claim a creator is fully reviewed until all relevant catalogue entries have been checked. Keep creator-level status separate from individual-video verification.
