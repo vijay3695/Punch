@@ -37,5 +37,5 @@ Load relevant skill files:
 - Code comments: `.codex/skills/antislop-code/SKILL.md`
 - Load all focused skills: `.codex/skills/slop/SKILL.md`
 
-For the current Punch Days redesign, use DURING mode: apply the filter while designing and coding, then run the Delivery Gate. Do not claim visual/browser tests unless actually run. Preserve factual integrity and the project-specific requirements in `DESIGN.md`.
+At the start of each design session, ask whether the user wants DURING mode (apply the filter while designing and coding) or AFTER mode (audit first, report findings, wait for approval before fixes). Do not start UI work until the mode is clear. Finish with the Delivery Gate. Do not claim visual/browser tests unless actually run. Preserve factual integrity and the project-specific requirements in `DESIGN.md`.
 <!-- antislop:end -->
