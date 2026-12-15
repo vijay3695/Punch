@@ -36,3 +36,30 @@
 - Search results surfaced a July 2025 birth-date reference, but no verifiable day-specific public upload from the requested early period in this pass.
 - Do not backdate later retrospective uploads or fill daily dates without evidence.
 - Continue the day-by-day sweep using Japanese terms, channel Videos/Shorts/Live tabs, upload dates, and explicit filming dates. Keep conflicting and uncertain dates in review.
+
+
+## Follow-up creator sweep — 2026-12-15
+
+### HinaLeyi Official — confirmed creator lead
+- YouTube handle: https://www.youtube.com/@hinaleyi
+- Social Blade identifies the channel handle as `@hinaleyi` and reports 622 channel videos as of its 2026-12-14 crawl. This establishes the handle, not that all 622 videos concern Punch.
+- Independent Punch-community posts credit HinaLeyi Official for original Punch footage. Specific cited examples include a December 4 clip and a November 28 rainy-day clip; reposts by fan accounts are discovery evidence only, not archive entries.
+- Keep HinaLeyi as a high-priority creator to enumerate. Do not add an item until its actual YouTube video ID, title, publication date, and filming-date evidence are checked directly.
+- Search the channel's Videos, Shorts, and Live tabs; inspect every Punch-relevant item and capture title/date/URL. Preserve Japanese titles.
+
+### Cheeky Punch — unresolved channel identity
+- A search for the exact channel name did not surface a reliable channel URL or verifiable video list.
+- The phrase “Punch the Cheeky Monkey” belongs to Go, Punch, go! and is not evidence that this is the separate “Cheeky Punch” channel the user remembers.
+- The user reports that Cheeky Punch has about 55 videos. Treat this as a strong lead, but do not attribute Go, Punch, go! uploads to it.
+- Search variants: `Cheeky Punch`, `CheekyPunch`, `cheeky punch monkey`, `Punch-kun`, `パンチくん`, and check related channels/video recommendations once the exact channel is found.
+
+### Related-video discovery expansion
+- For every verified creator, inspect the channel's Videos, Shorts, and Live tabs and all Punch-relevant related/recommended videos.
+- Follow video descriptions, pinned comments, channel mentions, credits, and repost credits back to the original uploader.
+- A repost or fan compilation is a lead, not an automatically eligible source. Exclude news publishers and channels that only repackage other people's footage.
+- Search both English and Japanese terms; use explicit filming dates from titles/descriptions before falling back to upload date.
+
+### Coverage standard
+- The goal is to find at least one verified, relevant video for every date on which a public recording exists. It is not possible to guarantee a video for every calendar day; never fabricate or backdate records to make the calendar look full.
+- Every date remains visible in the calendar. Distinguish `no verified video found after search`, `not yet searched`, and `candidate awaiting review` in the daily tracker.
+- Day-by-day search is not complete merely because a month or creator was searched once. Search multiple creators and related-video chains for each date, including uploads posted later than the filming date.
