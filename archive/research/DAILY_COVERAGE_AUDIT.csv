@@ -373,7 +373,7 @@ date,indexed_video_records,coverage_status,day_search_status
 2026-08-01,0,no-verified-video-indexed,not-audited
 2026-08-02,0,no-verified-video-indexed,not-audited
 2026-08-03,0,no-verified-video-indexed,not-audited
-2026-08-04,0,no-verified-video-indexed,not-audited
+2026-08-04,2,video-indexed,not-audited
 2026-08-05,1,video-indexed,creator-review-partial;atsu-no-kimamaLIFE
 2026-08-06,0,no-verified-video-indexed,not-audited
 2026-08-07,0,no-verified-video-indexed,not-audited
@@ -451,7 +451,7 @@ date,indexed_video_records,coverage_status,day_search_status
 2026-10-18,0,no-verified-video-indexed,not-audited
 2026-10-19,0,no-verified-video-indexed,not-audited
 2026-10-20,0,no-verified-video-indexed,not-audited
-2026-10-21,2,video-indexed,not-audited
+2026-10-21,4,video-indexed,not-audited
 2026-10-22,3,video-indexed,not-audited
 2026-10-23,3,video-indexed,not-audited
 2026-10-24,2,video-indexed,not-audited
