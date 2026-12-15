@@ -63,3 +63,15 @@
 - The goal is to find at least one verified, relevant video for every date on which a public recording exists. It is not possible to guarantee a video for every calendar day; never fabricate or backdate records to make the calendar look full.
 - Every date remains visible in the calendar. Distinguish `no verified video found after search`, `not yet searched`, and `candidate awaiting review` in the daily tracker.
 - Day-by-day search is not complete merely because a month or creator was searched once. Search multiple creators and related-video chains for each date, including uploads posted later than the filming date.
+
+### Go, Punch, go! — additional verified uploads
+- Channel: https://www.youtube.com/@go.punch2026
+- Added two more Punch videos discovered in YouTube's indexed video results:
+- 2026-05-02 upload-date fallback: https://www.youtube.com/watch?v=YLHiKZ9x4S8 — 【パンチくん🐵】事件は3時に起きたw大好きな肩から飛び降りてもキャッチしたかったものとは‥⁈
+- 2026-06-14 upload-date fallback: https://www.youtube.com/watch?v=k1TcSXHX-K8 — Punch-kun Becomes a Big Brother! 🐵 Teared Up at His Kindness to the Baby Monkey 💧
+- Neither indexed description supplies an exact filming date, so publication dates are used without claiming they are filming dates.
+
+### Go Strong Punch — new creator lead
+- Channel URL supplied by the user: https://www.youtube.com/@gostrongpunch
+- Keep separate from Go, Punch, go! (@go.punch2026).
+- Add to creator discovery queue. Videos, Shorts, Live and About details still need direct enumeration before classifying footage or adding individual videos.
