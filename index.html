@@ -146,6 +146,53 @@ footer{background:#edf0e8;color:#68776a;padding:27px 34px;font-size:10px}
 @media(max-width:900px){.early{padding:0 20px 8px}.early-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:680px){.early{padding:0 18px 8px}.early-inner{padding:22px 0}.early-top{display:block}.early-top h2{font-size:27px}.early-top p{margin-top:8px}.early-grid{grid-template-columns:1fr;gap:19px}.early-card{display:grid;grid-template-columns:112px minmax(0,1fr);gap:11px;align-items:start}.early-image{grid-row:span 3}.early-card h3{font-size:16px;margin:0}.early-card p{font-size:10px}.early-card .source{margin-top:4px}.moment-note{margin-top:4px}}
 
+
+/* Archive layout correction: calendar is the left rail, dated footage is the reading column. */
+.layout{display:grid;grid-template-columns:minmax(270px,304px) minmax(0,1fr);gap:24px;align-items:start}
+.calendar{grid-column:1;grid-row:1;position:sticky;top:16px;min-width:0}
+.feed{grid-column:2;grid-row:1;min-width:0}
+.feedhead{align-items:center}
+.feedhead>div:first-child{min-width:0}
+.feedhead h3{max-width:100%;overflow-wrap:normal;word-break:normal}
+.video{grid-template-columns:minmax(190px,31%) minmax(0,1fr);align-items:start;gap:17px;padding:11px}
+.thumb-link,.thumb{width:100%;min-width:0}
+.thumb{aspect-ratio:16/9;height:auto}
+.thumb img{width:100%;height:100%;object-fit:cover;object-position:center}
+.video-info{min-width:0;max-width:100%;overflow:hidden}
+.video h6{font-size:14px;line-height:1.42;overflow-wrap:anywhere;word-break:normal;margin:1px 0 11px}
+.meta{line-height:1.5}
+@media(max-width:1050px){
+ .layout{grid-template-columns:minmax(250px,290px) minmax(0,1fr);gap:16px}
+ .video{grid-template-columns:minmax(150px,35%) minmax(0,1fr);gap:12px}
+ .feed{padding:18px}
+ .calendar{padding:16px}
+}
+@media(max-width:820px){
+ .layout{display:flex;flex-direction:column;gap:14px;width:100%}
+ .calendar,.feed{width:100%;min-width:0;position:static}
+ .calendar{order:0}
+ .feed{order:1}
+ .video{grid-template-columns:minmax(150px,34%) minmax(0,1fr);gap:13px}
+}
+@media(max-width:560px){
+ .layout{gap:12px}
+ .calendar{padding:15px}
+ .feed{padding:14px;min-height:0}
+ .video{grid-template-columns:minmax(112px,38%) minmax(0,1fr);gap:10px;padding:7px;align-items:start}
+ .video h6{font-size:12px;line-height:1.38;margin-bottom:7px}
+ .video-info{padding:1px 0;overflow-wrap:anywhere}
+ .meta{font-size:8px;gap:4px 6px}
+ .play{width:30px;height:30px}
+ .feedhead{align-items:flex-start;gap:8px}
+ .feedhead h3{font-size:23px}
+ .result-count{flex:0 0 auto}
+}
+@media(max-width:380px){
+ .video{grid-template-columns:minmax(100px,36%) minmax(0,1fr);gap:8px}
+ .video h6{font-size:11px}
+ .video .meta{font-size:7.5px}
+}
+
 </style>
 </head>
 <body>
@@ -194,16 +241,16 @@ footer{background:#edf0e8;color:#68776a;padding:27px 34px;font-size:10px}
 <button id="clearBtn" class="clear-btn" type="button">Clear filters</button>
 </div>
 <div class="layout">
-<section class="panel feed" aria-live="polite">
-<div class="feedhead"><div><div class="section-kicker" id="mode">Selected day</div><h3 id="heading">Loading archive</h3><div class="feed-sub" id="hint">Choose a date or search the collection.</div></div><div class="result-count" id="count">Loading</div></div>
-<div class="results" id="results"><div class="loading">Gathering the moments…</div></div>
-</section>
 <aside class="panel calendar" id="calendar" aria-label="Archive calendar">
 <div class="calendar-top"><h3 id="monthLabel">Loading</h3><div class="month-arrows"><button id="prev" type="button" aria-label="Previous month">‹</button><button id="next" type="button" aria-label="Next month">›</button></div></div>
 <div class="week" aria-hidden="true"><span>Su</span><span>Mo</span><span>Tu</span><span>We</span><span>Th</span><span>Fr</span><span>Sa</span></div>
 <div class="days" id="days"></div>
 <div class="calendar-bottom"><select id="monthSelect" class="month-select" aria-label="Jump to month"></select><div class="cal-footnote"><span>Marked dates</span><span id="monthCount">…</span></div></div>
 </aside>
+<section class="panel feed" aria-live="polite">
+<div class="feedhead"><div><div class="section-kicker" id="mode">Selected day</div><h3 id="heading">Loading archive</h3><div class="feed-sub" id="hint">Choose a date or search the collection.</div></div><div class="result-count" id="count">Loading</div></div>
+<div class="results" id="results"><div class="loading">Gathering the moments…</div></div>
+</section>
 </div>
 </main>
 <footer id="about"><div class="footer-inner"><div><div class="footbrand">Punch Days</div>Made with care, for everyone who remembers.</div><div>Original videos stay on YouTube. Filming dates take priority over upload dates.</div></div></footer>
