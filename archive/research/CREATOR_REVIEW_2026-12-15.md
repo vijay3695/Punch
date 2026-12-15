@@ -183,3 +183,16 @@
 - HIRO@sea video https://www.youtube.com/watch?v=utRVOj7NW78: Yutura indexed it as a Short published 2026-12-09 and its description says filmed in November 2026 only. No exact day is given, so do not assign it to a calendar day.
 - ZOO GUIDE video https://www.youtube.com/watch?v=IjAgLOnEu5Y: long-form (chapters run to about 17 minutes), published 2026-04-19. Description says it is a record of Punch's growth and links to other videos, but this pass does not establish that the channel filmed the footage. Use it as a discovery/related-video lead only; trace footage credits to original creators before inclusion.
 - Exclude media/news channels and commentary/compilation channels from the original-footage archive. Their links can still reveal original uploader credits.
+
+
+## Additional original creator added — 青空aozora (2026-12-15)
+- Channel shown on the indexed video: 青空aozora; channel page linked from the video: https://www.youtube.com/@aozora (canonical handle should be rechecked if the channel redirects).
+- Added video https://www.youtube.com/watch?v=n7TFiyC-FcI — title identifies 2026-03-13, and full description explicitly states `撮影日:2026年3月13日`; footage is from approximately 15:30 until zoo closing. Published 2026-03-17. This is an individual animal-footage creator, not a news publisher. Thumbnail date not independently checked.
+- Channel description links multiple other Punch videos; follow those playlists and enumerate all Punch uploads, including long-form recordings and Shorts. Current one-video addition is not a full channel audit.
+
+## Daily index count snapshot — 2026-12-15
+- Current video index: 308 rows, 308 unique YouTube IDs.
+- 287 records have an exact archive date in the requested window 2025-07-26 through 2026-12-11. 21 records remain without an exact day assignment; 11 of these are explicitly month-only. Do not force month-only or unresolved records onto a calendar day.
+- Exact-date records currently cover 131 distinct calendar days, all from February 2026 onward. July 26, 2025 through January 31, 2026 currently has zero exact-day video records in the index; this is an archive gap, not proof that no footage exists.
+- Daily counts were recalculated directly from the video index and synchronized to `DAILY_COVERAGE_AUDIT.csv`. Full day-by-day report: `DAILY_VIDEO_COUNTS_2025-07-26_to_2026-12-11.csv`; monthly summary: `MONTHLY_VIDEO_COUNTS_2025-07_to_2026-12.csv`.
+- Monthly exact-date record totals: Feb 2026 7; Mar 32; Apr 25; May 10; Jun 31; Jul 44; Aug 25; Sep 10; Oct 28; Nov 32; Dec 1–11 43. July 2025–January 2026 currently 0 exact-date records.
