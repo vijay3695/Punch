@@ -1,3 +1,5 @@
+> **Historical checkpoint:** The index totals in this dated research note describe an earlier batch, not the current repository. For live counts, use `archive/README.md` and regenerate reports from `archive/PUNCH_DAYS_VIDEO_INDEX.csv`.
+
 # Day-wise research log — 2026-12-15
 
 ## Scope
