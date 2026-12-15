@@ -75,3 +75,6 @@
 - Channel URL supplied by the user: https://www.youtube.com/@gostrongpunch
 - Keep separate from Go, Punch, go! (@go.punch2026).
 - Add to creator discovery queue. Videos, Shorts, Live and About details still need direct enumeration before classifying footage or adding individual videos.
+
+- Additional Go, Punch, go! upload added after a wider indexed search: 2026-07-26 — https://www.youtube.com/watch?v=Vsqt1Dsq5cg (“Happy B-Day Punch! Special Hug & Lunch with Keeper!”). Published on Punch's birthday; no exact separate filming timestamp is stated, so publication-date fallback is used.
+- Important correction to research status: the four earlier rows were a partial sample, not a complete channel inventory. Do not describe this creator's catalogue as fully reviewed. Continue enumerating the complete Videos, Shorts and Live tabs and backfill all eligible Punch uploads, including delayed uploads with older filming dates.
