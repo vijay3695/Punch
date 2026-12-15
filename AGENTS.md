@@ -12,3 +12,30 @@ This repository includes the MIT-licensed `muris11/anti-ai-slop` Agent Skills su
 6. Before delivery, run the skill's delivery gate and report concrete checks, failures, and remaining limitations. Do not invent test results or screenshot validation.
 
 Project-specific requirements in this repository take precedence over generic skill suggestions where they preserve user intent or factual integrity.
+
+<!-- antislop:start -->
+## anti-ai-slop (upstream v2.1.0, MIT)
+
+For every UI, UX, visual design, copy, or frontend code task, apply the core filter and read `DESIGN.md` first. The suite is vendored under `.codex/skills/`.
+
+Load relevant skill files:
+- Core filter: `.codex/skills/antislop/SKILL.md`
+- Full taxonomy and audit: `.codex/skills/antislop-master/SKILL.md`
+- UI / visual: `.codex/skills/antislop-ui/SKILL.md`
+- Layout / composition: `.codex/skills/antislop-layout/SKILL.md`
+- Mobile responsive: `.codex/skills/antislop-layoutmobile/SKILL.md`
+- Mobile / native: `.codex/skills/antislop-mobile/SKILL.md`
+- Imagery: `.codex/skills/antislop-imagery/SKILL.md`
+- Accessibility / contrast: `.codex/skills/antislop-human/SKILL.md`
+- Navigation / footer: `.codex/skills/antislop-nav/SKILL.md`
+- Authenticity / evidence: `.codex/skills/antislop-authenticity/SKILL.md`
+- Design tokens: `.codex/skills/antislop-designsystem/SKILL.md`
+- Copy: `.codex/skills/antislop-copywriting/SKILL.md`
+- Data displays: `.codex/skills/antislop-dashboard/SKILL.md`
+- Forms and states: `.codex/skills/antislop-forms/SKILL.md`
+- Motion: `.codex/skills/antislop-motion/SKILL.md`
+- Code comments: `.codex/skills/antislop-code/SKILL.md`
+- Load all focused skills: `.codex/skills/slop/SKILL.md`
+
+For the current Punch Days redesign, use DURING mode: apply the filter while designing and coding, then run the Delivery Gate. Do not claim visual/browser tests unless actually run. Preserve factual integrity and the project-specific requirements in `DESIGN.md`.
+<!-- antislop:end -->
