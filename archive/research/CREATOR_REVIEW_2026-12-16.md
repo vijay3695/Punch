@@ -225,3 +225,15 @@ New source-credit leads (these are not HinaLeyi YouTube video IDs and must not b
 - Dec 6, 2026 — community credits identify several HinaLeyi clips, including Punch explaining toilet queue rules; other Dec 6 clips have incomplete/ambiguous attribution and are not counted. Source: https://xitter.cf/ticagg?cursor=DAAHCgABHY9lX-L__-4LAAIAAAATMjEyOTYwMzY0OTQ0OTkxNDg3MwgAAwAAAAIAAA
 
 These records narrow the follow-up search and show that HinaLeyi footage is being cited on multiple dates. However, the public reposts expose the credit and descriptive caption, not the source YouTube video ID or direct watch URL. Main index remains unchanged: 0 HinaLeyi video IDs verified. Next required step is obtaining the channel's paginated Videos/Shorts upload list or direct original watch URLs; no date-only placeholders should be added to the main CSV.
+
+## Follow-up archive update — 2026-12-16
+
+A subsequent creator-catalogue pass found and indexed one additional original HIRO@sea upload: [eJTXV9FFssk](https://www.youtube.com/watch?v=eJTXV9FFssk), explicitly filmed on 2026-07-22 and published 2026-08-03. The main index and daily/monthly coverage files were updated and fetched again to verify the change. The website CSV cache key was also refreshed.
+
+- Current index rows: 364
+- Unique video URLs: 364
+- Included dated records: 327
+- Dates with included videos: 142
+- July 2026 included videos: 44
+
+HinaLeyi remains unindexed and is not included in these totals.
