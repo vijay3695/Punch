@@ -10,12 +10,12 @@ Counts are calculated from the canonical video CSV on 2026-12-16.
 
 | Measure | Current value |
 |---|---:|
-| Unique YouTube video records | 320 |
-| Records with an exact ISO archive date | 298 |
+| Unique YouTube video records | 322 |
+| Records with an exact ISO archive date | 300 |
 | Records without an exact archive date | 22 |
-| Public-calendar eligible records | 290 |
-| Creators represented in public-calendar records | 22 |
-| Calendar dates with at least one public-calendar record | 133 |
+| Public-calendar eligible records | 292 |
+| Creators represented in public-calendar records | 23 |
+| Calendar dates with at least one public-calendar record | 134 |
 | Dates in the full calendar window | 504 |
 
 These figures do not mean every creator or filming date has been found. Exact dates can include publication-date fallbacks; distinguish filming evidence from upload-date evidence.
