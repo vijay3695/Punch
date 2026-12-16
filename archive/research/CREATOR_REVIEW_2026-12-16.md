@@ -135,3 +135,12 @@ Tracked one possible early archive item as **held**, not included:
 - https://www.youtube.com/watch?v=AqYxcYBkYiU — channel name `ユリワー`; title states Ichikawa City Zoo and Nov 23, 2025; YouTube listing shows publication Mar 20, 2026.
 
 The title is a useful date clue, but the channel catalogue and original-camera provenance have not been independently verified. It is stored with `source-review` status and does not affect November 2025 totals. The search for July 2025–January 2026 original visitor recordings continues.
+
+
+## Additional verified creator — 青空aozora
+
+Added https://www.youtube.com/watch?v=nnOm6H4ZrVw to **2026-05-24**. Its description explicitly states the filming date (May 24, 2026), the zoo, and Punch as the subject. The creator also explains their visitor filming practices and viewing rules. The video was published May 25, 2026. Another video from this creator, https://www.youtube.com/watch?v=EIhl43XC6nM, is already indexed for Feb 27, 2026.
+
+The creator's playlist description exposes several further Punch videos, including entries about March 11 and late February, plus multiple spring uploads. I have not guessed their filming dates or copied playlist entries without resolving the individual video IDs. These are the next catalogue-review targets.
+
+Updated totals: 360 unique video IDs, 325 included videos across 142 dates. May 2026 now has 12 included videos across 9 dates.
