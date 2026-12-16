@@ -209,3 +209,19 @@ A second independent channel-statistics lookup resolved the permanent channel UR
 This makes the user's August lead more specific: the channel record begins on Aug 25, so the relevant August search window is Aug 25–31, not the whole month. The channel's rapid December upload volume also means a one-page/recent-only feed is insufficient; catalogue paging is required. This statistics source does not expose individual video titles or IDs, so it cannot by itself support calendar entries.
 
 The channel's YouTube Videos and Shorts pages and Yutura channel page were queried again; they remained inaccessible through the available retrieval route. Direct network access from the working environment also failed DNS resolution for YouTube and Yutura. Search results did surface exact source-credit descriptions for HinaLeyi clips dated Nov 28 and Dec 4, plus independent viewer references to HinaLeyi Shorts on Nov 20–21, but still no original HinaLeyi video IDs. No unsupported records were inserted into the main CSV.
+
+
+## HinaLeyi individual-video discovery pass — 2026-12-16
+
+Additional individual-video discovery was attempted using exact creator-name searches, date-specific searches, Japanese Punch/zoo terms, indexed YouTube watch/Shorts searches, Yutura, channel URL, upload RSS, and public Invidious/Piped endpoints. The YouTube channel page, Videos page, RSS feed, Yutura page, and public frontend APIs did not return catalogue data in this environment. Direct outbound DNS from the container also failed, so no full playlist extraction could be run.
+
+New source-credit leads (these are not HinaLeyi YouTube video IDs and must not be inserted into the main index as if they were):
+
+- Nov 1, 2026 — community post explicitly credits HinaLeyi; clip described as Punch playing with baby macaques. Source: https://search.yahoo.co.jp/realtime/search?ei=UTF-8&ifr=tl_unit&p=%E5%B8%82%E5%B7%9D%E5%B8%82%E5%8B%95%E6%A4%8D%E7%89%A9%E5%9C%92+%E3%83%91%E3%83%B3%E3%83%81
+- Nov 12, 2026 — video credit HinaLeyi in a community repost describing close-up footage of Punch. Source: https://www.nitter.gq/whimchic/
+- Nov 18, 2026 — community repost credits HinaLeyi; description mentions Punch touching Sakura's face, being scolded, then rolling over for grooming. Source: https://xitter.gq/chavarom
+- Nov 28, 2026 — two distinct source-credit leads: Spiky Minilla (rain-spiked fur) and a playful hand-gesture clip compared with Abe no Seimei. Source: https://www.sotwe.com/hashtag/Ichikawacityzoo
+- Dec 4, 2026 — two distinct clips credited to HINALEYI Official: sunset footage and footage showing repeated retching. Sources: https://instalker.org/PunchSuppotJP/status/2128854329478246708 and https://www.xitter.gq/beautifulweathe/status/2131386510998212770
+- Dec 6, 2026 — community credits identify several HinaLeyi clips, including Punch explaining toilet queue rules; other Dec 6 clips have incomplete/ambiguous attribution and are not counted. Source: https://xitter.cf/ticagg?cursor=DAAHCgABHY9lX-L__-4LAAIAAAATMjEyOTYwMzY0OTQ0OTkxNDg3MwgAAwAAAAIAAA
+
+These records narrow the follow-up search and show that HinaLeyi footage is being cited on multiple dates. However, the public reposts expose the credit and descriptive caption, not the source YouTube video ID or direct watch URL. Main index remains unchanged: 0 HinaLeyi video IDs verified. Next required step is obtaining the channel's paginated Videos/Shorts upload list or direct original watch URLs; no date-only placeholders should be added to the main CSV.
