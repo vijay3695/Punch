@@ -254,3 +254,17 @@ The main index, daily audit, daily/monthly counts and website cache key were upd
 - May 2026 included videos: 14
 
 HinaLeyi remains unindexed and is excluded from these totals.
+
+## March 2026 missing-date sweep — 2026-12-16
+
+The eight previously empty March dates were checked against the known creator directory first, then broader YouTube/search results. Seven candidate video records were added to the index:
+
+- Included original-source records: 2026-03-03 (gechu; 0O4z2qEp0Nw) and two 2026-03-25 uploads from おうちで動物園 (qwO5Z2-nEm8, 4poHXGwcLkg).
+- Held for channel/source review: 2026-03-01 (ABC movies; QRbqQnp7Qo8), 2026-03-06 (ABC movies; fE-aBVWS04c), 2026-03-29 (Hey punchkun; GjLKCfUh4do), and 2026-03-30 (Ueno Gardens Club; B2Mvjjmwsbg).
+
+March 9 and March 16 remain without a verified eligible YouTube recording. Both dates were Mondays; March 16 was explicitly identified as a zoo closure day in contemporary reporting. Do not infer that no footage exists solely from the empty calendar.
+
+- March included records: 36
+- March dates with included videos: 25
+- March dates still without included records: 2026-03-01, 2026-03-06, 2026-03-09, 2026-03-16, 2026-03-29, 2026-03-30
+- Candidate/held records remain excluded from daily calendar totals until source review is resolved.
