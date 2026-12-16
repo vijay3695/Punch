@@ -111,3 +111,15 @@ Do not infer dates from search snippets when the original title/description cann
 - ABC movies https://www.youtube.com/watch?v=j6D9S0pThVQ explicitly spans February 21 and 23; kept out of the single-date calendar pending a suitable multi-day representation.
 - Exact-date searches for February 14–16, 18 and 21–24 did not surface another confirmed, single-date original-creator YouTube upload in this pass. February 1–12 and the creator Shorts/catalogue sweep still need completion; no claim of exhaustive coverage is made.
 - Current indexed February total: **16 eligible videos across 8 dates** (Feb 13, 17, 19, 20, 25, 26, 27, 28).
+
+
+## Fast creator-credit sweep — February 7, 10 and 14 (2026-12-16)
+
+A February 25 media gallery credits visitor footage to `@ta_tsu_go` (filmed Feb 7), `㈱ゴン太` (filmed Feb 10) and `@2896_toge` (filmed Feb 14). Searches did not locate matching original YouTube uploads for these clips. The leads are preserved in `FEBRUARY_2026_COMPLICATIONS.md`; the media publisher itself is not an original-footage archive entry.
+
+### Fast-pass status
+- Current YouTube calendar index: **16 eligible videos across 8 dates** (Feb 13, 17, 19, 20, 25, 26, 27 and 28).
+- The Feb 7, 10 and 14 creator credits currently point to non-YouTube material; no original YouTube video IDs were found in this pass.
+- ABC movies Feb 21 & 23 remains a multi-day recording; the Feb 24 item is an assembly-date lead, not a confirmed filming date. Both remain separately held.
+- No further exact-date original YouTube entries were verified for the remaining blank days in this fast pass. Empty dates mean no verified YouTube item is indexed, not that nobody recorded footage.
+- February is **fast-pass indexed** for the current YouTube calendar; the source-credit and multi-day cases remain separate follow-ups.
