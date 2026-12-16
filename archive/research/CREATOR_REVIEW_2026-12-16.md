@@ -119,3 +119,10 @@ The channel's Yutura catalogue was checked across pages 1–10. The dated Punch 
 **Updated running totals:** 357 unique video IDs, 323 included videos, 142 dates with at least one included video. December 2026 now has 50 included videos across 11 dates.
 
 Additional creator discovery: **Travel japan 1m** (channel ID `UCnwUec4-DeFiU43Onub6r9Q`) has a catalogue with regular Punch visits and claims in a channel post to have visited weekly. It is a lead for provenance review, not yet included as an original-footage source because the surfaced results include multi-channel collaboration attribution and need video-by-video source verification.
+
+
+## Additional long-form source discovery — Animal Days
+
+Added https://www.youtube.com/watch?v=4kVnrNsg9gQ to **2026-10-31**. The creator's own description states the filming date and gives timestamped details for a 29-minute zoo recording, so this is original footage with a reliable day-level date. The channel's public YouTube profile describes high-quality zoo recordings across Japanese zoos.
+
+Updated totals after this addition: 358 unique video IDs, 324 included records across 142 dates. October 2026 now has 31 included videos.
