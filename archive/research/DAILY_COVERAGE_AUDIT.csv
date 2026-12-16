@@ -207,8 +207,8 @@ date,indexed_video_records,coverage_status,day_search_status
 2026-02-16,0,no-verified-video-indexed,not-audited
 2026-02-17,1,has-indexed-videos,creator-review-partial;ABC-movies-backward-pass
 2026-02-18,0,no-verified-video-indexed,not-audited
-2026-02-19,0,no-verified-video-indexed,not-audited
-2026-02-20,1,has-indexed-videos,not-audited
+2026-02-19,1,has-indexed-videos,not-audited
+2026-02-20,2,has-indexed-videos,not-audited
 2026-02-21,0,no-verified-video-indexed,creator-review-partial;ABC-movies-multi-date-video-held
 2026-02-22,0,no-verified-video-indexed,not-audited
 2026-02-23,0,no-verified-video-indexed,creator-review-partial;ABC-movies-multi-date-video-held
