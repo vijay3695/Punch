@@ -237,3 +237,20 @@ A subsequent creator-catalogue pass found and indexed one additional original HI
 - July 2026 included videos: 44
 
 HinaLeyi remains unindexed and is not included in these totals.
+
+## Follow-up archive update — 2026-12-16 (continued)
+
+Two additional original HIRO@sea videos were verified and indexed:
+
+- [7SWPVpVPoGs](https://www.youtube.com/watch?v=7SWPVpVPoGs) — filmed 2026-05-29; the title and description identify the date.
+- [_DlRhGvKF-Q](https://www.youtube.com/watch?v=_DlRhGvKF-Q) — filmed 2026-05-30; the description explicitly identifies the date and original footage.
+
+The main index, daily audit, daily/monthly counts and website cache key were updated and re-fetched.
+
+- Current index rows: 366
+- Unique video URLs: 366
+- Included dated records: 329
+- Dates with included videos: 144
+- May 2026 included videos: 14
+
+HinaLeyi remains unindexed and is excluded from these totals.
