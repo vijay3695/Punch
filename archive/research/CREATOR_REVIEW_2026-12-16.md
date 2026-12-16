@@ -194,3 +194,18 @@ Evidence pages: https://itest.5ch.io/kizuna/test/read.cgi/entrance/1793882506/l-
 A Social Blade channel snapshot reports 624 total uploads by Dec 15, 2026, with upload-count increments recorded across Dec 2–11. This confirms a rapidly growing catalogue, but it is an aggregate channel count—not a list of Punch videos and not sufficient to create index rows: https://socialblade.com/youtube/handle/hinaleyi .
 
 **August 2026 remains a priority gap.** The user reports seeing Punch videos in HinaLeyi's August uploads. The public channel Videos/Shorts catalogue and RSS feed could not be retrieved in this pass; a direct network request to the YouTube RSS feed also failed before returning content. Search-engine snippets and community credits do not expose a complete upload list. Therefore August entries remain unindexed until the original video IDs and their own metadata can be inspected. Do not substitute the community reposts for the original HinaLeyi uploads.
+
+
+## HinaLeyi channel-history check — 2026-12-16 (additional pass)
+
+A second independent channel-statistics lookup resolved the permanent channel URL and exposed a useful boundary for the catalogue search:
+
+- Channel: https://www.youtube.com/channel/UCfsywdnkFhmw-4cb9YZlkkg
+- Social Blade channel record: https://socialblade.com/youtube/channel/UCfsywdnkFhmw-4cb9YZlkkg
+- Reported channel creation date: **2026-08-25**.
+- Reported upload count: **557 on Dec 2**, rising to **624 on Dec 15** (67 additional uploads during that period).
+- Day-by-day increments were 6 (Dec 2), 9 (Dec 3), 11 (Dec 4), 11 (Dec 5), 11 (Dec 6), 2 (Dec 7), 8 (Dec 8), 5 (Dec 9), 4 (Dec 10), 4 (Dec 11), then 2 more by Dec 15.
+
+This makes the user's August lead more specific: the channel record begins on Aug 25, so the relevant August search window is Aug 25–31, not the whole month. The channel's rapid December upload volume also means a one-page/recent-only feed is insufficient; catalogue paging is required. This statistics source does not expose individual video titles or IDs, so it cannot by itself support calendar entries.
+
+The channel's YouTube Videos and Shorts pages and Yutura channel page were queried again; they remained inaccessible through the available retrieval route. Direct network access from the working environment also failed DNS resolution for YouTube and Yutura. Search results did surface exact source-credit descriptions for HinaLeyi clips dated Nov 28 and Dec 4, plus independent viewer references to HinaLeyi Shorts on Nov 20–21, but still no original HinaLeyi video IDs. No unsupported records were inserted into the main CSV.
