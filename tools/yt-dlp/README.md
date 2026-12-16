@@ -72,3 +72,13 @@ The metadata collector is not an ad blocker and does not play videos. For ad-fre
 - Do not use this tool to download, mirror or redistribute creators' videos.
 - Do not treat view counts as timeless: retain the time/date when a count was checked.
 - Do not infer filming dates from upload timestamps when the title or description is silent.
+
+## Full Atsu-channel audit
+
+For the paired channels (main channel plus あつの動物バンザイ), use the dedicated resumable collector:
+
+```sh
+python tools/yt-dlp/collect_atsu_channels.py --all-videos
+```
+
+It checks Videos, Shorts, Streams and Playlists on both channels, discovers Punch-named playlists, and stores metadata-only results in `archive/research/atsu-ytdlp-candidates.jsonl`. See `archive/research/ATSU_CHANNEL_YTDLP_AUDIT.md` for the month-wise review procedure. This is a staging file; do not import candidates into the public CSV without subject, provenance and date verification.
