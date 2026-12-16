@@ -155,3 +155,24 @@ Also recorded https://www.youtube.com/watch?v=Ns-bU2mjz1A as a review-only candi
 The catalogue search also surfaced these HIRO@sea videos, all already present in the index: 10/25, 10/28, 10/29, 10/30, 10/31, 11/12, 11/15 and 11/27 footage, plus the Aug 30 and Jul 16 recordings. The channel explicitly says its recordings are original and, in some cases, filmed by the creator's partner. No additional duplicate rows were added for those IDs.
 
 Current totals after this pass: 363 unique video IDs, 326 included records across 142 dates. November 2026 now contains 35 included videos.
+
+
+## User creator decisions — 2026-12-16
+
+### Approved for review and indexing
+
+- **HinaLeyi Official** — `@hinaleyi`: approved as a source. Community credits identify HinaLeyi footage, including clips dated Nov 1, Nov 12 and Nov 28, 2026. These are discovery clues, not yet verified source-video records. Exact channel video IDs and publication metadata remain to be resolved. Do not invent dates or IDs; inspect each upload and index only after checking its own title, full description, thumbnail and upload date.
+- **Cheeky Punch** — `@CheekyPunch`: user approves the Punch-related videos as valid and useful. Treat as an approved secondary-source/content channel, not as confirmed original camera footage. The user suspects reuploads but notes no visible watermarks. For each video, check the actual YouTube publication date. If no filming date is explicitly supported by title, description, thumbnail or creator confirmation, use the publication date with `date_basis=upload-date` and clearly state that it is the upload date. Keep any reupload/provenance uncertainty in the evidence. Anchor supplied: https://www.youtube.com/watch?v=rGE2ybb2pBQ. No unverified video rows should be added.
+
+### User-rejected creators
+
+- **Travel With Japan Wale Bhaiya** — `@TravelWithJapanWaleBhaiya`: user says the videos look like reuploads. Exclude channel uploads; do not index.
+- **heyitspunch** — `@heyitspunch`: user-rejected; exclude and do not index.
+- **Punch-kunDiaries** — `@punch-kunDiaries`: user-rejected; exclude and do not index. This is distinct from the approved/confirmed original-footage creator `@panch-kun` (Punch's Growth Diary).
+- **Unknown channel** — `UCP4Lv9vN3m7zwWGlOnNBv5g`: user-rejected despite unresolved channel identity; exclude and do not index.
+
+### Handle correction
+
+- **Punch Chronicles**: corrected from the mistaken `@PunchChronicles-q7b` to the user's exact supplied handle `@PunchChronicles-q7r`. Still pending review, not rejected.
+
+No HinaLeyi or Cheeky Punch video has been added to the daily index in this update because the exact source catalogue entries and their individual metadata were not independently verified. Their approvals are recorded; indexing must follow the evidence rules above.
