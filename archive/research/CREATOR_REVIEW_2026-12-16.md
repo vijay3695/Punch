@@ -144,3 +144,14 @@ Added https://www.youtube.com/watch?v=nnOm6H4ZrVw to **2026-05-24**. Its descrip
 The creator's playlist description exposes several further Punch videos, including entries about March 11 and late February, plus multiple spring uploads. I have not guessed their filming dates or copied playlist entries without resolving the individual video IDs. These are the next catalogue-review targets.
 
 Updated totals: 360 unique video IDs, 325 included videos across 142 dates. May 2026 now has 12 included videos across 9 dates.
+
+
+## HIRO@sea catalogue continuation
+
+Added https://www.youtube.com/watch?v=zUubLMtELFw to **2026-11-17**. The description explicitly identifies the footage as the afternoon of Nov 17, 2026 and says it was filmed from the zoo's designated filming area. This is an individual original creator upload.
+
+Also recorded https://www.youtube.com/watch?v=Ns-bU2mjz1A as a review-only candidate. Its description says November 2026 footage and identifies Punch, but no exact day is supplied. It is not counted in the calendar.
+
+The catalogue search also surfaced these HIRO@sea videos, all already present in the index: 10/25, 10/28, 10/29, 10/30, 10/31, 11/12, 11/15 and 11/27 footage, plus the Aug 30 and Jul 16 recordings. The channel explicitly says its recordings are original and, in some cases, filmed by the creator's partner. No additional duplicate rows were added for those IDs.
+
+Current totals after this pass: 363 unique video IDs, 326 included records across 142 dates. November 2026 now contains 35 included videos.
