@@ -102,3 +102,20 @@ This is a verified update to all monthly count files and the calendar index, **n
 - `archive/research/DAILY_COVERAGE_AUDIT.csv`
 - `archive/research/DAILY_VIDEO_COUNTS_2025-07-26_to_2026-12-11.csv`
 - `archive/research/MONTHLY_VIDEO_COUNTS_2025-07_to_2026-12.csv`
+
+
+## Follow-up discovery — 2026-12-16 (continued)
+
+A catalogue pass over **おうちで動物園 (@zoo-at-home)** found three additional verified December 4 recordings not previously in the index:
+
+- https://www.youtube.com/watch?v=B9ZfnyDNAHY — filmed Dec 4, uploaded Dec 5.
+- https://www.youtube.com/watch?v=EirWyaBIdOQ — filmed Dec 4, uploaded Dec 5.
+- https://www.youtube.com/watch?v=LloXT_9xnGA — filmed Dec 4, uploaded Dec 5.
+
+Their titles explicitly identify Punch and the filming date. The channel's descriptions state its permission/filming context and indicate original recordings. Four other videos found in the same channel sweep were already indexed, including three Dec 2 videos, the Dec 4 upload published Dec 12, and the Dec 10 upload. A separate Dec 4 video about general monkey interaction (https://www.youtube.com/watch?v=HhJ5OCtJLw4) is held because its title does not establish Punch as the subject; visual confirmation is required.
+
+The channel's Yutura catalogue was checked across pages 1–10. The dated Punch entries from Dec 2–8 and Dec 10–11 are mostly already represented in the archive; uploads without an exact filming date remain on upload-date basis or review as already documented. September 3–4 retrospective/early-stage videos remain held because their upload date is not a reliable filming date.
+
+**Updated running totals:** 357 unique video IDs, 323 included videos, 142 dates with at least one included video. December 2026 now has 50 included videos across 11 dates.
+
+Additional creator discovery: **Travel japan 1m** (channel ID `UCnwUec4-DeFiU43Onub6r9Q`) has a catalogue with regular Punch visits and claims in a channel post to have visited weekly. It is a lead for provenance review, not yet included as an original-footage source because the surfaced results include multi-channel collaboration attribution and need video-by-video source verification.
