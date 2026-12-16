@@ -274,7 +274,7 @@ date,indexed_video_records,coverage_status,day_search_status
 2026-04-24,3,videos-indexed,april-2026-fast-pass;day-level-pending
 2026-04-25,3,videos-indexed,april-2026-fast-pass;day-level-pending
 2026-04-26,0,no-verified-video-indexed,april-2026-fast-pass;day-level-pending
-2026-04-27,2,videos-indexed,april-2026-fast-pass;day-level-pending
+2026-04-27,1,videos-indexed,april-2026-fast-pass;day-level-pending
 2026-04-28,1,videos-indexed,april-2026-fast-pass;day-level-pending
 2026-04-29,0,no-verified-video-indexed,april-2026-fast-pass;day-level-pending
 2026-04-30,0,no-verified-video-indexed,april-2026-fast-pass;day-level-pending
@@ -315,14 +315,14 @@ date,indexed_video_records,coverage_status,day_search_status
 2026-06-04,0,no-verified-video-indexed,not-audited
 2026-06-05,0,no-verified-video-indexed,not-audited
 2026-06-06,1,videos-indexed,not-audited
-2026-06-07,2,videos-indexed,not-audited
+2026-06-07,1,videos-indexed,not-audited
 2026-06-08,0,no-verified-video-indexed,not-audited
 2026-06-09,1,videos-indexed,not-audited
 2026-06-10,2,videos-indexed,not-audited
 2026-06-11,1,videos-indexed,not-audited
 2026-06-12,0,no-verified-video-indexed,not-audited
 2026-06-13,1,videos-indexed,not-audited
-2026-06-14,5,videos-indexed,creator-sweep-partial
+2026-06-14,4,videos-indexed,creator-sweep-partial
 2026-06-15,3,videos-indexed,not-audited
 2026-06-16,0,no-verified-video-indexed,not-audited
 2026-06-17,10,videos-indexed,not-audited
@@ -343,7 +343,7 @@ date,indexed_video_records,coverage_status,day_search_status
 2026-07-02,0,no-verified-video-indexed,not-audited
 2026-07-03,0,no-verified-video-indexed,not-audited
 2026-07-04,0,no-verified-video-indexed,not-audited
-2026-07-05,4,videos-indexed,not-audited
+2026-07-05,3,videos-indexed,not-audited
 2026-07-06,2,videos-indexed,not-audited
 2026-07-07,4,videos-indexed,not-audited
 2026-07-08,3,videos-indexed,not-audited
@@ -356,7 +356,7 @@ date,indexed_video_records,coverage_status,day_search_status
 2026-07-15,1,videos-indexed,not-audited
 2026-07-16,3,videos-indexed,not-audited
 2026-07-17,1,videos-indexed,not-audited
-2026-07-18,4,videos-indexed,not-audited
+2026-07-18,3,videos-indexed,not-audited
 2026-07-19,0,no-verified-video-indexed,not-audited
 2026-07-20,3,videos-indexed,not-audited
 2026-07-21,0,no-verified-video-indexed,not-audited
@@ -394,7 +394,7 @@ date,indexed_video_records,coverage_status,day_search_status
 2026-08-22,2,videos-indexed,not-audited
 2026-08-23,1,videos-indexed,not-audited
 2026-08-24,0,no-verified-video-indexed,not-audited
-2026-08-25,4,videos-indexed,not-audited
+2026-08-25,3,videos-indexed,not-audited
 2026-08-26,3,videos-indexed,not-audited
 2026-08-27,0,no-verified-video-indexed,not-audited
 2026-08-28,2,videos-indexed,not-audited
@@ -419,7 +419,7 @@ date,indexed_video_records,coverage_status,day_search_status
 2026-09-16,0,no-verified-video-indexed,not-audited
 2026-09-17,0,no-verified-video-indexed,not-audited
 2026-09-18,1,videos-indexed,not-audited
-2026-09-19,3,videos-indexed,not-audited
+2026-09-19,4,videos-indexed,not-audited
 2026-09-20,0,no-verified-video-indexed,not-audited
 2026-09-21,0,no-verified-video-indexed,not-audited
 2026-09-22,2,videos-indexed,not-audited
@@ -455,7 +455,7 @@ date,indexed_video_records,coverage_status,day_search_status
 2026-10-22,3,videos-indexed,not-audited
 2026-10-23,3,videos-indexed,not-audited
 2026-10-24,2,videos-indexed,not-audited
-2026-10-25,6,videos-indexed,not-audited
+2026-10-25,7,videos-indexed,not-audited
 2026-10-26,0,no-verified-video-indexed,not-audited
 2026-10-27,2,videos-indexed,not-audited
 2026-10-28,3,videos-indexed,not-audited
@@ -472,11 +472,11 @@ date,indexed_video_records,coverage_status,day_search_status
 2026-11-08,0,no-verified-video-indexed,not-audited
 2026-11-09,0,no-verified-video-indexed,not-audited
 2026-11-10,1,videos-indexed,not-audited
-2026-11-11,3,videos-indexed,not-audited
+2026-11-11,4,videos-indexed,not-audited
 2026-11-12,2,videos-indexed,not-audited
 2026-11-13,1,videos-indexed,not-audited
 2026-11-14,1,videos-indexed,not-audited
-2026-11-15,5,videos-indexed,not-audited
+2026-11-15,6,videos-indexed,not-audited
 2026-11-16,0,no-verified-video-indexed,not-audited
 2026-11-17,1,videos-indexed,not-audited
 2026-11-18,0,no-verified-video-indexed,not-audited
