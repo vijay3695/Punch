@@ -176,3 +176,21 @@ Current totals after this pass: 363 unique video IDs, 326 included records acros
 - **Punch Chronicles**: corrected from the mistaken `@PunchChronicles-q7b` to the user's exact supplied handle `@PunchChronicles-q7r`. Still pending review, not rejected.
 
 No HinaLeyi or Cheeky Punch video has been added to the daily index in this update because the exact source catalogue entries and their individual metadata were not independently verified. Their approvals are recorded; indexing must follow the evidence rules above.
+
+
+## HinaLeyi source-credit sweep — 2026-12-16 (continued)
+
+Additional community source-credit evidence was located, but it does **not** expose the original HinaLeyi video URLs, so no guessed video IDs have been added to the daily index.
+
+| Referenced filming date | Discovery evidence | Status |
+|---|---|---|
+| 2026-11-20 | Japanese discussion thread says the commenter regularly watches HinaLeyi Shorts and describes a clip of Punch embracing the older male macaque nicknamed the pillow grandpa. | Exact HinaLeyi Short URL still unresolved. |
+| 2026-11-21 | Same thread explicitly says the pillow-grandpa clip was seen on a HinaLeyi Short. | Exact HinaLeyi Short URL still unresolved. |
+| 2026-11-28 | Punch Supporter JP credits HinaLeyi Official for the rain-spiked-fur / “Spiky Minilla” clip and gives 11/28 as the scene date. | Original HinaLeyi URL still unresolved. |
+| 2026-12-04 | Punch Supporter JP credits HINALEYI Official for an evening sunset clip and separately for footage discussing repeated retching. | Two distinct source-credit leads; original URLs still unresolved. |
+
+Evidence pages: https://itest.5ch.io/kizuna/test/read.cgi/entrance/1793882506/l- ; https://www.sotwe.com/hashtag/Ichikawacityzoo ; https://instalker.org/PunchSuppotJP/status/2128854329478246708 . The discussion thread is especially useful because it independently identifies HinaLeyi Shorts on Nov 20–21, rather than merely repeating a generic channel credit.
+
+A Social Blade channel snapshot reports 624 total uploads by Dec 15, 2026, with upload-count increments recorded across Dec 2–11. This confirms a rapidly growing catalogue, but it is an aggregate channel count—not a list of Punch videos and not sufficient to create index rows: https://socialblade.com/youtube/handle/hinaleyi .
+
+**August 2026 remains a priority gap.** The user reports seeing Punch videos in HinaLeyi's August uploads. The public channel Videos/Shorts catalogue and RSS feed could not be retrieved in this pass; a direct network request to the YouTube RSS feed also failed before returning content. Search-engine snippets and community credits do not expose a complete upload list. Therefore August entries remain unindexed until the original video IDs and their own metadata can be inspected. Do not substitute the community reposts for the original HinaLeyi uploads.
