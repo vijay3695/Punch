@@ -191,8 +191,8 @@
 - Channel description links multiple other Punch videos; follow those playlists and enumerate all Punch uploads, including long-form recordings and Shorts. Current one-video addition is not a full channel audit.
 
 ## Daily index count snapshot — 2026-12-15
-- Current video index: 318 rows, 318 unique YouTube IDs.
-- 296 records have an exact archive date in the requested window 2025-07-26 through 2026-12-11. 22 records remain without an exact day assignment; 11 of these are explicitly month-only. Do not force month-only or unresolved records onto a calendar day.
+- Current video index: 320 rows, 320 unique YouTube IDs.
+- 298 records have an exact archive date in the requested window 2025-07-26 through 2026-12-11. 22 records remain without an exact day assignment; 11 of these are explicitly month-only. Do not force month-only or unresolved records onto a calendar day.
 - Exact-date records currently cover 133 distinct calendar days, all from February 2026 onward. July 26, 2025 through January 31, 2026 currently has zero exact-day video records in the index; this is an archive gap, not proof that no footage exists.
 - Daily counts were recalculated directly from the video index and synchronized to `DAILY_COVERAGE_AUDIT.csv`. Full day-by-day report: `DAILY_VIDEO_COUNTS_2025-07-26_to_2026-12-11.csv`; monthly summary: `MONTHLY_VIDEO_COUNTS_2025-07_to_2026-12.csv`.
-- Monthly public-calendar totals: Feb 2026 9; Mar 32; Apr 25; May 10; Jun 31; Jul 43; Aug 26; Sep 10; Oct 29; Nov 30; Dec 1–11 43. July 2025–January 2026 currently 0 exact-date records.
+- Monthly public-calendar totals: Feb 2026 11; Mar 32; Apr 25; May 10; Jun 31; Jul 43; Aug 26; Sep 10; Oct 29; Nov 30; Dec 1–11 43. July 2025–January 2026 currently 0 exact-date records.
