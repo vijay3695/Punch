@@ -102,3 +102,12 @@ Do not infer dates from search snippets when the original title/description cann
 ### Updated February index snapshot
 - **16 eligible videos across 8 distinct filming dates:** Feb 13, 17, 19, 20, 25, 26, 27 and 28.
 - Remaining empty dates and the held multi-day/conflicting-date cases remain open; February is not yet complete. Keep those review cases separate while continuing the final creator/Shorts sweep.
+
+
+## Final fast sweep — February 21–28 and date-led catalogue checks (2026-12-16)
+
+- **February 26 — 自然好男:** https://www.youtube.com/watch?v=ETI7Yf2p9ik — confirmed by the creator description as filmed at Ichikawa City Zoo on February 26; added to the public index.
+- ABC movies upload https://www.youtube.com/watch?v=RoPhuR3rKzA says `2026.02.24作成`; this is a creation/assembly date, not verified filming date. Kept in `FEBRUARY_2026_COMPLICATIONS.md`.
+- ABC movies https://www.youtube.com/watch?v=j6D9S0pThVQ explicitly spans February 21 and 23; kept out of the single-date calendar pending a suitable multi-day representation.
+- Exact-date searches for February 14–16, 18 and 21–24 did not surface another confirmed, single-date original-creator YouTube upload in this pass. February 1–12 and the creator Shorts/catalogue sweep still need completion; no claim of exhaustive coverage is made.
+- Current indexed February total: **16 eligible videos across 8 dates** (Feb 13, 17, 19, 20, 25, 26, 27, 28).
