@@ -69,7 +69,7 @@ Do not infer dates from search snippets when the original title/description cann
 
 ### Week 4: February 22–28
 - **2026-02-27 — お出かけ案内:** https://www.youtube.com/watch?v=3cLLvhRONH0 — title explicitly says filming date February 27; description says the uploader visited Ichikawa City Zoo to see Punch. Published February 27. Added as an individual creator upload.
-- Existing Feb 25 and Feb 27 entries retained; Feb 27 now has nine eligible entries after this addition (reconcile exact totals below).
+- Existing Feb 25 and Feb 27 entries retained; Feb 27 now has eight eligible entries after this addition (reconcile exact totals below).
 - Feb 28 まなつvlog. entry remains indexed (published March 9, title gives Feb 28 visit date).
 
 ### Current week-pass result
@@ -77,3 +77,8 @@ Do not infer dates from search snippets when the original title/description cann
 - February public-calendar count increases from 11 to 13 videos across six filming dates (Feb 13, 17, 20, 25, 27, 28).
 - Weeks 1 and 2 have been searched using exact-date and creator-oriented YouTube queries, but creator catalogues and Shorts still need deeper auditing. Weeks 3 and 4 also remain open for catalogue/Shorts backfill.
 - Do not mark February complete until all four weeks and creator catalogues have been reviewed.
+
+
+### Week 1 follow-up lead
+- A September upload titled “貴重映像 2月の赤ちゃんパンチくんを2日分を一挙公開” surfaced: https://www.youtube.com/watch?v=HfKZCXC5Jtg. The channel is なみあのチャンネル and the description says it combines two days of February footage, but it does not identify the filming dates or original camera creators in the indexed description. It is a compilation, so it is not added as an original-footage calendar entry. Follow its credits/source trail to identify the original recordings.
+- A report points to the zoo's February 6 official X video and February 12 official X video, but those are not YouTube visitor uploads and are not included in this YouTube archive.
