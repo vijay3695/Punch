@@ -8,7 +8,7 @@ This pass checked the newly supplied creator leads and expanded the verified cat
 - Confirmed existing entries from the same creator where the video IDs were already in the index.
 - Moved **four March 13 re-edited uploads** out of the daily calendar pending proof of their original filming date.
 - Rebuilt the daily audit, daily counts, and monthly counts from the validated index.
-- The video index now has **350 unique YouTube video IDs**. The monthly count file contains **324 dated records across 144 dates**; these counts are index totals, not a claim that every creator catalogue has been exhausted.
+- The video index now has **350 unique YouTube video IDs**, of which **316 are included** in the daily archive. The monthly count file contains **316 included records across 142 dates**; held/review-only records are excluded from the calendar totals.
 
 ## New video records added
 
@@ -37,7 +37,7 @@ The 11 newly added IDs are: `_XZvFbbtskc`, `smSv3X5CDRI`, `6o3Q8Q31WR4`, `yq6NI2
 
 ## Month totals after recomputation
 
-| Month | Indexed videos | Dates with videos |
+| Month | Included videos | Dates with videos |
 |---|---:|---:|
 | 2025-07 | 0 | 0 |
 | 2025-08 | 0 | 0 |
@@ -51,11 +51,11 @@ The 11 newly added IDs are: `_XZvFbbtskc`, `smSv3X5CDRI`, `6o3Q8Q31WR4`, `yq6NI2
 | 2026-04 | 35 | 14 |
 | 2026-05 | 11 | 9 |
 | 2026-06 | 32 | 14 |
-| 2026-07 | 44 | 18 |
-| 2026-08 | 29 | 13 |
-| 2026-09 | 13 | 7 |
-| 2026-10 | 32 | 10 |
-| 2026-11 | 36 | 17 |
+| 2026-07 | 43 | 18 |
+| 2026-08 | 28 | 13 |
+| 2026-09 | 11 | 5 |
+| 2026-10 | 30 | 10 |
+| 2026-11 | 34 | 17 |
 | 2026-12 | 43 | 11 |
 
 **Important:** zero means no day-specific video is currently indexed, not that no one filmed or uploaded footage. July–December 2025 and January 2026 remain a major research gap. One later upload titled as October 2025 footage (`sC8pxtgGhbM`) gives only a month, not an exact day, so it remains held.
