@@ -51,3 +51,29 @@ Do not infer dates from search snippets when the original title/description cann
 - ABC movies second-half recording: https://www.youtube.com/watch?v=jgYdcSRkI_w — title identifies February 27 second-half footage; published February 28. Added as a distinct video ID.
 - アニマルポップ Animal POP: https://www.youtube.com/watch?v=OhfaZNf0-mg — description explicitly states filming date February 27; published March 1. Its description links to a second Animal POP recording from February 27, but the linked video ID has not yet been independently resolved. Do not guess it.
 - FNN/ORICON/Yomiuri/other broadcaster reports surfaced in the same searches. Excluded from original visitor footage; useful only as discovery context.
+
+
+## Week-by-week pass — 2026-12-16 continuation
+
+### Week 1: February 1–7
+- No newly verified original-creator YouTube video with an exact filming date found in this search pass.
+- Search coverage remains incomplete; a blank day is not evidence that no visitor footage exists.
+
+### Week 2: February 8–14
+- **2026-02-13 — ABC movies:** https://www.youtube.com/watch?v=O1eaYpOY-q8 — title identifies February 13 footage at Ichikawa City Zoo; published February 13. YouTube result showed 514,858 views and 10,000 likes. Added to the public index with title-derived date evidence.
+
+### Week 3: February 15–21
+- Existing Feb 17 ABC movies and Feb 20 yumitube000 entries remain indexed.
+- ABC movies video https://www.youtube.com/watch?v=j6D9S0pThVQ covers both Feb 21 and Feb 23; retained in review, not assigned to one date.
+- tom pit video https://www.youtube.com/watch?v=s5Y_GBvpHHw remains held because the title date (Feb 20) conflicts with the indexed Feb 19 publication date.
+
+### Week 4: February 22–28
+- **2026-02-27 — お出かけ案内:** https://www.youtube.com/watch?v=3cLLvhRONH0 — title explicitly says filming date February 27; description says the uploader visited Ichikawa City Zoo to see Punch. Published February 27. Added as an individual creator upload.
+- Existing Feb 25 and Feb 27 entries retained; Feb 27 now has nine eligible entries after this addition (reconcile exact totals below).
+- Feb 28 まなつvlog. entry remains indexed (published March 9, title gives Feb 28 visit date).
+
+### Current week-pass result
+- Two additional public-calendar videos added: Feb 13 (ABC movies) and Feb 27 (お出かけ案内).
+- February public-calendar count increases from 11 to 13 videos across six filming dates (Feb 13, 17, 20, 25, 27, 28).
+- Weeks 1 and 2 have been searched using exact-date and creator-oriented YouTube queries, but creator catalogues and Shorts still need deeper auditing. Weeks 3 and 4 also remain open for catalogue/Shorts backfill.
+- Do not mark February complete until all four weeks and creator catalogues have been reviewed.
