@@ -21,3 +21,8 @@ Keep these separate from the verified daily archive. Resolve them after the stra
 ## Rule
 
 Keep uncertain items in review status. Do not block verified February additions while investigating these complications.
+
+
+## Additional lead — 2026-02-24 (held for date review)
+
+- ABC movies: https://www.youtube.com/watch?v=RoPhuR3rKzA — title says `2026.02.24作成` (created/assembled February 24), not that the footage was filmed on February 24. The description references the February 21 & 23 multi-day recording. Do not add it to February 24 unless the original footage date is confirmed.
