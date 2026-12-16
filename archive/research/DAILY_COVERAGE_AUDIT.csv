@@ -301,7 +301,7 @@ date,indexed_video_records,coverage_status,day_search_status
 2026-05-21,0,no-verified-video-indexed,not-audited
 2026-05-22,0,no-verified-video-indexed,not-audited
 2026-05-23,0,no-verified-video-indexed,not-audited
-2026-05-24,1,videos-indexed,not-audited
+2026-05-24,2,videos-indexed,not-audited
 2026-05-25,0,no-verified-video-indexed,not-audited
 2026-05-26,0,no-verified-video-indexed,not-audited
 2026-05-27,1,videos-indexed,not-audited
