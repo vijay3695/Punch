@@ -343,7 +343,7 @@ date,indexed_video_records,coverage_status,day_search_status
 2026-07-02,0,no-verified-video-indexed,not-audited
 2026-07-03,0,no-verified-video-indexed,not-audited
 2026-07-04,0,no-verified-video-indexed,not-audited
-2026-07-05,3,videos-indexed,not-audited
+2026-07-05,2,videos-indexed,not-audited
 2026-07-06,2,videos-indexed,not-audited
 2026-07-07,4,videos-indexed,not-audited
 2026-07-08,3,videos-indexed,not-audited
@@ -399,7 +399,7 @@ date,indexed_video_records,coverage_status,day_search_status
 2026-08-27,0,no-verified-video-indexed,not-audited
 2026-08-28,2,videos-indexed,not-audited
 2026-08-29,0,no-verified-video-indexed,not-audited
-2026-08-30,6,videos-indexed,not-audited
+2026-08-30,5,videos-indexed,not-audited
 2026-08-31,0,no-verified-video-indexed,not-audited
 2026-09-01,1,videos-indexed,not-audited
 2026-09-02,0,no-verified-video-indexed,not-audited
@@ -429,8 +429,8 @@ date,indexed_video_records,coverage_status,day_search_status
 2026-09-26,0,no-verified-video-indexed,not-audited
 2026-09-27,0,no-verified-video-indexed,not-audited
 2026-09-28,0,no-verified-video-indexed,not-audited
-2026-09-29,1,videos-indexed,not-audited
-2026-09-30,1,videos-indexed,not-audited
+2026-09-29,0,no-verified-video-indexed,not-audited
+2026-09-30,0,no-verified-video-indexed,not-audited
 2026-10-01,0,no-verified-video-indexed,not-audited
 2026-10-02,0,no-verified-video-indexed,not-audited
 2026-10-03,0,no-verified-video-indexed,not-audited
@@ -451,7 +451,7 @@ date,indexed_video_records,coverage_status,day_search_status
 2026-10-18,0,no-verified-video-indexed,not-audited
 2026-10-19,0,no-verified-video-indexed,not-audited
 2026-10-20,0,no-verified-video-indexed,not-audited
-2026-10-21,5,videos-indexed,not-audited
+2026-10-21,4,videos-indexed,not-audited
 2026-10-22,3,videos-indexed,not-audited
 2026-10-23,3,videos-indexed,not-audited
 2026-10-24,2,videos-indexed,not-audited
@@ -461,7 +461,7 @@ date,indexed_video_records,coverage_status,day_search_status
 2026-10-28,3,videos-indexed,not-audited
 2026-10-29,2,videos-indexed,not-audited
 2026-10-30,2,videos-indexed,not-audited
-2026-10-31,4,videos-indexed,not-audited
+2026-10-31,3,videos-indexed,not-audited
 2026-11-01,1,videos-indexed,not-audited
 2026-11-02,0,no-verified-video-indexed,not-audited
 2026-11-03,2,videos-indexed,not-audited
@@ -476,7 +476,7 @@ date,indexed_video_records,coverage_status,day_search_status
 2026-11-12,2,videos-indexed,not-audited
 2026-11-13,1,videos-indexed,not-audited
 2026-11-14,1,videos-indexed,not-audited
-2026-11-15,5,videos-indexed,not-audited
+2026-11-15,4,videos-indexed,not-audited
 2026-11-16,0,no-verified-video-indexed,not-audited
 2026-11-17,1,videos-indexed,not-audited
 2026-11-18,0,no-verified-video-indexed,not-audited
@@ -488,7 +488,7 @@ date,indexed_video_records,coverage_status,day_search_status
 2026-11-24,0,no-verified-video-indexed,not-audited
 2026-11-25,1,videos-indexed,not-audited
 2026-11-26,0,no-verified-video-indexed,not-audited
-2026-11-27,5,videos-indexed,not-audited
+2026-11-27,4,videos-indexed,not-audited
 2026-11-28,2,videos-indexed,HinaLeyi-related-public-credit;direct-video-ID-pending
 2026-11-29,5,videos-indexed,not-audited
 2026-11-30,0,no-verified-video-indexed,not-audited
