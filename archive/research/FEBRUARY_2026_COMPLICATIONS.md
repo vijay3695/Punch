@@ -26,3 +26,11 @@ Keep uncertain items in review status. Do not block verified February additions 
 ## Additional lead — 2026-02-24 (held for date review)
 
 - ABC movies: https://www.youtube.com/watch?v=RoPhuR3rKzA — title says `2026.02.24作成` (created/assembled February 24), not that the footage was filmed on February 24. The description references the February 21 & 23 multi-day recording. Do not add it to February 24 unless the original footage date is confirmed.
+
+
+## Creator credits from February 25 media gallery — YouTube source not located
+
+- `@ta_tsu_go` — gallery credits footage filmed February 7. No original YouTube upload was located in this pass.
+- `㈱ゴン太` — gallery credits February 10 footage; the creator's own X post also identifies the footage as 2026-02-10. No matching original YouTube upload was located.
+- `@2896_toge` — gallery credits February 14 footage. No matching original YouTube upload was located.
+- These are source-credit leads, not verified YouTube archive records. Keep them separate from the YouTube calendar.
