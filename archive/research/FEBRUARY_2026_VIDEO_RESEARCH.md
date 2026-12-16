@@ -82,3 +82,14 @@ Do not infer dates from search snippets when the original title/description cann
 ### Week 1 follow-up lead
 - A September upload titled “貴重映像 2月の赤ちゃんパンチくんを2日分を一挙公開” surfaced: https://www.youtube.com/watch?v=HfKZCXC5Jtg. The channel is なみあのチャンネル and the description says it combines two days of February footage, but it does not identify the filming dates or original camera creators in the indexed description. It is a compilation, so it is not added as an original-footage calendar entry. Follow its credits/source trail to identify the original recordings.
 - A report points to the zoo's February 6 official X video and February 12 official X video, but those are not YouTube visitor uploads and are not included in this YouTube archive.
+
+
+## Fast follow-up: February 19–20
+
+- **February 19 — ヒダマリノミ日誌 / Hidamarinomi_diary:** https://www.youtube.com/watch?v=wT-fedwhgz8 — first-person description explicitly says the creator visited Ichikawa City Zoo on February 19 and includes a detailed Punch chapter; published March 1. Added as an original visit vlog (upload date kept separate).
+- **February 20 — ABC movies:** https://www.youtube.com/watch?v=lwrMbBsTA9w — title identifies February 20 footage; published the same day. Separate video ID from the other ABC movies February 20 upload already indexed. Search result showed 404,923 views and 9,200 likes.
+
+### Current February totals after this pass
+- 15 public-calendar eligible videos across 7 filming dates: Feb 13, 17, 19, 20, 25, 27 and 28.
+- The remaining review-only cases and unresolved compilation/source-credit leads are tracked separately in `FEBRUARY_2026_COMPLICATIONS.md`; do not let those block the verified-video backfill.
+- This is still a partial month sweep. Continue quickly through creator catalogue/Shorts searches, prioritising missing weeks and dates.
