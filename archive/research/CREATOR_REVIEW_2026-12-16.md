@@ -126,3 +126,12 @@ Additional creator discovery: **Travel japan 1m** (channel ID `UCnwUec4-DeFiU43O
 Added https://www.youtube.com/watch?v=4kVnrNsg9gQ to **2026-10-31**. The creator's own description states the filming date and gives timestamped details for a 29-minute zoo recording, so this is original footage with a reliable day-level date. The channel's public YouTube profile describes high-quality zoo recordings across Japanese zoos.
 
 Updated totals after this addition: 358 unique video IDs, 324 included records across 142 dates. October 2026 now has 31 included videos.
+
+
+## Early-footage candidate — November 2025
+
+Tracked one possible early archive item as **held**, not included:
+
+- https://www.youtube.com/watch?v=AqYxcYBkYiU — channel name `ユリワー`; title states Ichikawa City Zoo and Nov 23, 2025; YouTube listing shows publication Mar 20, 2026.
+
+The title is a useful date clue, but the channel catalogue and original-camera provenance have not been independently verified. It is stored with `source-review` status and does not affect November 2025 totals. The search for July 2025–January 2026 original visitor recordings continues.
