@@ -33,7 +33,7 @@ All below have descriptions or titles that explicitly identify the filming date.
 | 2026-11-15 | https://www.youtube.com/watch?v=hdYDshtWpSY |
 | 2026-11-21 | https://www.youtube.com/watch?v=MtQ_TvE-Uz0 |
 
-The 11 newly added IDs are: `_XZvFbbtskc`, `smSv3X5CDRI`, `6o3Q8Q31WR4`, `pok5ed3ikBg`, `yq6NI2dOtEU`, `UuB0rONgyZc`, `690JSVUOxP8`, `vEY8Tknlct4`, `OUQoq5WGHEI`, `UqTW0l3jmn0`, `hdYDshtWpSY`, `MtQ_TvE-Uz0`. (The index de-duplicates these against IDs already present; 11 new records were committed.)
+The 11 newly added IDs are: `_XZvFbbtskc`, `smSv3X5CDRI`, `6o3Q8Q31WR4`, `yq6NI2dOtEU`, `UuB0rONgyZc`, `690JSVUOxP8`, `vEY8Tknlct4`, `OUQoq5WGHEI`, `UqTW0l3jmn0`, `hdYDshtWpSY`, `MtQ_TvE-Uz0`. (The index de-duplicates these against IDs already present; 11 new records were committed.)
 
 ## Month totals after recomputation
 
