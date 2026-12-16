@@ -1,0 +1,104 @@
+# Punch Days — verification update (2026-12-16)
+
+## Scope and result
+
+This pass checked the newly supplied creator leads and expanded the verified catalogue for **パンチくんの成長日記 / Punch's Growth Diary** (`@panch-kun`). The channel profile reports 228 total uploads and says it has followed Punch since March 2026. Its individual descriptions repeatedly identify exact filming dates and describe the uploader's own zoo visits and recordings.
+
+- Added **11 new dated video records** from this creator after de-duplication.
+- Confirmed existing entries from the same creator where the video IDs were already in the index.
+- Moved **four March 13 re-edited uploads** out of the daily calendar pending proof of their original filming date.
+- Rebuilt the daily audit, daily counts, and monthly counts from the validated index.
+- The video index now has **350 unique YouTube video IDs**. The monthly count file contains **324 dated records across 144 dates**; these counts are index totals, not a claim that every creator catalogue has been exhausted.
+
+## New video records added
+
+All below have descriptions or titles that explicitly identify the filming date. Upload date is left blank where the publication date was not independently established in this pass.
+
+| Filming date | Video |
+|---|---|
+| 2026-04-25 | https://www.youtube.com/watch?v=_XZvFbbtskc — uploaded Apr 27; description says footage was filmed Apr 25 |
+| 2026-05-27 | https://www.youtube.com/watch?v=smSv3X5CDRI |
+| 2026-06-06 | https://www.youtube.com/watch?v=6o3Q8Q31WR4 |
+| 2026-06-07 | https://www.youtube.com/watch?v=pok5ed3ikBg |
+| 2026-06-14 | https://www.youtube.com/watch?v=hldKyO0Vl00 — already indexed; upload Jun 20 |
+| 2026-07-05 | https://www.youtube.com/watch?v=6sxrh3zKx2M — already indexed |
+| 2026-07-18 | https://www.youtube.com/watch?v=TQ7gXxYrhOQ — already indexed |
+| 2026-08-05 | https://www.youtube.com/watch?v=yq6NI2dOtEU |
+| 2026-08-22 | https://www.youtube.com/watch?v=UuB0rONgyZc |
+| 2026-08-25 | https://www.youtube.com/watch?v=hluKEY49id8 — already indexed |
+| 2026-09-19 | https://www.youtube.com/watch?v=690JSVUOxP8 |
+| 2026-10-25 | https://www.youtube.com/watch?v=vEY8Tknlct4 |
+| 2026-11-07 | https://www.youtube.com/watch?v=OUQoq5WGHEI |
+| 2026-11-11 | https://www.youtube.com/watch?v=UqTW0l3jmn0 |
+| 2026-11-15 | https://www.youtube.com/watch?v=hdYDshtWpSY |
+| 2026-11-21 | https://www.youtube.com/watch?v=MtQ_TvE-Uz0 |
+
+The 11 newly added IDs are: `_XZvFbbtskc`, `smSv3X5CDRI`, `6o3Q8Q31WR4`, `pok5ed3ikBg`, `yq6NI2dOtEU`, `UuB0rONgyZc`, `690JSVUOxP8`, `vEY8Tknlct4`, `OUQoq5WGHEI`, `UqTW0l3jmn0`, `hdYDshtWpSY`, `MtQ_TvE-Uz0`. (The index de-duplicates these against IDs already present; 11 new records were committed.)
+
+## Month totals after recomputation
+
+| Month | Indexed videos | Dates with videos |
+|---|---:|---:|
+| 2025-07 | 0 | 0 |
+| 2025-08 | 0 | 0 |
+| 2025-09 | 0 | 0 |
+| 2025-10 | 0 | 0 |
+| 2025-11 | 0 | 0 |
+| 2025-12 | 0 | 0 |
+| 2026-01 | 0 | 0 |
+| 2026-02 | 16 | 8 |
+| 2026-03 | 33 | 23 |
+| 2026-04 | 35 | 14 |
+| 2026-05 | 11 | 9 |
+| 2026-06 | 32 | 14 |
+| 2026-07 | 44 | 18 |
+| 2026-08 | 29 | 13 |
+| 2026-09 | 13 | 7 |
+| 2026-10 | 32 | 10 |
+| 2026-11 | 36 | 17 |
+| 2026-12 | 43 | 11 |
+
+**Important:** zero means no day-specific video is currently indexed, not that no one filmed or uploaded footage. July–December 2025 and January 2026 remain a major research gap. One later upload titled as October 2025 footage (`sC8pxtgGhbM`) gives only a month, not an exact day, so it remains held.
+
+## Rejected from the original-footage archive
+
+These are channel/content-level exclusions, not claims that the channels are invalid:
+
+1. **Punch Tales — `@PunchTales-y2r`**: a matching video description explicitly presents the work as cinematic AI storytelling inspired by real-life moments. AI-generated/storytelling videos are not original zoo recordings; do not add them as daily footage.
+2. **Punch and Family — `@PunchandFamily`**: the channel describes its work as curating community footage, writing scripts, and editing mini-documentaries. Its uploads are not the original camera recordings. Use credits and links to discover the actual filming creators, but exclude its edited uploads as original footage.
+3. **Punch's journey — `@punch.macaque`**: the channel is real, but its description/keywords include animal-story, animation, and AI-short-film terms. This is **not a blanket channel rejection**: individual videos remain excluded until their source footage and editing provenance are verified. Do not treat every upload as a real-time zoo recording.
+
+News publishers and news-channel clips remain excluded from the original-footage archive, consistent with the project rule.
+
+## Held — do not reject yet
+
+- **Travel With Japan Wale Bhaiya** (`@TravelWithJapanWaleBhaiya`): user supplied the Shorts page, but the catalogue and individual Punch video IDs were not independently resolved in this pass.
+- **heyitspunch**: user confirms the channel and has personally seen Punch videos. Keep as a high-priority creator lead; exact catalogue/video IDs and filming-date evidence still need enumeration.
+- **Channel ID `UCP4Lv9vN3m7zwWGlOnNBv5g`**: direct channel link supplied, but channel name and Punch catalogue remain unresolved.
+- **Punch Chronicles** (`@PunchChronicles-q7b`): handle supplied; channel catalogue and original-footage provenance not resolved.
+- **Punch-kun Diaries** (`@punch-kunDiaries`): exact handle is not yet matched to a permanent channel ID. Do not confuse it with `@panch-kun`, which is a different verified channel.
+- **Punch's journey** individual uploads: source provenance must be checked one by one before inclusion.
+
+## Date / subject holds
+
+1. Four ABC movies uploads labelled `再編集` (re-edited) carry an earlier March 13 date but were published much later. The old date in a re-edit title does not by itself prove the original recording date. They have been removed from March 13's calendar count and placed on hold:
+   - https://www.youtube.com/watch?v=_fDG1O-qLUw
+   - https://www.youtube.com/watch?v=f5erCqruXZY
+   - https://www.youtube.com/watch?v=8PiB1APl8C4
+   - https://www.youtube.com/watch?v=3e3QM3SmYrk
+2. Multi-date videos (for example Feb 21 & 23, and May 17 & 18) remain unassigned to a single calendar day.
+3. April compilations without a day-specific filming date remain unassigned.
+4. Month-only October 2025 footage remains unassigned until an exact day is confirmed.
+5. Conflicting upload/title dates and videos where Punch is not explicitly confirmed as the subject remain in review.
+
+## What is still incomplete
+
+This is a verified update to all monthly count files and the calendar index, **not a claim that every channel and every month has been exhaustively searched**. The 228-upload `@panch-kun` channel still needs a complete Videos/Shorts/Live sweep. The new user-supplied channels also need catalogue-level inspection. The early-life months (July 2025–January 2026) especially need additional original-source discovery.
+
+## Files updated
+
+- `archive/PUNCH_DAYS_VIDEO_INDEX.csv`
+- `archive/research/CREATOR_DIRECTORY.csv`
+- `archive/research/DAILY_COVERAGE_AUDIT.csv`
+- `archive/research/DAILY_VIDEO_COUNTS_2025-07-26_to_2026-12-11.csv`
+- `archive/research/MONTHLY_VIDEO_COUNTS_2025-07_to_2026-12.csv`
