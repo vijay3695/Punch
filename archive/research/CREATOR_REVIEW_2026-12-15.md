@@ -196,3 +196,15 @@
 - Exact-date records currently cover 133 distinct calendar days, all from February 2026 onward. July 26, 2025 through January 31, 2026 currently has zero exact-day video records in the index; this is an archive gap, not proof that no footage exists.
 - Daily counts were recalculated directly from the video index and synchronized to `DAILY_COVERAGE_AUDIT.csv`. Full day-by-day report: `DAILY_VIDEO_COUNTS_2025-07-26_to_2026-12-11.csv`; monthly summary: `MONTHLY_VIDEO_COUNTS_2025-07_to_2026-12.csv`.
 - Monthly public-calendar totals: Feb 2026 11; Mar 32; Apr 25; May 10; Jun 31; Jul 43; Aug 26; Sep 10; Oct 29; Nov 30; Dec 1–11 43. July 2025–January 2026 currently 0 exact-date records.
+
+
+## March 2026 — additional creator sweep (2026-12-16)
+
+### Added five verified original-creator uploads
+- **March 12 footage** — ドローンブログ【パンチくんから絶景空撮まで】, [4K zoo vlog with guest Michiru Yano](https://www.youtube.com/watch?v=GlOSuYTr0yw). Description explicitly says filmed March 12; published March 15.
+- **March 20 footage** — same creator, [4K A Day in the Life of Monkey Punch](https://www.youtube.com/watch?v=p8UJ6GrGK3I). Description explicitly says filmed March 20; published March 20.
+- **March 28 footage** — same creator, [Punch vs Atomaru 4K](https://www.youtube.com/watch?v=-YGrthPikz4). Description explicitly says footage is from March 28; published March 30.
+- **March 31 footage** — same creator, [3/31 rainy-day video](https://www.youtube.com/watch?v=_BSBCeFBZJc). Title and description identify the final day of March; published March 31.
+- **March 31 footage** — ドローン空撮けいちゃんねる, [Rainy day with Punch and keeper](https://www.youtube.com/watch?v=R9vFV0LdqwM). Title explicitly says filmed March 31; published March 31.
+
+The ドローンブログ channel is a separate creator from ドローン空撮けいちゃんねる. Its handle is @4k_droneblog and channel ID is UCLTp46GT-DPnsTWZZpJil9w. Five additions were checked against existing video IDs before insertion. Full Videos/Shorts/Live catalogue review remains open. The second March 31 video titled “パンチくんの彼女？” and other unverified candidates remain research leads until direct video IDs and dates are confirmed.
