@@ -93,3 +93,12 @@ Do not infer dates from search snippets when the original title/description cann
 - 15 public-calendar eligible videos across 7 filming dates: Feb 13, 17, 19, 20, 25, 27 and 28.
 - The remaining review-only cases and unresolved compilation/source-credit leads are tracked separately in `FEBRUARY_2026_COMPLICATIONS.md`; do not let those block the verified-video backfill.
 - This is still a partial month sweep. Continue quickly through creator catalogue/Shorts searches, prioritising missing weeks and dates.
+
+
+## Fast completion pass — February 26 discovery (2026-12-16)
+
+- **2026-02-26 — 自然好男:** https://www.youtube.com/watch?v=ETI7Yf2p9ik — title: “Punch playing with a chain”; creator description explicitly states the footage was filmed at Ichikawa City Zoo and Botanical Gardens on February 26, 2026. Published February 26; search result showed 1,031 views and 34 likes. Added as an individual creator video with description-based filming date.
+
+### Updated February index snapshot
+- **16 eligible videos across 8 distinct filming dates:** Feb 13, 17, 19, 20, 25, 26, 27 and 28.
+- Remaining empty dates and the held multi-day/conflicting-date cases remain open; February is not yet complete. Keep those review cases separate while continuing the final creator/Shorts sweep.
