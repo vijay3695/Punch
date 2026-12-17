@@ -1,3 +1,4 @@
+date,indexed_video_records,coverage_status,day_search_status
 2025-07-26,0,no-verified-video-indexed,month-sweep-run;day-level-pending
 2025-07-27,0,no-verified-video-indexed,month-sweep-run;day-level-pending
 2025-07-28,0,no-verified-video-indexed,month-sweep-run;day-level-pending
@@ -508,4 +509,3 @@
 2026-12-15,0,no-verified-video-indexed,not-audited
 2026-12-16,0,no-verified-video-indexed,not-audited
 2026-12-17,0,no-verified-video-indexed,not-audited
-date,indexed_video_records,coverage_status,day_search_status
