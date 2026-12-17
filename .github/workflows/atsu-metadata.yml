@@ -13,11 +13,6 @@ on:
         required: false
         type: boolean
         default: false
-  push:
-    branches: [main]
-    paths:
-      - ".github/workflows/atsu-metadata.yml"
-      - "tools/yt-dlp/collect_atsu_channels.py"
 
 permissions:
   contents: read
@@ -29,7 +24,7 @@ concurrency:
 jobs:
   collect:
     runs-on: ubuntu-latest
-    timeout-minutes: 50
+    timeout-minutes: 15
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
@@ -45,7 +40,7 @@ jobs:
       - name: Collect channel and Punch-playlist metadata
         shell: bash
         run: |
-          args=(--output archive/research/atsu-ytdlp-candidates.jsonl)
+          args=(--output archive/research/atsu-ytdlp-candidates.jsonl --max-fetch 120 --max-errors 8 --request-timeout 20 --max-runtime-minutes 12)
           if [[ "${{ inputs.all_videos || 'false' }}" == "true" ]]; then
             args+=(--all-videos)
           fi
