@@ -99,3 +99,11 @@ This pass is not limited to the Atsu channels. Global Japanese/English YouTube d
 
 ### Collection failure safeguards
 - The previous GitHub Actions run was cancelled at the 50-minute limit after repeated yt-dlp metadata errors. Do not rerun the workflow until collector failure handling, per-request timeout, checkpointing and a hard runtime cap are implemented and tested locally. No new Actions run was launched during this pass.
+
+
+### Further Punch's Growth Diary additions — 2026-12-17
+- Added NNhl2y_5Nng: footage June 15, published June 16 (description explicitly confirms the filming date).
+- Added EOheG0THuZw: footage March 17, published March 17 (title date).
+- Added VY_IKDYQup4: footage March 28, published March 28 (title date).
+- Added UpAC9mqfksI: footage March 7, published March 9 (description explicitly confirms the morning footage date).
+- These are four distinct IDs, retained as separate entries. Existing IDs were checked before insertion.
