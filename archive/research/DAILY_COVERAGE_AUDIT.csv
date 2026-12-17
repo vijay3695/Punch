@@ -1,4 +1,3 @@
-date,indexed_video_records,coverage_status,day_search_status
 2025-07-26,0,no-verified-video-indexed,month-sweep-run;day-level-pending
 2025-07-27,0,no-verified-video-indexed,month-sweep-run;day-level-pending
 2025-07-28,0,no-verified-video-indexed,month-sweep-run;day-level-pending
@@ -503,3 +502,10 @@ date,indexed_video_records,coverage_status,day_search_status
 2026-12-09,1,indexed-videos-present,HinaLeyi-related-public-credit;direct-video-ID-pending
 2026-12-10,4,indexed-videos-present,not-audited
 2026-12-11,4,indexed-videos-present,not-audited
+2026-12-12,0,no-verified-video-indexed,not-audited
+2026-12-13,0,no-verified-video-indexed,not-audited
+2026-12-14,0,no-verified-video-indexed,not-audited
+2026-12-15,0,no-verified-video-indexed,not-audited
+2026-12-16,0,no-verified-video-indexed,not-audited
+2026-12-17,0,no-verified-video-indexed,not-audited
+date,indexed_video_records,coverage_status,day_search_status
