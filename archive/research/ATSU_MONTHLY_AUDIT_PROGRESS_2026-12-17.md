@@ -42,3 +42,43 @@ This is a progress note, not a completion certificate. The exhaustive yt-dlp col
 4. Add verified missing IDs to archive/PUNCH_DAYS_VIDEO_INDEX.csv, preserving separate IDs even when dates match.
 5. Rebuild daily and monthly coverage files only after CSV changes.
 6. Mark March/April complete only after every relevant tab and Punch playlist has been checked.
+
+## All-creator expansion — March and April (continued 2026-12-17)
+
+This pass is not limited to the Atsu channels. Global Japanese/English YouTube discovery and source-credit checks were used to identify additional individual creators.
+
+### Newly verified original-footage creator
+- **ヒダマリノミ日誌 / Hidamarinomi_diary** — https://www.youtube.com/@achichi_15
+- Creator's own description for the March 6 video explicitly says they visited Ichikawa City Zoo on March 6, 2026 to see Punch. The creator profile says the channel uploads its own recordings and prohibits unauthorized reuploads.
+- Added: https://www.youtube.com/watch?v=dwfPq73Fw-I
+  - Filming date: 2026-03-06 (description)
+  - Upload date: 2026-03-09
+- This is a distinct video ID from the existing March 6 Atsu upload and must remain a separate archive record.
+
+### Additional verified video from an already known creator
+- **青空aozora** — added https://www.youtube.com/watch?v=zyBoA88oLiA
+  - Filming date: 2026-04-16 (full description explicitly says 撮影日:2026年4月16日)
+  - Upload date: 2026-04-26
+  - This is a separate video ID from the creator's other April 16 uploads.
+
+### New creator lead — held for date conflict
+- **サラクール探検千旅チャンネル / ちたびチャンネル**
+- Search surfaced:
+  - https://www.youtube.com/watch?v=xDNGP5qPm8k — title/description say filmed April 18, but the indexed YouTube publication date is April 17.
+  - https://www.youtube.com/watch?v=BYUbhkJSqrg — title/description say filmed April 28, but the indexed publication date is April 27.
+- These apparent publication-before-filming conflicts must be resolved against the original YouTube metadata/timezone or another contemporaneous source before adding. They are not in the CSV. Canonical channel URL still needs resolving.
+
+### Other April source discovery
+- 青空aozora's April 16 video description links a long list of related Punch uploads, including March and April footage. This is a high-priority channel catalogue sweep; each distinct ID must be inspected, and the same creator may have multiple separate videos per filming day.
+- Existing catalogue leads remain active: パンチくんの成長日記, HIRO@sea, おうちで動物園, ドローン空撮けいちゃんねる, ドローンブログ, and others in CREATOR_DIRECTORY.csv.
+
+### Unresolved user-supplied ID
+- https://www.youtube.com/watch?v=6uXRCSn2W_Y remains unresolved in public search. No title, creator, upload date, or filming date has been inferred or added.
+
+### CSV and calendar updates
+- Added two individually verified video IDs: dwfPq73Fw-I (March 6) and zyBoA88oLiA (April 16).
+- Refreshed daily coverage, daily counts, monthly counts, and the website CSV cache key.
+- Current included archive totals from the rebuilt monthly file:
+  - March 2026: 38 videos across 26 dates.
+  - April 2026: 36 videos across 14 dates.
+- These are indexed counts, not proof that the months have been exhaustively searched. March and April remain INCOMPLETE.
