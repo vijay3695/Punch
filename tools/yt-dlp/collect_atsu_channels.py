@@ -166,7 +166,13 @@ def main() -> int:
         )
 
     for channel in CHANNELS.values():
+        if deadline is not None and time.monotonic() >= deadline:
+            print("STOP: max-runtime limit reached during channel enumeration.", file=sys.stderr)
+            break
         for tab in channel["tabs"]:
+            if deadline is not None and time.monotonic() >= deadline:
+                print("STOP: max-runtime limit reached during channel enumeration.", file=sys.stderr)
+                break
             page_url = f"{channel['url'].rstrip('/')}/{tab}"
             print(f"Enumerating {channel['name']} / {tab}", file=sys.stderr)
             try:
@@ -200,6 +206,9 @@ def main() -> int:
                     add_source(lead, page_url)
 
     for pid, playlist_url in playlists.items():
+        if deadline is not None and time.monotonic() >= deadline:
+            print("STOP: max-runtime limit reached during playlist enumeration.", file=sys.stderr)
+            break
         print(f"Enumerating Punch playlist {pid}", file=sys.stderr)
         try:
             playlist = ytdlp_json(playlist_url, flat=True, timeout=args.request_timeout)
