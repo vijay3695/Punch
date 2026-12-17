@@ -21,7 +21,7 @@
   - `candidate-verified` (upload-date fallback): **11**
   - `held` (in CSV, marked held): **97**
 - Excluded (not in CSV): **79**
-- Verified filming-date range: **2026-03-14 → 2026-12-08** (earliest accepted explicit date is the closure-era throwback `14th MAR 撮影`; last confirmed Punch footage is 2026-12-08; Punch absent from zoo from 2026-12-09 until his death 2026-12-11)
+- Verified filming-date range: **2026-03-14 → 2026-12-08** (earliest accepted explicit date is the closure-era throwback `14th MAR 撮影`; last confirmed Punch footage is 2026-12-08; Punch absent from zoo from 2026-12-09 onward)
 - Upload range covered: **2026-08-25 → 2026-12-16**
 - View counts: exact for every row, observed **2026-12-16**
 
@@ -39,7 +39,7 @@
 
 1. **31 Aug – 18 Sep 2026 (zoo closure, Punch absent):** the channel posted “パンチに会いたい N日目” absence diaries (empty enclosure, other monkeys, other zoo animals) and throwback clips of baby Punch labelled with posting dates, old dates, or month-only labels. Absence diaries are excluded; throwbacks with genuine (possible) Punch footage are **held** unless an explicit filming date exists (e.g. `555` = `14th MAR 撮影` → verified 2026-03-14).
 2. **12 – 19 Oct 2026 (Punch absent from the enclosure):** uploads in this window are archival clips — descriptions confirm (“AUG 撮影”, “8月”, “パンチの昔の動画を整理していたら…”), and the reopening post of 20 Oct says “The long wait is over… パンチ今日から会えますよ”. Undated Punch clips from this window are therefore **held** (filming date unknown), not upload-date fallback.
-3. **9 – 16 Dec 2026 (Punch ill/hospital, died 11 Dec):** uploads are absence days, hospital/status updates, news, or other monkeys — no Punch footage → **excluded**. The last genuine Punch footage is **2026-12-08** (multiple clips).
+3. **9 – 16 Dec 2026 (absence and status updates):** uploads are absence days, hospital/status updates, news, or other monkeys — no Punch footage → **excluded**. The last genuine Punch footage is **2026-12-08** (multiple clips).
 
 ## 4. Date-convention worked examples
 
