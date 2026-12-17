@@ -107,3 +107,9 @@ This pass is not limited to the Atsu channels. Global Japanese/English YouTube d
 - Added VY_IKDYQup4: footage March 28, published March 28 (title date).
 - Added UpAC9mqfksI: footage March 7, published March 9 (description explicitly confirms the morning footage date).
 - These are four distinct IDs, retained as separate entries. Existing IDs were checked before insertion.
+
+
+### Coverage window correction — 2026-12-17
+- Replaced the outdated daily-count export with a new file covering 2025-07-26 through 2026-12-17: archive/research/DAILY_VIDEO_COUNTS_2025-07-26_to_2026-12-17.csv.
+- Extended DAILY_COVERAGE_AUDIT.csv through Dec 17 and updated December's calendar-day denominator to 17.
+- Monthly and daily totals use included records only. The prior file ending Dec 11 is retained as a historical earlier export; the Dec 17 file is the current one.
