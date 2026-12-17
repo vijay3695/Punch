@@ -113,3 +113,14 @@ This pass is not limited to the Atsu channels. Global Japanese/English YouTube d
 - Replaced the outdated daily-count export with a new file covering 2025-07-26 through 2026-12-17: archive/research/DAILY_VIDEO_COUNTS_2025-07-26_to_2026-12-17.csv.
 - Extended DAILY_COVERAGE_AUDIT.csv through Dec 17 and updated December's calendar-day denominator to 17.
 - Monthly and daily totals use included records only. The prior file ending Dec 11 is retained as a historical earlier export; the Dec 17 file is the current one.
+
+
+## Current archive checkpoint — 2026-12-17
+
+- Public index: 389 data rows; 348 marked included.
+- Included video IDs checked: 348 unique IDs, 0 duplicates.
+- Current daily count export: `archive/research/DAILY_VIDEO_COUNTS_2025-07-26_to_2026-12-17.csv` (510 calendar days).
+- Daily coverage audit now runs through 2026-12-17.
+- Rebuilt included-video totals: March 2026 = 41 videos across 26 dates; April = 36 across 14 dates; May = 16 across 11 dates; June = 35 across 15 dates; November = 36 across 18 dates; December 1–17 = 52 across 11 dates.
+- July 26, 2025 through January 31, 2026 currently have no indexed dated videos. This is an unresolved discovery gap, not evidence that no footage exists. The birth-to-backyard period needs a dedicated source search; retrospective compilations must not be assigned invented filming dates.
+- No GitHub Actions job was started in this continuation. The collector guardrails are proposed in PR #1 and still need a small real-world sample test before merging or any future scan.
