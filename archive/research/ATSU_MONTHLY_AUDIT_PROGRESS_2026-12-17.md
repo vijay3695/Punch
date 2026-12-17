@@ -82,3 +82,20 @@ This pass is not limited to the Atsu channels. Global Japanese/English YouTube d
   - March 2026: 38 videos across 26 dates.
   - April 2026: 36 videos across 14 dates.
 - These are indexed counts, not proof that the months have been exhaustively searched. March and April remain INCOMPLETE.
+
+
+## Additional creator-video sweep — 2026-12-17 (continued)
+
+### Newly indexed videos
+- Added Atsu dedicated-channel video yVo6TeQ1kkY: filming date 2026-06-05 (explicit in title), upload date 2026-06-14.
+- Added それゆけパンチくん as a verified original-footage creator (channel ID UCjQ8AG3iB5PfRN8jwb06GdQ; https://www.youtube.com/channel/UCjQ8AG3iB5PfRN8jwb06GdQ). Added mVgaOzzA3a0 (2026-05-24 footage; published May 26) and yKaOBNDiKOs (2026-06-14 footage; published June 19). Both descriptions state the filming date and the video features Punch.
+- Added three more パンチくんの成長日記 original videos: QgviqPFaMCw (Nov 18), WQ67hmWenBI (Dec 5), and BC1SyzCzxSk (Dec 6). Titles and descriptions identify the filming dates; ranking pages provide publication dates.
+- The April 18 video ZpdiPSTYdUs from パンチくんの成長日記 was already present in the CSV and was not duplicated.
+
+### Rebuilt counts
+- All daily/monthly totals and the daily coverage audit were rebuilt from rows with eligibility_status=included only.
+- Duplicate included video IDs: none in this validation pass.
+- These totals represent indexed records, not proof of exhaustive creator coverage. Creator catalogue reviews remain incomplete.
+
+### Collection failure safeguards
+- The previous GitHub Actions run was cancelled at the 50-minute limit after repeated yt-dlp metadata errors. Do not rerun the workflow until collector failure handling, per-request timeout, checkpointing and a hard runtime cap are implemented and tested locally. No new Actions run was launched during this pass.
