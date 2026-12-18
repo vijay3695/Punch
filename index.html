@@ -195,6 +195,58 @@ footer{background:#f3e4d9;color:#79695f;padding:27px 34px;font-size:10px}
  .video .meta{font-size:7.5px}
 }
 
+
+/* Memorial gallery and warm photographic opening */
+:root{--forest:#503328;--forest-2:#704632;--leaf:#94502e;--leaf-pale:#f3dfce;--cream:#f8f0e5;--paper:#fffaf3;--ink:#33241d;--muted:#68564a;--line:#e2d2c2;--gold:#bb713d;--focus:#96502d;--shadow:0 9px 28px #49301d12}
+body{background:var(--paper);font-size:16px}
+.top{background:var(--cream);color:var(--ink);border-bottom:1px solid var(--line)}
+.top:after{display:none}
+.nav{height:76px;border-bottom:1px solid var(--line)}
+.logo{border:2px solid #dbb699;background:#f5dfce}
+.brand-tag,.navlinks{color:var(--muted)}
+.navlinks{font-size:14px}
+.navlinks a:hover{color:var(--leaf)}
+.hero{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);padding:62px 34px 68px;gap:6%;background:radial-gradient(ellipse at 85% 15%,#e8c5a7 0%,transparent 53%),linear-gradient(125deg,#faf2e7,#efddcc)}
+.hero .eyebrow{color:#884822;font-weight:700}
+.hero h1{font-size:clamp(54px,7vw,100px);line-height:.98;letter-spacing:-.06em;margin:23px 0}
+.hero h1 em{font-style:italic;color:#a9582d}
+.hero-copy{color:#604c40;font-size:17px;line-height:1.7;max-width:460px}
+.hero-actions{margin-top:25px}
+.btn{font-size:14px;height:46px;border-radius:8px;border:1px solid #aa8b77;color:var(--forest);background:transparent;padding:0 18px}
+.btn.primary{background:var(--forest);color:#fffaf3;border-color:var(--forest)}
+.btn:hover{background:#e5cdb8;color:var(--ink)}
+.hero .stat strong{color:var(--forest);font-size:30px}
+.hero .stat span{color:var(--muted);font-size:10px}
+.hero .stats{gap:30px;margin-top:32px}
+.hero-photo{position:relative;margin:0;padding:8px;background:var(--paper);border-radius:18px;box-shadow:0 18px 42px #593b2630;overflow:hidden}
+.hero-photo img{display:block;width:100%;height:clamp(300px,37vw,510px);object-fit:cover;object-position:center}
+.hero-photo .photo-frame{overflow:hidden;border-radius:11px;position:relative}
+.hero-photo figcaption{position:absolute;bottom:0;left:0;right:0;padding:52px 20px 18px;background:linear-gradient(transparent,#2b190ed9);color:#fffaf3;font:italic 23px Georgia,serif}
+.hero-photo .photo-tag{position:absolute;top:14px;left:14px;background:#fffaf3;color:var(--forest);padding:7px 11px;border-radius:5px;font-size:10px;letter-spacing:.12em;text-transform:uppercase}
+.photo-memories{max-width:1320px;margin:auto;padding:38px 34px 18px}
+.photo-memories h2{font:400 clamp(30px,4vw,52px)/1.1 Georgia,serif;letter-spacing:-.04em;margin:6px 0 18px}
+.photo-strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.photo-strip a{display:block;padding:7px 7px 12px;background:#fffdf8;border:1px solid var(--line);border-radius:12px;text-decoration:none;box-shadow:var(--shadow)}
+.photo-strip img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:7px}
+.photo-strip span{display:block;padding:10px 8px 0;color:var(--forest);font:italic 18px Georgia,serif}
+.early-inner{padding-top:32px}
+.early-card h3{font-size:22px}
+.early-card p,.early-top p{font-size:13px}
+.early-card .source{font-size:10px}
+.community-card{background:#f4e5d6;border-radius:14px}
+.community-open{background:var(--paper)}
+.panel,.toolbar{border-radius:14px}
+.section-kicker{font-size:11px}
+.archive-intro h2{font-size:clamp(32px,4vw,48px)}
+.toolbar input,.toolbar select,.toolbar button,.month-select{font-size:13px}
+.day{font-size:13px}
+.video h6{font-size:15px}
+.meta,.video-actions .uploaded,.watch,.creatorhead a,.creatorhead span,.feed-sub{font-size:11px}
+footer{background:var(--forest);color:#f0d7c5}
+.footbrand{color:#f0d7c5}
+@media(max-width:900px){.hero{gap:28px;padding:42px 20px}.photo-memories{padding:28px 20px 12px}}
+@media(max-width:680px){.hero{grid-template-columns:1fr;padding:32px 18px 36px;gap:22px}.hero h1{font-size:clamp(50px,13vw,72px);max-width:none}.hero-copy{font-size:15px}.hero-photo img{height:auto;aspect-ratio:4/3}.hero-photo figcaption{font-size:19px}.photo-memories{padding:25px 16px 12px}.photo-strip{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.photo-strip span{font-size:15px}.navlinks{font-size:11px}.video h6{font-size:12px}.meta{font-size:10px}}
+
 </style>
 </head>
 <body>
@@ -205,22 +257,23 @@ footer{background:#f3e4d9;color:#79695f;padding:27px 34px;font-size:10px}
 </nav>
 <section class="hero">
 <div>
-<div class="eyebrow">An illustrated record of Punch-kun</div>
-<h1>Punch, day<br><em>by day.</em></h1>
-<p class="hero-copy">A day-by-day record built from keeper footage and videos shared by visitors. Find the moment by the day it was filmed, with the original upload date kept alongside it.</p>
-<div class="hero-actions"><a class="btn primary" id="latestBtn" href="#archive">Browse the calendar <span aria-hidden="true">↓</span></a></div>
-<div class="stats" aria-live="polite">
-<div class="stat"><strong id="statVideos">…</strong><span>Videos indexed</span></div>
-<div class="stat"><strong id="statCreators">…</strong><span>Creators</span></div>
-<div class="stat"><strong id="statDays">…</strong><span>Calendar days</span></div>
+<div class="eyebrow">A photographic record of Punch-kun</div>
+<h1>Little Punch,<br><em>forever loved.</em></h1>
+<p class="hero-copy">A day-by-day collection of Punch's little steps, quiet cuddles and growing friendships. Explore the moments his keepers and visitors shared.</p>
+<div class="hero-actions"><a class="btn primary" href="#archive">Browse the archive ↓</a><a class="btn" href="#photoMemories">View photo memories</a></div>
+<div class="stats" aria-live="polite"><div class="stat"><strong id="statVideos">…</strong><span>Videos indexed</span></div><div class="stat"><strong id="statCreators">…</strong><span>Creators</span></div><div class="stat"><strong id="statDays">…</strong><span>Calendar days</span></div></div>
 </div>
-</div>
-<div class="hero-visual" role="img" aria-label="A still from a Punch-kun video">
-<div class="visual-label"><small>July 26, 2025</small><strong>The beginning of the archive.</strong></div>
-</div>
+<figure class="hero-photo"><div class="photo-frame"><img src="references/HAW8BhgacAQnuBz.jpg" alt="Punch holding his orange plush companion" fetchpriority="high"><span class="photo-tag">Featured photograph</span><figcaption>Punch and his orange mama</figcaption></div></figure>
 </section>
 </header>
 
+<section class="photo-memories" id="photoMemories" aria-labelledby="photoTitle">
+<div class="section-kicker">The photo collection</div><h2 id="photoTitle">His little moments</h2>
+<div class="photo-strip">
+<a href="references/2131387761747980408.jpg"><img src="references/2131387761747980408.jpg" alt="Punch archive photograph" loading="lazy"><span>Photo memory 01</span></a>
+<a href="references/HAW8BhgacAQnuBz.jpg"><img src="references/HAW8BhgacAQnuBz.jpg" alt="Punch with his plush companion" loading="lazy"><span>Punch and Mama</span></a>
+<a href="references/HAYP1XHbYAAc1Ee.jpg"><img src="references/HAYP1XHbYAAc1Ee.jpg" alt="Punch archive photograph" loading="lazy"><span>Photo memory 03</span></a>
+</div></section>
 <section class="early" aria-labelledby="earlyTitle">
 <div class="early-inner">
 <div class="early-top"><div><div class="section-kicker">Before the viral days</div><h2 id="earlyTitle">The little beginnings</h2></div><p>Some of Punch's earliest moments were captured by his keepers and visitors, then shared publicly months later. These films let the archive begin with his baby days, without confusing filming dates with upload dates.</p></div>
