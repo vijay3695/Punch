@@ -248,6 +248,8 @@ footer{background:var(--forest);color:#f0d7c5}
 @media(max-width:680px){.hero{grid-template-columns:1fr;padding:32px 18px 36px;gap:22px}.hero h1{font-size:clamp(50px,13vw,72px);max-width:none}.hero-copy{font-size:15px}.hero-photo img{height:auto;aspect-ratio:4/3}.hero-photo figcaption{font-size:19px}.photo-memories{padding:25px 16px 12px}.photo-strip{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.photo-strip span{font-size:15px}.navlinks{font-size:11px}.video h6{font-size:12px}.meta{font-size:10px}}
 
 </style>
+<link rel="stylesheet" href="assets/punch-walk.css">
+<script src="assets/punch-walk.js" defer></script>
 </head>
 <body>
 <header class="top" id="top">
@@ -263,7 +265,18 @@ footer{background:var(--forest);color:#f0d7c5}
 <div class="hero-actions"><a class="btn primary" id="latestBtn" href="#archive">Browse the archive ↓</a><a class="btn" href="#photoMemories">View photo memories</a></div>
 <div class="stats" aria-live="polite"><div class="stat"><strong id="statVideos">…</strong><span>Videos indexed</span></div><div class="stat"><strong id="statCreators">…</strong><span>Creators</span></div><div class="stat"><strong id="statDays">…</strong><span>Calendar days</span></div></div>
 </div>
-<figure class="hero-photo"><div class="photo-frame"><img src="references/HAW8BhgacAQnuBz.jpg" alt="Punch holding his orange plush companion" fetchpriority="high"><span class="photo-tag">Featured photograph</span><figcaption>Punch and his orange mama</figcaption></div></figure>
+<div class="visual-panel">
+<div class="scene-wrap">
+<div class="scene-stage">
+<button class="wave-button" id="waveButton" type="button" aria-label="Say hello to Punch and make him wave">
+<span id="punchScene"></span>
+</button>
+<div class="scene-caption"><strong>Punch and his orange mama</strong><span aria-hidden="true">♡</span></div>
+</div>
+</div>
+<figure class="hero-photo" id="punchPhoto" hidden><div class="photo-frame"><img src="references/HAW8BhgacAQnuBz.jpg" alt="Punch holding his orange plush companion" fetchpriority="high"><figcaption>Punch and his orange mama</figcaption></div></figure>
+<div class="scene-tools"><span id="waveStatus" role="status" aria-live="polite">Tap Punch to say hello</span><button type="button" id="sceneToggle">Show photograph</button></div>
+</div>
 </section>
 </header>
 
