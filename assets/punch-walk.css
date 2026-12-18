@@ -1,0 +1,30 @@
+/* Illustrated scene. The hand and plush remain joined during the walk. */
+.scene-wrap[hidden],.hero-photo[hidden]{display:none!important}
+.scene-wrap{min-width:0}
+.scene-stage{position:relative;overflow:hidden;border:1px solid #d6b99d;border-radius:18px;background:radial-gradient(ellipse at 70% 23%,#fff6e4 0%,#efd8bc 65%,#dfb894 100%);box-shadow:0 18px 42px #593b2630}
+.wave-button{display:block;width:100%;padding:0;border:0;background:transparent;cursor:pointer;touch-action:manipulation;text-align:left;color:inherit}
+.wave-button:focus-visible{outline:3px solid #96502d;outline-offset:-5px;border-radius:18px}
+#punchScene svg{display:block;width:100%;height:auto;overflow:hidden}
+.scene-walk{transform-origin:0 0;animation:travel 3.2s ease-in-out infinite}
+.body-bob{animation:bob .64s ease-in-out infinite;transform-origin:0 0}
+.leg-back{transform-origin:0 0;animation:backStep .64s ease-in-out infinite}
+.leg-front{transform-origin:0 0;animation:frontStep .64s ease-in-out infinite}
+.toy-sway{transform-origin:350px 270px;animation:toySway .64s ease-in-out infinite}
+.wave-arm{transform-origin:464px 196px}
+.is-waving .wave-arm{animation:waveHello 2.4s ease-in-out both}
+@keyframes backStep{0%,100%{transform:translate(402px,264px) rotate(-23deg)}50%{transform:translate(402px,264px) rotate(20deg)}}
+@keyframes frontStep{0%,100%{transform:translate(443px,267px) rotate(23deg)}50%{transform:translate(443px,267px) rotate(-20deg)}}
+@keyframes bob{0%,50%,100%{transform:translateY(0)}25%,75%{transform:translateY(-3px)}}
+@keyframes toySway{0%,100%{transform:rotate(-.7deg)}50%{transform:rotate(.7deg)}}
+@keyframes travel{0%,100%{transform:translateX(0)}50%{transform:translateX(8px)}}
+@keyframes waveHello{0%,100%{transform:rotate(0)}18%{transform:rotate(-110deg)}30%,54%,78%{transform:rotate(-95deg)}42%,66%{transform:rotate(-120deg)}87%{transform:rotate(-105deg)}}
+.scene-caption{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:11px 16px 15px;color:#654630;font-size:13px}
+.scene-caption strong{font:italic 19px Georgia,serif}
+.scene-tools{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:10px;flex-wrap:wrap}
+.scene-tools button{border:1px solid #aa8b77;background:transparent;color:#503328;border-radius:7px;padding:7px 12px;cursor:pointer;font-size:13px}
+.scene-tools button:focus-visible{outline:3px solid #96502d;outline-offset:2px}
+.scene-tools span{font-size:12px;color:#68564a}
+@media(prefers-reduced-motion:reduce){
+ .scene-walk,.body-bob,.leg-back,.leg-front,.toy-sway{animation:none!important}
+ .is-waving .wave-arm{animation:none!important;transform:rotate(-110deg)}
+}
