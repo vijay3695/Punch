@@ -195,10 +195,7 @@ footer .footer-inner>div:last-child{max-width:440px;color:#d7c3b7;text-align:rig
 @media(max-width:1120px){
  .hero{grid-template-columns:minmax(0,.9fr) minmax(360px,1.1fr);gap:38px}
  .early-grid{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:24px}
- .toolbar{grid-template-columns:minmax(180px,1fr) repeat(3,minmax(0,1fr));}
- .toolbar .all-btn{grid-column:2}
- .toolbar #officialBtn{grid-column:3}
- .toolbar .clear-btn{grid-column:4}
+ .toolbar{grid-template-columns:minmax(180px,1fr) minmax(150px,1fr) minmax(130px,.8fr) auto auto auto;}
  .layout{grid-template-columns:minmax(250px,285px) minmax(0,1fr);gap:22px}
  .video{grid-template-columns:minmax(150px,34%) minmax(0,1fr);gap:14px}
 }
@@ -369,7 +366,6 @@ footer .footer-inner>div:last-child{max-width:440px;color:#d7c3b7;text-align:rig
 <div class="searchbox"><input id="search" type="search" placeholder="Search a title, creator or date…" aria-label="Search video archive"></div>
 <select id="creatorFilter" aria-label="Filter by creator"><option value="">All creators</option></select>
 <select id="videoTypeFilter" aria-label="Filter by video format"><option value="">All formats</option><option value="video">Videos</option><option value="short">Shorts</option><option value="unknown">Needs classification</option></select>
-<select id="sortFilter" aria-label="Sort archive results"><option value="views">Most viewed</option><option value="upload-newest">Recently uploaded</option><option value="upload-oldest">Oldest upload</option><option value="creator">Creator A–Z</option></select>
 <button id="allBtn" class="all-btn" type="button">All videos</button>
 <button id="officialBtn" type="button">Official zoo videos</button>
 <button id="clearBtn" class="clear-btn" type="button">Clear filters</button>
@@ -416,7 +412,7 @@ $('monthSelect').onchange=e=>{let a=e.target.value.split('-').map(Number);view=n
 $('search').oninput=e=>{q=e.target.value;pageSize=36;renderResults()};
 $('creatorFilter').onchange=e=>{creator=e.target.value;pageSize=36;renderResults()};
 $('videoTypeFilter').onchange=e=>{videoType=e.target.value;pageSize=36;renderResults()};
-$('sortFilter').onchange=e=>{sortMode=e.target.value;pageSize=36;renderResults()};
+
 function restoreUrlState(){const p=new URLSearchParams(location.search),date=p.get('date');if(date&&/^\d{4}-\d{2}-\d{2}$/.test(date)){const d=new Date(date+'T12:00:00');if(!Number.isNaN(d.getTime())&&d>=START&&d<=END){selected=d;view=new Date(d.getFullYear(),d.getMonth(),1)}}allMode=p.get('view')==='all';q=p.get('q')||'';creator=p.get('creator')||'';videoType=['video','short','unknown'].includes(p.get('format'))?p.get('format'):'';$('search').value=q;$('creatorFilter').value=creator;$('videoTypeFilter').value=videoType}
 function syncUrl(){const p=new URLSearchParams();if(allMode)p.set('view','all');else p.set('date',key(selected));if(q)p.set('q',q);if(creator)p.set('creator',creator);if(videoType)p.set('format',videoType);const query=p.toString();history.replaceState(null,'',location.pathname+(query?'?'+query:'')+location.hash)}
 async function init(){try{let r=await fetch('archive/PUNCH_DAYS_VIDEO_INDEX.csv?v=20261217-yuriwa-before-viral-v20');if(!r.ok)throw Error('Archive request failed');records=parseCSV(await r.text());let dates=approved().map(r=>r.archive_date).sort();if(dates.length){END=new Date(dates.at(-1)+'T12:00:00');$('rangeNote').textContent='Timeline begins July 26, 2025 to December 11, 2026';}let names=[...new Set(approved().map(r=>r.channel))].sort();$('creatorFilter').innerHTML='<option value="">All creators</option>'+names.map(n=>'<option value="'+esc(n)+'">'+esc(n)+'</option>').join('');$('statVideos').textContent=approved().length.toLocaleString();$('statCreators').textContent=names.length.toLocaleString();let days=Math.round((Date.UTC(END.getFullYear(),END.getMonth(),END.getDate())-Date.UTC(START.getFullYear(),START.getMonth(),START.getDate()))/86400000)+1;$('statDays').textContent=days.toLocaleString();let latest=dates.at(-1)||'2026-12-11';selected=new Date(latest+'T12:00:00');view=new Date(selected.getFullYear(),selected.getMonth(),1);restoreUrlState();if(!names.includes(creator))creator='';$('creatorFilter').value=creator;render()}catch(e){$('results').innerHTML='<div class="empty"><strong>Archive could not load</strong><p>The video index could not be reached. Check your connection and try again.</p><button class="empty-reset" id="retryArchive" type="button">Try again</button></div>';$('retryArchive').onclick=()=>location.reload()}}
