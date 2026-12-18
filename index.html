@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#2d1d19">
 <link rel="icon" type="image/webp" href="assets/punch-icon.webp">
 <meta name="description" content="Explore Punch-kun's day-by-day video archive, organised by filming date and creator.">
-<title>Punch Days: A little moment, forever</title>
+<title>Punch Days | Video archive</title>
 <style>
 :root{
   color-scheme:light;
@@ -383,7 +383,7 @@ footer .footer-inner>div:last-child{max-width:440px;color:#d7c3b7;text-align:rig
 </section>
 </div>
 </main>
-<footer id="about"><div class="footer-inner"><div><div class="footbrand">Punch Days</div>Made with care, for everyone who remembers.</div><div>Original videos stay on YouTube. Filming dates take priority over upload dates.</div></div></footer>
+<footer id="about"><div class="footer-inner"><div><div class="footbrand">Punch Days</div>A day-by-day collection of Punch videos.</div><div>Original videos stay on YouTube. Filming dates take priority over upload dates.</div></div></footer>
 <script>
 let START=new Date(2025,6,26),END=new Date(2026,11,11);
 let view=new Date(2026,11,1),selected=new Date(2026,11,11),records=[],allMode=false,q='',creator='',videoType='',pageSize=36;
@@ -415,7 +415,7 @@ $('videoTypeFilter').onchange=e=>{videoType=e.target.value;pageSize=36;renderRes
 
 function restoreUrlState(){const p=new URLSearchParams(location.search),date=p.get('date');if(date&&/^\d{4}-\d{2}-\d{2}$/.test(date)){const d=new Date(date+'T12:00:00');if(!Number.isNaN(d.getTime())&&d>=START&&d<=END){selected=d;view=new Date(d.getFullYear(),d.getMonth(),1)}}allMode=p.get('view')==='all';q=p.get('q')||'';creator=p.get('creator')||'';videoType=['video','short','unknown'].includes(p.get('format'))?p.get('format'):'';$('search').value=q;$('creatorFilter').value=creator;$('videoTypeFilter').value=videoType}
 function syncUrl(){const p=new URLSearchParams();if(allMode)p.set('view','all');else p.set('date',key(selected));if(q)p.set('q',q);if(creator)p.set('creator',creator);if(videoType)p.set('format',videoType);const query=p.toString();history.replaceState(null,'',location.pathname+(query?'?'+query:'')+location.hash)}
-async function init(){try{let r=await fetch('archive/PUNCH_DAYS_VIDEO_INDEX.csv?v=20261217-yuriwa-before-viral-v20');if(!r.ok)throw Error('Archive request failed');records=parseCSV(await r.text());let dates=approved().map(r=>r.archive_date).sort();if(dates.length){END=new Date(dates.at(-1)+'T12:00:00');$('rangeNote').textContent='Timeline begins July 26, 2025 to December 11, 2026';}let names=[...new Set(approved().map(r=>r.channel))].sort();$('creatorFilter').innerHTML='<option value="">All creators</option>'+names.map(n=>'<option value="'+esc(n)+'">'+esc(n)+'</option>').join('');$('statVideos').textContent=approved().length.toLocaleString();$('statCreators').textContent=names.length.toLocaleString();let days=Math.round((Date.UTC(END.getFullYear(),END.getMonth(),END.getDate())-Date.UTC(START.getFullYear(),START.getMonth(),START.getDate()))/86400000)+1;$('statDays').textContent=days.toLocaleString();let latest=dates.at(-1)||'2026-12-11';selected=new Date(latest+'T12:00:00');view=new Date(selected.getFullYear(),selected.getMonth(),1);restoreUrlState();if(!names.includes(creator))creator='';$('creatorFilter').value=creator;render()}catch(e){$('results').innerHTML='<div class="empty"><strong>Archive could not load</strong><p>The video index could not be reached. Check your connection and try again.</p><button class="empty-reset" id="retryArchive" type="button">Try again</button></div>';$('retryArchive').onclick=()=>location.reload()}}
+async function init(){try{let r=await fetch('archive/PUNCH_DAYS_VIDEO_INDEX.csv?v=20261217-yuriwa-before-viral-v20');if(!r.ok)throw Error('Archive request failed');records=parseCSV(await r.text());let dates=approved().map(r=>r.archive_date).sort();if(dates.length){END=new Date(dates.at(-1)+'T12:00:00');$('rangeNote').textContent='July 26, 2025 – December 11, 2026';}let names=[...new Set(approved().map(r=>r.channel))].sort();$('creatorFilter').innerHTML='<option value="">All creators</option>'+names.map(n=>'<option value="'+esc(n)+'">'+esc(n)+'</option>').join('');$('statVideos').textContent=approved().length.toLocaleString();$('statCreators').textContent=names.length.toLocaleString();let days=Math.round((Date.UTC(END.getFullYear(),END.getMonth(),END.getDate())-Date.UTC(START.getFullYear(),START.getMonth(),START.getDate()))/86400000)+1;$('statDays').textContent=days.toLocaleString();let latest=dates.at(-1)||'2026-12-11';selected=new Date(latest+'T12:00:00');view=new Date(selected.getFullYear(),selected.getMonth(),1);restoreUrlState();if(!names.includes(creator))creator='';$('creatorFilter').value=creator;render()}catch(e){$('results').innerHTML='<div class="empty"><strong>Archive could not load</strong><p>The video index could not be reached. Check your connection and try again.</p><button class="empty-reset" id="retryArchive" type="button">Try again</button></div>';$('retryArchive').onclick=()=>location.reload()}}
 init();
 </script>
 </body>
