@@ -6,9 +6,9 @@ Delivery target:  C:\Users\harsh\OneDrive\Desktop\vijay\V1\Punch&Paws
 
 MASTER FILES (root of delivery folder)
 - MASTER_CREATOR_AUDIT_REGISTER.csv     27 creators, exact metric keys per spec
-- MASTER_PUNCH_CANDIDATES.csv           8,476 audited candidate rows (22 audit cols + _slug)
-- MASTER_UNRESOLVED_VIDEOS.csv          unresolved rows
-- PROPOSED_ARCHIVE_ADDITIONS.csv        2,207 NEW included rows, exact 14 archive columns
+- MASTER_PUNCH_CANDIDATES.csv           8,520 audited candidate rows (22 audit cols + _slug)
+- MASTER_UNRESOLVED_VIDEOS.csv          3,742 unresolved rows
+- PROPOSED_ARCHIVE_ADDITIONS.csv        2,211 NEW included rows, exact 14 archive columns
 - NEW_CREATOR_LEADS.csv                 verified / pending / rejected lead record
 - MASTER_AUDIT_SUMMARY.md               totals, per-creator register, findings, gaps, leads
 - NEW_CREATOR_LEADS_SCAN_RAW.json       raw YouTube search scan (96 hits / 48 channels)
