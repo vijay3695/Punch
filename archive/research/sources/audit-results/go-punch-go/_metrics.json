@@ -13,14 +13,14 @@
   "total_uploads_enumerated": 272,
   "total_uploads_reviewed": 272,
   "punch_candidates": 272,
-  "included": 34,
+  "included": 35,
   "excluded": 0,
-  "research_only": 238,
+  "research_only": 237,
   "pending": 216,
   "playlists_checked": 0,
   "catalogue_complete": "complete (272 uploads enumerated; description/date re-audit remains partial)",
   "earliest_upload_date": "2026-03-21",
   "latest_upload_date": "2026-12-18",
   "earliest_verified_filming_date": "2026-04-04",
-  "remaining_gaps": "272 uploads enumerated. Date/description review status after additional mirrored-page checks on 2026-12-19: 56 reviewed, 216 pending. Seven recent descriptions were re-fetched; four previously pending rows moved to reviewed (their visible descriptions contained no explicit filming date), while three were already reviewed. Exact filming dates remain 35, approximate periods 1, unknown dates 236 (216 pending + 20 reviewed without exact dates). No footage visually reviewed in this pass. Never infer filming date from upload date."
+  "remaining_gaps": "272 uploads enumerated. Date/description review status after mirrored-page checks on 2026-12-19: 56 reviewed, 216 pending. Four previously pending descriptions were resolved as checked with no exact filming date. A separate reconciliation found an explicit Nov 28 filming date for g-9BtVRuqmQ; its stale research_only decision was corrected to included. Seven legacy upload-date fallbacks were removed from the dated calendar. Exact filming dates remain 35, approximate periods 1, unknown dates 236 (216 pending + 20 reviewed without exact dates). No footage was visually reviewed in this pass. Never infer filming date from upload date."
 }
