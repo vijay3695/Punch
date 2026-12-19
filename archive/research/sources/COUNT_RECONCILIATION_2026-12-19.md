@@ -33,3 +33,18 @@ These reconciliations correct counts only. They do **not** certify all 2,211 pro
   - Upload-date fallback: **2**
 - Separate title-byte-exact check: **2,207/2,207 checked** (not proposal count)
 - Master decision totals as recorded in the report: included **2,421**, excluded **2,359**, research_only **3,707**, pending **33** (sum **8,520**).
+
+
+## Published website count — exact reproduction (2026-12-19)
+
+The website's `approved()` function in `index.html` is the authoritative display filter. Applied verbatim to `archive/PUNCH_DAYS_VIDEO_INDEX.csv`:
+
+- Canonical CSV data rows: **3,033**.
+- Rows with no `archive_date`: **95**.
+- Rows rejected by `eligibility_status !== included`: **11**.
+- Remaining rows filtered for `channel_type` (`news/media`, `unknown`) or unapproved `upload-date` basis: **0**.
+- Rows displayed by the website: **2,927**.
+- Extracted YouTube video IDs among displayed rows: **2,927 unique IDs; 0 duplicates; 0 missing IDs**.
+- Displayed filming-date range: **2025-11-23 through 2026-12-11**. The archive's requested timeline starts earlier, but this does not mean every date has a video.
+
+The previously stated **2,990** figure is not reproducible from the canonical index and must not be used. It was an unsupported count. The website's headline count is calculated at runtime from the exact `approved()` filter, not hardcoded.
