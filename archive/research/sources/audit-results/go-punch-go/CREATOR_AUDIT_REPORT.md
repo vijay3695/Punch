@@ -137,9 +137,9 @@ No upload in the enumerated catalogue was reported unavailable in the fetched me
 …and 160 more rows in `UNRESOLVED_VIDEOS.csv`.
 
 ## 11. Catalogue gaps & completeness statement
-**Completeness:** `complete`. Complete uploads-playlist enumeration (271 uploads, all long-form Videos; no Shorts/Live tabs); metadata for all 271 fetched 2026-12-17. Filming dates are stated explicitly for only a minority of uploads; the rest remain research_only pending an explicit filming-date statement. Existing archive rows for this channel used upload-date for several IDs — per the audit rule upload_date is only allowed for Cheeky Punch, so those IDs are research_only here and flagged as a date-basis conflict with the existing archive.
+**Completeness:** `complete`. Current uploads-playlist enumeration: 272 long-form uploads through 2026-12-18; no Shorts/Live tabs. Metadata records reviewed through 2026-12-19. Filming dates are stated explicitly for only a minority of uploads; the rest remain research_only pending an explicit filming-date statement. Existing archive rows for this channel used upload-date for several IDs — per the audit rule upload_date is only allowed for Cheeky Punch, so those IDs are research_only here and flagged as a date-basis conflict with the existing archive.
 
 ## 12. Notes
-- The channel is a Punch-focused long-form documentary channel; all 271 uploads are Punch-related (regular videos).
+- The channel is a Punch-focused long-form documentary channel; 272 regular-video uploads are enumerated.
 - Provenance: channel's own zoo-visit footage unless the description cites outside sources (official X / press), in which case footage_type=commentary.
 
