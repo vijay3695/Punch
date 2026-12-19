@@ -4,7 +4,7 @@
 Punch Days is a public, evidence-led visual archive of Punch-kun's recorded life and the people who filmed and shared moments. It is not a SaaS dashboard, a news portal, or a generic fan landing page.
 
 ## Design Read
-- **Identity:** a visitor-built natural-history record of Punch-kun, combining dated footage, keeper records, and community photographs.
+- **Identity:** an independent natural-history archive of Punch-kun, combining dated original footage and keeper records.
 - **Personality:** observant, affectionate, calm, documentary rather than promotional.
 - **ENERGY:** 2/5. Quiet confidence; real photographs carry the emotional weight.
 - **RHYTHM:** 3/5. The early-life story, archive controls, calendar, and video feed each need a distinct composition because they serve different reading tasks.
@@ -32,7 +32,6 @@ Punch Days is a public, evidence-led visual archive of Punch-kun's recorded life
 ## Information architecture
 1. Identity and concise purpose.
 2. Early-life context and official retrospective material, with filming date distinguished from upload date.
-3. Community photo collection, with permission and attribution handled honestly.
 4. Find a moment: date/calendar, creator filter, title search, and clear filter state.
 5. Video results grouped by creator and date, sorted by views only when a verified view snapshot exists.
 6. Credits, source notes, methodology, and limitations.
