@@ -14,13 +14,13 @@
  "total_uploads_reviewed": 271,
  "punch_candidates": 271,
  "included": 34,
- "excluded": 17,
- "research_only": 220,
+ "excluded": 0,
+ "research_only": 237,
  "pending": 0,
  "playlists_checked": 0,
  "catalogue_complete": "complete",
  "earliest_upload_date": "2026-03-21",
  "latest_upload_date": "2026-12-17",
  "earliest_verified_filming_date": "2026-04-04",
- "remaining_gaps": "Complete uploads-playlist enumeration (271 uploads, all long-form Videos; no Shorts/Live tabs); metadata for all 271 fetched 2026-12-17. Filming dates are stated explicitly for only a minority of uploads; the rest remain research_only pending an explicit filming-date statement. Existing archive rows for this channel used upload-date for several IDs — per the audit rule upload_date is only allowed for Cheeky Punch, so those IDs are research_only here and flagged as a date-basis conflict with the existing archive."
+ "remaining_gaps": "Complete uploads-playlist enumeration (271 uploads, all long-form Videos; no Shorts/Live tabs); metadata for all 271 fetched 2026-12-17. Filming dates are stated explicitly for only a minority of uploads; the rest remain research_only pending an explicit filming-date statement. All 17 commentary-format uploads are preserved as research_only because this is an individual creator channel, not a news/media outlet; no original enclosure footage or filming date has been verified for those items."
 }
