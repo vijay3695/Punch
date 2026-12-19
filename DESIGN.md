@@ -65,3 +65,7 @@ Punch Days is a public, evidence-led visual archive of Punch-kun's recorded life
 - Punch Days is not affiliated with the third-party fan gallery mentioned in earlier project notes.
 - Do not link, credit, embed, reproduce, or use content from that gallery.
 - Use only independently verified, permitted sources and materials supplied directly by the project owner. Record provenance for every visual reference.
+
+
+## Source independence
+Punch Days is an independent project. Do not use, link to, reproduce, credit, or imply affiliation with the separate `thankyou-punch.pages.dev` project. Do not include its photos or user-submitted content.
