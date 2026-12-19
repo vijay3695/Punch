@@ -6,19 +6,19 @@
 
 ## Current index snapshot
 
-Counts are calculated from the canonical video CSV on 2026-12-19.
+Counts are calculated from the canonical video CSV on 2026-12-19 using the exact website inclusion filter.
 
 | Measure | Current value |
 |---|---:|
-| Unique YouTube video records | 3,031 |
-| Records with an exact ISO archive date | 3,002 |
-| Records without an exact archive date | 29 |
-| Public-calendar eligible records | 2,990 |
-| Creators represented in public-calendar records | 40 |
-| Calendar dates with at least one public-calendar record | 240 |
+| Unique YouTube video records | 3,033 |
+| Records with an exact ISO archive date | 2,938 |
+| Records without an exact archive date | 95 |
+| Public-calendar eligible records | 2,927 |
+| Creators represented in public-calendar records | 35 |
+| Calendar dates with at least one public-calendar record | 232 |
 | Dates in the full calendar window | 504 |
 
-These figures do not mean every creator or filming date has been found. The 2,187 additions imported on 2026-12-19 were matched to the creator audit and fall inside the archive window. The 24 remaining proposal rows dated after 2026-12-11 remain in the research proposal file and are not displayed on this calendar. Exact dates can include the explicitly approved Cheeky Punch upload-date fallback; distinguish filming evidence from upload-date evidence.
+These are structural counts from the current CSV and the exact website inclusion filter, not a claim that every creator or filming date has been found. The 3,033 rows have unique YouTube video IDs. The 2,927 public-calendar records include the explicitly approved Cheeky Punch upload-date fallback; distinguish filming evidence from upload-date evidence. A record count is not a count of independently verified filming days.
 
 ## Source of truth and file roles
 
