@@ -16,11 +16,12 @@ The remaining 24 proposals have archive dates after 2026-12-11. They remain in t
 
 ## Rebuilt outputs
 
-- Canonical index: 3,031 unique video rows.
-- Public-calendar eligible rows: 2990.
-- Exact archive-date rows: 3002; blank-date rows: 29.
-- Public creators: 40.
-- Dates with at least one public-calendar video: 240 of 504.
+- Canonical index: 3,033 unique video rows.
+- Public-calendar eligible rows: 2,927 (exact website inclusion filter; includes 61 explicitly approved Cheeky Punch upload-date entries).
+- Exact archive-date rows: 2,938; blank-date rows: 95.
+- Public creators: 35.
+- Dates with at least one public-calendar video: 232 of 504.
+- These are row counts, not proof that all filming dates or creators have been found. Each record's evidence status remains governed by its row-level review fields.
 - Daily coverage and daily/monthly counts were regenerated from the canonical index; existing per-day search-status notes were preserved for the 504-day window.
 - Website CSV cache key was bumped and same-day creator groups are ordered by highest view count, then creator name; videos within a creator remain ordered by views.
 
