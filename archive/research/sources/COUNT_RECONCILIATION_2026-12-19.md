@@ -48,3 +48,7 @@ The website's `approved()` function in `index.html` is the authoritative display
 - Displayed filming-date range: **2025-11-23 through 2026-12-11**. The archive's requested timeline starts earlier, but this does not mean every date has a video.
 
 The previously stated **2,990** figure is not reproducible from the canonical index and must not be used. It was an unsupported count. The website's headline count is calculated at runtime from the exact `approved()` filter, not hardcoded.
+
+
+## Verified live-index count check — 2026-12-19
+The canonical `archive/PUNCH_DAYS_VIDEO_INDEX.csv` was fetched from `main` and parsed row by row. It contains **3,033 rows**, **3,033 distinct video URLs**, and no duplicate video URLs. Applying the exact public website predicate (`archive_date` present, `eligibility_status=included`, channel type not `news/media` or `unknown`, and upload-date entries allowed only for `Cheeky Punch`) yields **2,927 indexed records**. This is a database row count, not proof that 2,927 videos were independently watched or visually verified. The previously stated **2,990** count was unsupported and must not be repeated. The live page counter should say “Indexed records” rather than imply complete video verification.
