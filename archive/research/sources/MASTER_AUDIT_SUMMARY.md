@@ -63,7 +63,7 @@
 ## 3. Key findings
 
 - **Cheeky Punch** (user-approved content): 68 uploads, 65 included with explicit `date_basis=upload_date` fallback (3 memorial/aftermath clips excluded — Punch not confirmed on screen). Footage is apparent reupload/aggregation; original footage NOT claimed.
-- **Go, Punch, go!**: 271 uploads, all Punch-focused long-form. 34 included with explicit filming dates in descriptions; 237 research_only. All 17 commentary-format uploads are retained as creator-upload research references, not excluded as news channels; this is an individual creator channel. No filming date or original enclosure footage has been verified for those 17 items.
+- **Go, Punch, go!**: 272 uploads through 2026-12-18, all long-form. 34 included with explicit filming dates in descriptions; 238 research_only. All 17 commentary-format uploads are retained as creator-upload research references, not excluded as news channels; this is an individual creator channel. The Dec 10 upload says its footage is from late November; the Dec 18 upload explicitly says November 15. Neither is assigned an invented date.
 - **あつの動物バンザイ** / **あつの気ままLIFE**: sister channels with same-title cross-posts. 646 + 239 included; `same_footage_as` records cross-post twin IDs. 33 kimama rows pending (watch page unavailable at fetch).
 - **おうちで動物園**: 15,945 uploads enumerated (largest channel); 1,225 Punch-titled uploads with metadata audited — 150 included, 1,075 research_only (most 番外編 have no date), 179 description-only mentions flagged uncertain.
 - **HIRO@sea**: 352 Punch-related candidates; 243 included, 17 excluded (news/illness-death reporting), 92 research_only.
