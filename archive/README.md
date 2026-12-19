@@ -1,24 +1,24 @@
 # Punch Days — archive guide
 
-**Last reconciled:** 2026-12-16  
+**Last reconciled:** 2026-12-19
 **Archive window:** 2025-07-26 through 2026-12-11 (504 calendar dates)  
 **Primary data source:** [`PUNCH_DAYS_VIDEO_INDEX.csv`](PUNCH_DAYS_VIDEO_INDEX.csv)
 
 ## Current index snapshot
 
-Counts are calculated from the canonical video CSV on 2026-12-16.
+Counts are calculated from the canonical video CSV on 2026-12-19.
 
 | Measure | Current value |
 |---|---:|
-| Unique YouTube video records | 325 |
-| Records with an exact ISO archive date | 303 |
-| Records without an exact archive date | 22 |
-| Public-calendar eligible records | 295 |
-| Creators represented in public-calendar records | 25 |
-| Calendar dates with at least one public-calendar record | 136 |
+| Unique YouTube video records | 3,031 |
+| Records with an exact ISO archive date | 3,002 |
+| Records without an exact archive date | 29 |
+| Public-calendar eligible records | 2,990 |
+| Creators represented in public-calendar records | 40 |
+| Calendar dates with at least one public-calendar record | 240 |
 | Dates in the full calendar window | 504 |
 
-These figures do not mean every creator or filming date has been found. Exact dates can include publication-date fallbacks; distinguish filming evidence from upload-date evidence.
+These figures do not mean every creator or filming date has been found. The 2,187 additions imported on 2026-12-19 were matched to the creator audit and fall inside the archive window. The 24 remaining proposal rows dated after 2026-12-11 remain in the research proposal file and are not displayed on this calendar. Exact dates can include the explicitly approved Cheeky Punch upload-date fallback; distinguish filming evidence from upload-date evidence.
 
 ## Source of truth and file roles
 

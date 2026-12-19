@@ -1,0 +1,27 @@
+# Archive import — 2026-12-19
+
+## Imported
+
+- Added **2,187** unique video records from `PROPOSED_ARCHIVE_ADDITIONS.csv` to the canonical index.
+- The additions are within the public archive window: 2025-07-26 through 2026-12-11.
+- All 2,187 IDs were checked against the 8,520-row master candidate audit: each matched a record with `decision=included` and the same filming/archive date.
+- No proposal ID duplicated an existing canonical video ID.
+- The additions contain 1,213 title-dated records, 913 description-dated records, and 61 approved Cheeky Punch upload-date fallbacks.
+- Video formats: 1,014 regular videos and 1,173 Shorts.
+- Blank view counts were retained as blank; no view counts were invented.
+
+## Not imported into the current calendar
+
+The remaining 24 proposals have archive dates after 2026-12-11. They remain in the proposal/research CSV and were not discarded. Of these, 22 use explicit title/description dates after the cutoff and 2 Cheeky Punch records use the approved upload-date fallback. They can be reviewed separately if the archive window is extended.
+
+## Rebuilt outputs
+
+- Canonical index: 3,031 unique video rows.
+- Public-calendar eligible rows: 2990.
+- Exact archive-date rows: 3002; blank-date rows: 29.
+- Public creators: 40.
+- Dates with at least one public-calendar video: 240 of 504.
+- Daily coverage and daily/monthly counts were regenerated from the canonical index; existing per-day search-status notes were preserved for the 504-day window.
+- Website CSV cache key was bumped and same-day creator groups are ordered by highest view count, then creator name; videos within a creator remain ordered by views.
+
+This import validates record linkage, dates, IDs, schema, and audit decisions. It does not claim that every video was individually watched end-to-end; the creator verification report documents its sampling/re-fetch scope.
