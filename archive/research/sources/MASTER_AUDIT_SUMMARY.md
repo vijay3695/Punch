@@ -11,11 +11,11 @@
 | Total uploads enumerated (verified catalogue rows, unique video IDs) | 32,244 |
 | Uploads individually reviewed (candidate rows + reviewed non-candidates) | 8,487 |
 | Punch candidates audited | 8,520 |
-| Audit decisions: included (eligible) | 2,421 |
+| Audit decisions: included (eligible) | 2,422 |
 | Audit decisions: excluded | 2,359 |
-| Audit decisions: research_only | 3,707 |
+| Audit decisions: research_only | 3,706 |
 | Audit decisions: pending | 33 |
-| Proposed archive additions (NEW video IDs only, 14 archive columns) | 2,211 |
+| Proposed archive additions (NEW video IDs only, 14 archive columns) | 2,212 |
 | Unresolved rows (`MASTER_UNRESOLVED_VIDEOS.csv`) | 3,742 |
 | Audited candidate IDs already present in existing archive (any decision; included ones are not re-proposed) | 285 |
 | Included rows skipped because already in archive | 210 |
@@ -35,7 +35,7 @@ The creator-specific 272-upload reconciliation is the authoritative source for t
 | Measure | Count |
 |---|---:|
 | Uploads enumerated | 272 |
-| Classification decisions: included / excluded / research_only / pending decision | 34 / 0 / 238 / 0 |
+| Classification decisions: included / excluded / research_only / pending decision | 35 / 0 / 237 / 0 |
 | Date/description review complete | 56 |
 | Date/description review still pending | **216** |
 | Exact filming date recorded | 35 |
@@ -50,7 +50,7 @@ The November/December gap is material: only 7 records currently have exact Novem
 
 | Creator | Slug | Identity | Catalogue | Enumerated | Reviewed | Punch cands | Incl. | Excl. | Research | Pend. | Proposed | Earliest filming |
 |---|---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---|
-| Go, Punch, go! | `go-punch-go` | confirmed | complete* | 272 | 272 | 272 | 34 | 0 | 238 | 0 | 34 | 2026-04-04 |
+| Go, Punch, go! | `go-punch-go` | confirmed | complete* | 272 | 272 | 272 | 35 | 0 | 237 | 0 | 35 | 2026-04-04 |
 | パンチくんの成長日記(Punch's Growth Diary) | `panch-kun-diary` | confirmed | complete | 231 | 231 | 231 | 190 | 0 | 41 | 0 | 128 | 2026-03-04 |
 | あつの動物バンザイ | `atsu-animal-banzai` | confirmed | complete | 1,140 | 656 | 656 | 646 | 2 | 8 | 0 | 624 | 2026-03-01 |
 | あつの気ままLIFE | `atsu-kimama-life` | confirmed | complete | 2,279 | 323 | 356 | 239 | 0 | 84 | 33 | 237 | 2026-03-01 |
@@ -83,7 +83,7 @@ The November/December gap is material: only 7 records currently have exact Novem
 ## 3. Key findings
 
 - **Cheeky Punch** (user-approved content): 68 uploads, 65 included with explicit `date_basis=upload_date` fallback (3 memorial/aftermath clips excluded — Punch not confirmed on screen). Footage is apparent reupload/aggregation; original footage NOT claimed.
-- **Go, Punch, go!**: 272 uploads through 2026-12-18, all long-form. 34 included with explicit filming dates in descriptions; 238 research_only. All 17 commentary-format uploads are retained as creator-upload research references, not excluded as news channels; this is an individual creator channel. The Dec 10 upload says its footage is from late November; the Dec 18 upload explicitly says November 15. Neither is assigned an invented date.
+- **Go, Punch, go!**: 272 uploads through 2026-12-18, all long-form. 35 included with explicit filming dates in descriptions; 237 research_only. One stale research_only decision (`g-9BtVRuqmQ`) was corrected to included after the November 28 date statement was recovered. All 17 commentary-format uploads are retained as creator-upload research references, not excluded as news channels; this is an individual creator channel. The Dec 10 upload says its footage is from late November; the Dec 18 upload explicitly says November 15. Neither is assigned an invented date.
 - **あつの動物バンザイ** / **あつの気ままLIFE**: sister channels with same-title cross-posts. 646 + 239 included; `same_footage_as` records cross-post twin IDs. 33 kimama rows pending (watch page unavailable at fetch).
 - **おうちで動物園**: 15,945 uploads enumerated (largest channel); 1,225 Punch-titled uploads with metadata audited — 150 included, 1,075 research_only (most 番外編 have no date), 179 description-only mentions flagged uncertain.
 - **HIRO@sea**: 352 Punch-related candidates; 243 included, 17 excluded (news/illness-death reporting), 92 research_only.
