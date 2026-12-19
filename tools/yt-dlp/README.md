@@ -54,7 +54,7 @@ The script deliberately does **not** decide the archive date automatically. Revi
 
 1. An explicit filming date in the title takes priority.
 2. Otherwise, use an explicit filming date in the description.
-3. If neither gives a filming date, use the YouTube upload date and label it as an upload-date fallback.
+3. If neither gives a filming date, leave `archive_date` blank and mark the video for research. Never substitute upload date. The only exception is the user-approved Cheeky Punch channel; that exception must be explicitly labelled `upload-date` and must not be applied to other creators.
 4. If a title and description disagree, hold the video for manual review.
 5. If a video covers multiple days or only gives a month, keep it out of the dated calendar until a reliable exact date is established.
 
@@ -71,7 +71,7 @@ The metadata collector is not an ad blocker and does not play videos. For ad-fre
 - Respect YouTube's terms, creator rights and rate limits.
 - Do not use this tool to download, mirror or redistribute creators' videos.
 - Do not treat view counts as timeless: retain the time/date when a count was checked.
-- Do not infer filming dates from upload timestamps when the title or description is silent.
+- Do not infer filming dates from upload timestamps when the title or description is silent. Silence means unknown, not upload-date fallback.
 
 ## Full Atsu-channel audit
 
