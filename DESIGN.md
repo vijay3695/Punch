@@ -59,3 +59,9 @@ Punch Days is a public, evidence-led visual archive of Punch-kun's recorded life
 - Test at 360px, 390px, 768px, and desktop widths.
 - Check Japanese title wrapping, calendar overflow, gallery loading, contrast, focus visibility, empty states, and real link destinations.
 - Do not claim browser testing or visual verification unless it was actually performed.
+
+
+## Source independence
+- Punch Days is not affiliated with the third-party fan gallery mentioned in earlier project notes.
+- Do not link, credit, embed, reproduce, or use content from that gallery.
+- Use only independently verified, permitted sources and materials supplied directly by the project owner. Record provenance for every visual reference.
