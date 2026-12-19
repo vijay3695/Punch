@@ -30,7 +30,7 @@
 
 ## 4. Punch candidates
 - Punch candidates identified and audited: **271** of 271 uploads
-- Decisions: **included 34** · excluded 16 · research_only 221 · pending 0
+- Decisions: **included 34** · excluded 0 · research_only 237 · pending 0
 - Earliest verified filming date: 2026-04-04
 
 ## 5. Punch visibility & review depth
