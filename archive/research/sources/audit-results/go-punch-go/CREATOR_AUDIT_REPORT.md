@@ -137,7 +137,7 @@ No upload in the enumerated catalogue was reported unavailable in the fetched me
 …and 160 more rows in `UNRESOLVED_VIDEOS.csv`.
 
 ## 11. Catalogue gaps & completeness statement
-**Completeness:** `complete`. Current uploads-playlist enumeration: 272 long-form uploads through 2026-12-18; no Shorts/Live tabs. Metadata records reviewed through 2026-12-19. Filming dates are stated explicitly for only a minority of uploads; the rest remain research_only pending an explicit filming-date statement. Existing archive rows for this channel used upload-date for several IDs — per the audit rule upload_date is only allowed for Cheeky Punch, so those IDs are research_only here and flagged as a date-basis conflict with the existing archive.
+**Catalogue enumeration:** `272` long-form uploads through 2026-12-18; no Shorts/Live tabs were found in the checked channel listing. **Filming-date audit completeness: NOT COMPLETE.** 236 uploads remain pending a fresh description check; one additional upload has only an approximate late-November filming period. Do not publish this creator's calendar coverage as complete. Existing archive rows for this channel used upload-date for several IDs and are flagged as date-basis conflicts.
 
 ## 12. Notes
 - The channel is a Punch-focused long-form documentary channel; 272 regular-video uploads are enumerated.
