@@ -24,11 +24,13 @@
 **Proposed additions by date basis:** `title` 1,226, `description` 922, `upload-date` 63. The separate title-byte-exact check in `VERIFICATION_REPORT.md` covers 2,207 rows; it is not the proposal row count.  
 **Proposed additions by video type:** `short` 1,174, `video` 1,037. There are 24 rows with `archive_date` after 2026-12-11; 22 use explicit title/description dates (2026-12-12 through 2026-12-17), while 2 are Cheeky Punch upload-date fallbacks and must not be interpreted as filming dates.
 
+**Go, Punch, go! correction:** the creator-specific catalogue was extended to 272 uploads through 2026-12-18. Seven individual-creator commentary rows previously marked `excluded` in the large master candidate CSV are authoritatively overridden to `research_only` in `archive/research/sources/CLASSIFICATION_OVERRIDES.csv`; the new Dec 18 upload `6kDxNELrEWw` is also recorded there as research_only with a description-confirmed filming date of 2026-11-15. The large `MASTER_PUNCH_CANDIDATES.csv` itself remains stale for these rows and must not be treated as authoritative for them until it is reconciled. `*` Catalogue count includes the additional Dec 18 upload.
+
 ## 2. Per-creator register
 
 | Creator | Slug | Identity | Catalogue | Enumerated | Reviewed | Punch cands | Incl. | Excl. | Research | Pend. | Proposed | Earliest filming |
 |---|---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---|
-| Go, Punch, go! | `go-punch-go` | confirmed | complete | 271 | 271 | 271 | 34 | 17 | 220 | 0 | 34 | 2026-04-04 |
+| Go, Punch, go! | `go-punch-go` | confirmed | complete* | 272 | 272 | 272 | 34 | 0 | 238 | 0 | 34 | 2026-04-04 |
 | パンチくんの成長日記(Punch's Growth Diary) | `panch-kun-diary` | confirmed | complete | 231 | 231 | 231 | 190 | 0 | 41 | 0 | 128 | 2026-03-04 |
 | あつの動物バンザイ | `atsu-animal-banzai` | confirmed | complete | 1,140 | 656 | 656 | 646 | 2 | 8 | 0 | 624 | 2026-03-01 |
 | あつの気ままLIFE | `atsu-kimama-life` | confirmed | complete | 2,279 | 323 | 356 | 239 | 0 | 84 | 33 | 237 | 2026-03-01 |
