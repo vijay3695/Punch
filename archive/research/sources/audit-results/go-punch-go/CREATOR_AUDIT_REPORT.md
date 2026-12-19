@@ -20,7 +20,7 @@
 - **Verified (enumerated) upload count:** 272
 - Catalogue status: **complete**
 - Regular videos: 272 enumerated / 272 reviewed · Shorts: 0 enumerated / 0 reviewed · Livestreams: 0 enumerated / 0 reviewed
-- Total uploads reviewed (individually examined, incl. candidates): 272 of 272
+- Total uploads enumerated: 272. Description/date re-audit remains incomplete; 26 descriptions were independently re-fetched and cross-checked in the 2026-12-19 pass.
 - Earliest / latest upload (JST): 2026-03-21 → 2026-12-18
 
 ## 3. Playlists
@@ -30,18 +30,18 @@
 
 ## 4. Punch candidates
 - Punch candidates identified and audited: **272** of 272 uploads
-- Decisions: **included 34** · excluded 0 · research_only 238 · pending 0
+- Decisions: **included 34** · excluded 0 · research_only 238. Current review statuses: **reviewed 53** · **pending 219**.
 - Earliest verified filming date: 2026-04-04
 
 ## 5. Punch visibility & review depth
 - Punch visibility was accepted as `yes` only when title/description (or saved frames) explicitly describes Punch appearing in the footage; news/commentary or memorial videos about Punch without evidence of Punch on screen are retained as `research_only` unless the channel itself is a news/media outlet or the item is otherwise clearly outside scope; do not conflate an individual creator's commentary upload with a news-channel upload.
 - The prior 272-row pass is **not a completed description-by-description re-audit**. The December 10 error proves that date evidence was missed. Do not treat blank `date_evidence` as proof that a description contains no filming date.
-- 236 uploads with no captured date evidence are now `review_status=pending`; their descriptions must be re-fetched and checked individually. No candidate is claimed as visually watched unless frames are saved in `_raw`/`_frames`.
-- Saved visual evidence on disk: none saved for this creator. Metadata records are not visual verification.
+- On 2026-12-19, 26 descriptions were independently re-fetched from mirrored video pages. This pass updated their audit/inventory/unresolved records. Current `review_status` counts: 53 reviewed, 219 pending. The 53 reviewed includes earlier reviewed rows; only the 26 listed in the latest cross-check pass were independently re-fetched in that pass.
+- No candidate is claimed as visually watched unless frames are saved in `_raw`/`_frames`. Saved visual evidence on disk: none saved for this creator. Metadata records are not visual verification.
 
 ## 6. Date basis breakdown (audit rows)
-- `unknown`: 236 (pending description recheck)
-- `description`: 35 (34 previously included, plus the 2026-11-15 date found on the 2026-12-18 upload)
+- `unknown`: 236 (includes descriptions that were checked but did not state a date, plus records still awaiting recheck)
+- `description`: 35 (includes newly re-fetched explicit filming dates)
 - `approximate-description`: 1 (late November 2026; no exact day)
 
 ## 7. Provenance breakdown (audit rows)
@@ -69,7 +69,7 @@ No upload in the enumerated catalogue was reported unavailable in the fetched me
 ## 10. December upload reconciliation (checked 2026-12-19)
 - The 2026-12-18 upload `6kDxNELrEWw` is recorded with its explicit filming date, **2026-11-15**; it remains pending visual confirmation and is not assigned to December 18.
 - The 2026-12-10 upload `ckyovwVXjsI` says `Filmed: Late November 2026`. This is an approximate filming period, not an exact calendar day; it must not be placed on a guessed November date.
-- The 2026-12-01 through 2026-12-09 uploads still have no verified filming date in the current audit data. Their upload dates must not be substituted. These records remain pending.
+- The Dec 1–9 uploads have now had several descriptions re-fetched: `gm2n7KogasM` explicitly says Dec 6; `IF_o-OlsUB4` and `qcT7hsU6kdM` do not state filming dates; `Vs00pXfYNAc` does not state a filming date. `ckyovwVXjsI` explicitly says only “Late November 2026.” Other dates must remain unresolved until evidence is found. Upload dates must not be substituted.
 - The 272-row reconciliation overlay at `GO_PUNCH_GO_MASTER_RECONCILIATION.csv` is the authoritative Go, Punch, go! row set for the master candidate file until the large master CSV can be rewritten. It contains all 272 creator rows, including the one missing from the 8,520-row master file. Use this overlay before the older master rows.
 - All individual-creator commentary uploads are retained as research_only, not treated as news-channel exclusions.
 
@@ -147,3 +147,10 @@ No upload in the enumerated catalogue was reported unavailable in the fetched me
 - The user specifically requested a from-scratch audit of this creator. This report is a corrected inventory and triage baseline, not the finished audit. The remaining 236 description checks and visual verification must be completed before claiming a reliable or complete archive.
 - Provenance: channel's own zoo-visit footage unless the description cites outside sources (official X / press), in which case footage_type=commentary.
 
+
+
+## 12. Independent description cross-check — 2026-12-19
+
+A new cross-check used the creator's mirrored video pages on Zolotube to read the complete description text and compare it with the catalogue. Twenty-six descriptions were independently re-fetched in this pass. Exact filming dates confirmed: `gm2n7KogasM` (2026-12-06), `rTmNG3szG3s` (2026-12-13), `8BJdpRbPRKA` (2026-12-13), `7fvtOy05_Zg` (2026-12-12), `7YRBB7I8Nrw` (2026-11-29), `g-9BtVRuqmQ` (2026-11-28), and `kEsRAOL4Z2Q` (2026-11-27). `ckyovwVXjsI` states only “Filmed: Late November 2026,” so no exact day is assigned. The descriptions for `IF_o-OlsUB4`, `qcT7hsU6kdM`, `Vs00pXfYNAc`, `7iUoJyvkz_U`, `HcUbYugSCOk`, `kV3dXbSSgKE`, `0t4ycRPWSvU`, `A1G4bTL_KyE`, `BsJJQRPwwTY`, `y458Oz0G-6g`, `faZWgdw3o-E`, `tLp6fSFP7ks`, `d7svjc5V5qU`, `JNKYMTSxCKk`, `SrDH2-xZvac`, `7VoSYHpZyNg`, `NS6IngNoNdY`, and `EEKNQo5AnV0` did not expose an exact filming date in the available description text. Those remain outside the dated calendar until footage or creator evidence establishes a day. Views were refreshed from the mirrored pages where exposed. No visual footage review was performed in this pass.
+
+**Important:** This is a partial cross-check, not completion of all 272 descriptions. Current audit status: 53 reviewed / 219 pending. The remaining 219 must not be described as checked.
