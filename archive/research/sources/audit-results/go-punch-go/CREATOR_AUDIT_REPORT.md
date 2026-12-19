@@ -20,7 +20,7 @@
 - **Verified (enumerated) upload count:** 272
 - Catalogue status: **complete**
 - Regular videos: 272 enumerated / 272 reviewed · Shorts: 0 enumerated / 0 reviewed · Livestreams: 0 enumerated / 0 reviewed
-- Total uploads enumerated: 272. Description/date re-audit remains incomplete; 26 descriptions were fully exposed, independently re-fetched and cross-checked in the 2026-12-19 pass.
+- Total uploads enumerated: 272. Description/date re-audit remains incomplete; 33 descriptions were exposed and independently re-fetched from mirrored video pages in the 2026-12-19 pass.
 - Earliest / latest upload (JST): 2026-03-21 → 2026-12-18
 
 ## 3. Playlists
@@ -30,17 +30,17 @@
 
 ## 4. Punch candidates
 - Punch candidates identified and audited: **272** of 272 uploads
-- Decisions: **included 34** · excluded 0 · research_only 238. Current review statuses: **reviewed 53** · **pending 219**.
+- Decisions: **included 34** · excluded 0 · research_only 238. Current review statuses: **reviewed 56** · **pending 216**.
 - Earliest verified filming date: 2026-04-04
 
 ## 5. Punch visibility & review depth
 - Punch visibility was accepted as `yes` only when title/description (or saved frames) explicitly describes Punch appearing in the footage; news/commentary or memorial videos about Punch without evidence of Punch on screen are retained as `research_only` unless the channel itself is a news/media outlet or the item is otherwise clearly outside scope; do not conflate an individual creator's commentary upload with a news-channel upload.
 - The prior 272-row pass is **not a completed description-by-description re-audit**. The December 10 error proves that date evidence was missed. Do not treat blank `date_evidence` as proof that a description contains no filming date.
-- On 2026-12-19, 26 descriptions were fully exposed and independently re-fetched from mirrored video pages. Three additional pages did not expose description text and remain pending. This pass updated audit/inventory/unresolved records and synced the 272-row reconciliation overlay. Current `review_status` counts: 53 reviewed, 219 pending. The reviewed count includes earlier reviewed rows; 26 fully exposed descriptions were independently re-fetched in this pass.
+- On 2026-12-19, 33 descriptions were exposed and independently re-fetched from mirrored video pages. Seven recent pages were checked; four rows previously pending were moved to reviewed because their visible descriptions contained no filming-date statement. Current `review_status` counts: 56 reviewed, 216 pending. No footage was visually reviewed.
 - No candidate is claimed as visually watched unless frames are saved in `_raw`/`_frames`. Saved visual evidence on disk: none saved for this creator. Metadata records are not visual verification.
 
 ## 6. Date basis breakdown (audit rows)
-- `unknown`: 236 (includes descriptions that were checked but did not state a date, plus records still awaiting recheck)
+- `unknown`: 236 (216 pending description/date review + 20 reviewed but with no exact filming date)
 - `description`: 35 (includes newly re-fetched explicit filming dates)
 - `approximate-description`: 1 (late November 2026; no exact day)
 
