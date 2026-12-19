@@ -19,9 +19,9 @@ The archive must distinguish three different dates:
 
 1. **Filming date** — when the camera footage was recorded. This is the preferred calendar date.
 2. **Upload/publication date** — when the creator published the YouTube video. Keep this separately in `upload_date`.
-3. **Archive date** — the date used to place the video in the calendar. Use the filming date when supported. Use upload date only as a clearly labelled fallback.
+3. **Archive date** — the date used to place the video in the calendar. Use only a verified filming date for the daily calendar. **Never use upload/publication date as a filming-date fallback.** The sole exception is the separately user-approved Cheeky Punch channel, whose entries must still be visibly labelled `upload-date`; this exception must never be copied to other creators.
 
-A video uploaded on February 14 may show footage filmed February 13. It belongs on February 13 if the title or description confirms that. A retrospective published in September that contains footage from many months is not a single-day recording; use its upload date as a publication entry or keep it out of the daily footage index if that would mislead visitors.
+A video uploaded on February 14 may show footage filmed February 13. It belongs on February 13 if the title or description confirms that. A retrospective published in September that contains footage from many months is not a single-day recording; keep it out of the daily footage index unless an exact footage date can be established.
 
 **Never manufacture a daily video, video ID, creator, filming date, view count, or channel URL.**
 
@@ -193,7 +193,7 @@ Do not treat this as a simple title-first ranking. Assess the source and wording
 1. A creator's direct confirmation, or a contemporaneous post that explicitly identifies the specific video/footage and filming date.
 2. An explicit filming-date statement in the full description.
 3. An unambiguous title that clearly labels the recording date (not merely an episode number, event date, re-edit label, compilation range, or publication date).
-4. YouTube publication date only as a fallback, explicitly recorded as `upload-date`.
+4. YouTube publication date is **not** filming-date evidence. Do not use it as `archive_date`. The only exception is the user-approved Cheeky Punch source, and it must remain labelled `upload-date`; no other creator inherits this exception.
 
 An explicit date in a title can be valid evidence, but **a date-shaped string alone is not proof of filming date**. Inspect the complete title and description and check for labels such as `再編集` (re-edited), `再投稿` (reposted), `総集編` (compilation), episode/series numbers, multiple dates, and later publication dates. “Re-edited” does not mean “re-uploaded”, and neither label alone proves when the underlying footage was recorded.
 
@@ -243,8 +243,8 @@ Use exactly these 13 columns, in this order. Do not rename, reorder, or add colu
 
 | Column | Required handling |
 |---|---|
-| `archive_date` | ISO date `YYYY-MM-DD`. Use verified filming date; use upload date only for a labelled fallback. Leave blank if date is unknown, conflicting, month-only, or multi-day and cannot be represented honestly. |
-| `date_basis` | Use `title`, `description`, or `upload-date` for the evidence source. Use an existing review-specific value only when the record is intentionally held and document why. |
+| `archive_date` | ISO date `YYYY-MM-DD`. Use a verified filming date only. Leave blank if date is unknown, conflicting, month-only, or multi-day and cannot be represented honestly. Cheeky Punch is the sole user-approved upload-date exception. |
+| `date_basis` | Use `title` or `description` for filming-date evidence. `upload-date` is reserved only for the user-approved Cheeky Punch exception. Use an existing review-specific value only when the record is intentionally held and document why. |
 | `upload_date` | YouTube publication date in `YYYY-MM-DD`. Never replace this with filming date. |
 | `title` | Exact original YouTube title. Preserve Japanese text, emoji and punctuation. Do not translate or rewrite the title in this field. |
 | `video_url` | Canonical URL: `https://www.youtube.com/watch?v=VIDEO_ID`. For Shorts, the canonical watch URL is also acceptable if it resolves to the same ID. |
@@ -374,7 +374,7 @@ Therefore:
 ## 12. What agents must not do
 
 - Do not invent a video to fill a missing calendar day.
-- Do not infer filming date from upload date when the title/description provides another date.
+- Do not infer filming date from upload date, even when the title/description is silent. Silence means unknown, not upload-date fallback.
 - Do not assume every day the zoo is open has a Punch recording available online.
 - Do not assume search-result absence means no video exists.
 - Do not import news reports into the creator archive.
