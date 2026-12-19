@@ -32,9 +32,9 @@ Punch Days is a public, evidence-led visual archive of Punch-kun's recorded life
 ## Information architecture
 1. Identity and concise purpose.
 2. Early-life context and official retrospective material, with filming date distinguished from upload date.
-4. Find a moment: date/calendar, creator filter, title search, and clear filter state.
-5. Video results grouped by creator and date, sorted by views only when a verified view snapshot exists.
-6. Credits, source notes, methodology, and limitations.
+3. Find a moment: date/calendar, creator filter, title search, and clear filter state.
+4. Video results grouped by creator and date, sorted by views only when a verified view snapshot exists.
+5. Credits, source notes, methodology, and limitations.
 
 ## Archive integrity
 - Calendar begins July 26, 2025 (birth date) and runs through December 11, 2026, with dates represented even when no verified upload is indexed.
@@ -57,15 +57,9 @@ Punch Days is a public, evidence-led visual archive of Punch-kun's recorded life
 - Each visual choice must have a product-specific reason.
 - Prefer fewer, better-defined sections over repeated card grids.
 - Test at 360px, 390px, 768px, and desktop widths.
-- Check Japanese title wrapping, calendar overflow, gallery loading, contrast, focus visibility, empty states, and real link destinations.
+- Check Japanese title wrapping, calendar overflow, thumbnail loading, contrast, focus visibility, empty states, and real link destinations.
 - Do not claim browser testing or visual verification unless it was actually performed.
 
 
 ## Source independence
-- Punch Days is not affiliated with the third-party fan gallery mentioned in earlier project notes.
-- Do not link, credit, embed, reproduce, or use content from that gallery.
-- Use only independently verified, permitted sources and materials supplied directly by the project owner. Record provenance for every visual reference.
-
-
-## Source independence
-Punch Days is an independent project. Do not use, link to, reproduce, credit, or imply affiliation with the separate `thankyou-punch.pages.dev` project. Do not include its photos or user-submitted content.
+Punch Days is an independent project. Do not link, credit, embed, reproduce, or use content from the third-party fan gallery identified by the project owner. Do not imply affiliation. Use only independently verified, permitted sources and materials supplied directly by the project owner. Record provenance for every visual reference.
