@@ -30,11 +30,11 @@
 
 ## 4. Punch candidates
 - Punch candidates identified and audited: **271** of 271 uploads
-- Decisions: **included 34** · excluded 17 · research_only 220 · pending 0
+- Decisions: **included 34** · excluded 16 · research_only 221 · pending 0
 - Earliest verified filming date: 2026-04-04
 
 ## 5. Punch visibility & review depth
-- Punch visibility was accepted as `yes` only when title/description (or saved frames) explicitly describes Punch appearing in the footage; news/commentary or memorial videos about Punch without evidence of Punch on screen are `uncertain`/`no` and are not included.
+- Punch visibility was accepted as `yes` only when title/description (or saved frames) explicitly describes Punch appearing in the footage; news/commentary or memorial videos about Punch without evidence of Punch on screen are retained as `research_only` unless the channel itself is a news/media outlet or the item is otherwise clearly outside scope; do not conflate an individual creator's commentary upload with a news-channel upload.
 - Every upload was individually examined through its YouTube title/description/format record; no candidate is claimed as visually watched unless frames were saved in `_raw`/`_frames`.
 - Saved visual evidence on disk: none saved for this creator (metadata/title/description review only)
 
