@@ -1,0 +1,250 @@
+[
+ {
+  "slug": "sarakuru-chitabi",
+  "video_id": "1teLr4gIybk",
+  "issue": "Missed candidate: memorial upload absent from audit CSV (title uses NFD-decomposed パ so keyword scan skipped it)",
+  "severity": "high",
+  "fixed": true,
+  "note": "Verified in raw meta and by independent yt-dlp re-fetch (upload 2026-12-12, title 'パンチくんありがとう…安らかにお眠り下さい…【2026年12月12日撮影】…', views 11040). Added to audit as included, original_footage, title date 2026-12-12; inventory marked reviewed; unresolved/report updated; metrics recomputed."
+ },
+ {
+  "slug": "sarakuru-chitabi",
+  "video_id": "ga8s6tdUISU",
+  "issue": "Missed candidate: memorial upload absent from audit CSV (NFD title)",
+  "severity": "high",
+  "fixed": true,
+  "note": "Verified raw meta + re-fetch (upload 2026-12-13, filmed 2026-12-13 per title, views 70267). Added as included, original_footage; inventory reviewed; metrics recomputed."
+ },
+ {
+  "slug": "namia-channel",
+  "video_id": "7gAJxs0UmFQ",
+  "issue": "Missed candidate: description names Punch as today's subject with explicit date; title lacks 'パンチ'",
+  "severity": "high",
+  "fixed": true,
+  "note": "Raw meta + re-fetch: short, upload 2026-08-11, desc '2026.8.11 今日のパンチくんをお届けします！ オランママ登場！ママと一緒にいたいパンチくん！'. Added as included (description, 2026-08-11, original_footage) per peer convention; inventory reviewed; metrics recomputed."
+ },
+ {
+  "slug": "namia-channel",
+  "video_id": "ktNNsd76Jq0",
+  "issue": "Missed candidate: description names Punch with explicit date; inventory content_format was regular_video but media_type is short; upload_date blank",
+  "severity": "high",
+  "fixed": true,
+  "note": "Re-fetch confirms media_type=short, upload 2026-07-03, views 17368, desc '2026.7.3 今日のパンチくんをお届けします！'. Added as included (description, 2026-07-03, short); inventory corrected to short/reviewed with upload_date 2026-07-03. NOTE: checker flags 'raw meta media_type=video' — the saved raw meta entry has media_type=video from a full watch fetch, but YouTube's Shorts tab and the independent re-fetch both report short (12-class Shorts treat as short)."
+ },
+ {
+  "slug": "namia-channel",
+  "video_id": "kgevZmNeCNY",
+  "issue": "Missed candidate: playlist boilerplate mentions パンチくん; title does not",
+  "severity": "medium",
+  "fixed": true,
+  "note": "Added as research_only (punch_visible uncertain, description date 2026-04-22, upload 2026-04-22 per re-fetch) matching peer 8m4RtqMnLoA convention; inventory reviewed; unresolved + report updated."
+ },
+ {
+  "slug": "atsu-animal-banzai",
+  "video_id": "ihOc_3lNpFA",
+  "issue": "Missed candidate: title is a generic baby-monkey clip but description starts with 'がんばれ！パンチくん【2026年6月2日】'",
+  "severity": "medium",
+  "fixed": true,
+  "note": "Added as research_only (description date 2026-06-02, punch_visible=uncertain; on-screen Punch not frame-verified); inventory reviewed; unresolved + report updated. ihOc_3lNpFA re-fetched OK."
+ },
+ {
+  "slug": "atsu-animal-banzai",
+  "video_id": "k_DWowyHlbA",
+  "issue": "Missed candidate: title is a generic baby-monkey clip but description starts with 'がんばれ！パンチくん【2026年6月2日】'",
+  "severity": "medium",
+  "fixed": true,
+  "note": "Added as research_only (description date 2026-06-02, punch_visible=uncertain; on-screen Punch not frame-verified); inventory reviewed; unresolved + report updated. ihOc_3lNpFA re-fetched OK."
+ },
+ {
+  "slug": "atsu-animal-banzai",
+  "video_id": "Thy_ol2c81Y",
+  "issue": "Missed candidate: title is a generic baby-monkey clip but description starts with 'がんばれ！パンチくん【2026年5月20日】'",
+  "severity": "medium",
+  "fixed": true,
+  "note": "Added as research_only (description date 2026-05-20, punch_visible=uncertain; on-screen Punch not frame-verified); inventory reviewed; unresolved + report updated. ihOc_3lNpFA re-fetched OK."
+ },
+ {
+  "slug": "atsu-animal-banzai",
+  "video_id": "XvUj_6CPWdw",
+  "issue": "Missed candidate: title is a generic baby-monkey clip but description starts with 'がんばれ！パンチくん【2026年5月13日】'",
+  "severity": "medium",
+  "fixed": true,
+  "note": "Added as research_only (description date 2026-05-13, punch_visible=uncertain; on-screen Punch not frame-verified); inventory reviewed; unresolved + report updated. ihOc_3lNpFA re-fetched OK."
+ },
+ {
+  "slug": "atsu-animal-banzai",
+  "video_id": "2zp4ttEEaEc",
+  "issue": "Missed candidate: title is a generic baby-monkey clip but description starts with 'がんばれ！パンチくん【2026年5月13日】'",
+  "severity": "medium",
+  "fixed": true,
+  "note": "Added as research_only (description date 2026-05-13, punch_visible=uncertain; on-screen Punch not frame-verified); inventory reviewed; unresolved + report updated. ihOc_3lNpFA re-fetched OK."
+ },
+ {
+  "slug": "atsu-animal-banzai",
+  "video_id": "8oaUsyf78LU",
+  "issue": "Missed candidate: title is a generic baby-monkey clip but description starts with 'がんばれ！パンチくん【2026年5月8日】'",
+  "severity": "medium",
+  "fixed": true,
+  "note": "Added as research_only (description date 2026-05-08, punch_visible=uncertain; on-screen Punch not frame-verified); inventory reviewed; unresolved + report updated. ihOc_3lNpFA re-fetched OK."
+ },
+ {
+  "slug": "atsu-animal-banzai",
+  "video_id": "9XF-rHW5AaY",
+  "issue": "Missed candidate: title is a generic baby-monkey clip but description starts with 'がんばれ！パンチくん【2026年4月28日】'",
+  "severity": "medium",
+  "fixed": true,
+  "note": "Added as research_only (description date 2026-04-28, punch_visible=uncertain; on-screen Punch not frame-verified); inventory reviewed; unresolved + report updated. ihOc_3lNpFA re-fetched OK."
+ },
+ {
+  "slug": "atsu-animal-banzai",
+  "video_id": "MJ0WM4lT40I",
+  "issue": "Missed candidate: title is a generic baby-monkey clip but description starts with 'がんばれ！パンチくん【2026年3月31日】'",
+  "severity": "medium",
+  "fixed": true,
+  "note": "Added as research_only (description date 2026-03-31, punch_visible=uncertain; on-screen Punch not frame-verified); inventory reviewed; unresolved + report updated. ihOc_3lNpFA re-fetched OK."
+ },
+ {
+  "slug": "atsu-kimama-life",
+  "video_id": "(13 rows)",
+  "issue": "Missed candidates: 13 uploads with generic titles whose description first line is a Punch-titled clip heading ('がんばれ！パンチくん【date】' / 'がんばってるねパンチくん【date】')",
+  "severity": "medium",
+  "fixed": true,
+  "note": "Rows: brQBU-uXpV4, W2JoohCdKfI, Vcxj74jaScY, KN8Dm7mS98M, Cl3hK_ZhDc4, nBU1Pe-3pQE, h8xcwFO9UPY, A9oW0yxpHWM, uJ6z9eYJBpY, CqNnZh_OPfY, NtAGobHkn2A, 8kIMXLeFT08, dh920OFg2FA. Added as research_only (description date, punch_visible uncertain); inventory reviewed; unresolved + report updated."
+ },
+ {
+  "slug": "atsu-kimama-life",
+  "video_id": "(16 rows)",
+  "issue": "Missed candidates: 16 uploads whose uploads-playlist titles are English translations ('Go, Punch! [March 17, 2026]', 'Hang in there, Punch-kun… [March 24, 2026]') and were excluded by keyword scan",
+  "severity": "medium",
+  "fixed": true,
+  "note": "Rows: md3XQqS1zkA, iI8OJqgYx6w, Dju9E8e-CPo, 0SanPTkekFE, JlS2ONvbrb0, HrKYHoSMVB4, z5mrk5AtA6U, IBfv1zUnpNo, ossTsdLYlYM, 1tM5ndt3SCs, 7iVRLKo3rZI, M4XE5W48xAU, d2FRywiuzi8, rw7tttdJoi0, pnaCOeyKMyw, 8o5YEsRUAMI. Added as research_only (title date, punch_visible yes, pending provenance check). md3XQqS1zkA and Dju9E8e-CPo re-fetched: Japanese watch titles confirmed ('がんばれ！パンチくん【2026年3月17日】…', 'オランママ不在がんばれ！パンチくん【2026年3月24日】…'), media_type=short. Inventory reviewed; metrics recomputed."
+ },
+ {
+  "slug": "atsu-kimama-life",
+  "video_id": "(33 pending rows)",
+  "issue": "Inventory review_status=unavailable for 33 rows while audit review_status=unavailable/decision=pending (counted in metrics total_uploads_reviewed)",
+  "severity": "low",
+  "fixed": true,
+  "note": "Not an error: these are watch-page HTTP 429 unavailable rows held as pending and properly listed in UNRESOLVED_VIDEOS.csv. Metrics totals recomputed from CSVs and now consistent with inventory (reviewed 323 incl. added rows, unavailable 33)."
+ },
+ {
+  "slug": "(all creators)",
+  "video_id": "(many)",
+  "issue": "Title whitespace/fullwidth normalization: audit/inventory titles used flat-playlist titles (half-width spaces/digits) vs exact watch-page titles",
+  "severity": "low",
+  "fixed": true,
+  "note": "Main agent already normalized titles to exact raw meta titles before hand-off; re-check: PROPOSED_ARCHIVE_ADDITIONS titles are 2207/2207 exact to raw meta; residual 44 zoo-at-home + 1 punch-safari rows differ only by invisible LRM/word-joiner characters (NFKC/whitespace-equal), cosmetic."
+ },
+ {
+  "slug": "atsu-kimama-life",
+  "video_id": "-",
+  "issue": "_metrics total_uploads_reviewed/regular_videos_reviewed/shorts_reviewed did not match CSV-derived counts (325/83/242 vs 292/81/211)",
+  "severity": "medium",
+  "fixed": true,
+  "note": "Main agent fixed before hand-off; verifier recomputed metrics from CSVs after adding rows; current metrics arithmetic = CSV counts for all 27 creators."
+ },
+ {
+  "slug": "punchkun-gochan",
+  "video_id": "rrnb97_wTTw / hi3TXaGDhdc / ql78WDvdiDU",
+  "issue": "filming_date in title (e.g. 2026-08-22) later than JST upload_date (2026-08-21/2026-09-13/2026-10-19) on 3 excluded reupload rows",
+  "severity": "high",
+  "fixed": true,
+  "note": "Main agent removed the conflicting filming_date before hand-off; re-verified re-fetch of rrnb97_wTTw: upload_date JST 2026-08-21, title says 2026年8月22日. No filming_date>upload_date rows remain (checker 0). Underlying title/upload conflicts on this aggregator channel are expected reupload lag/typos; rows are excluded."
+ },
+ {
+  "slug": "punchkun-channel",
+  "video_id": "Ug_q8jYhWOo",
+  "issue": "Live-stream recording marked included but excluded from PROPOSED (video_type vocabulary has no live value)",
+  "severity": "medium",
+  "fixed": true,
+  "note": "Main agent moved row to research_only before hand-off and added unresolved entry; re-verified in master_out and build_final (included non-existing rows not in PROPOSED = 0)."
+ },
+ {
+  "slug": "sarakuru-chitabi",
+  "video_id": "(44 rows)",
+  "issue": "Audit/inventory titles differ from exact raw meta only by invisible bidi/word-joiner characters (44 zoo-at-home rows + 1 punch-safari row similar)",
+  "severity": "low",
+  "fixed": false,
+  "note": "Cosmetic Unicode control chars; content equal. Not rewritten to avoid churn."
+ },
+ {
+  "slug": "go-strong-punch",
+  "video_id": "(8 rows)",
+  "issue": "8 English-titled date-framed shorts in inventory ('16/5/2026 - \"Dad, do we have any apples today?\"', etc.) lack 'punch' in title and are not in audit CSV",
+  "severity": "low",
+  "fixed": false,
+  "note": "Title scan limitation: these titles don't name Punch explicitly (content is Punch clips per channel context). Not clearly missed by title keyword; left as enumerated_only. Recommend spot-check frames in future pass."
+ },
+ {
+  "slug": "travel-japan-1m",
+  "video_id": "Tww7njBDIPg, GPk3Y6IskRg, lS5KARmRZ-4",
+  "issue": "3 uploads use abbreviated 'ベビーパンくん/パンくん' (no 'パンチ') and were not in audit CSV; re-fetch shows Punch content (Tww7njBDIPg: '4月21日3時パンくんと飼育員さん…' + #BabyPunchKun; GPk3Y6IskRg desc similarly; lS5KARmRZ-4 title only ベビーパンくん)",
+  "severity": "medium",
+  "fixed": false,
+  "note": "They abbreviate Punch as パンくん; all Travel japan 1m rows are research_only (provenance unresolved), so adding them would not change proposed additions. Not added to avoid inventing provenance; flagged for owner as alias-keyword gap (パンくん/ベビーパンくん/BabyPunchKun)."
+ },
+ {
+  "slug": "hiro-at-sea",
+  "video_id": "JNgUixy0Vbg, efkLf-WwnH0",
+  "issue": "2 shorts tag #punch/#monkey but title subject is another monkey (コトラちゃん/アキラファミリー); not in audit CSV",
+  "severity": "low",
+  "fixed": false,
+  "note": "Re-fetch JNgUixy0Vbg: desc '市川市動植物園の猿山にて。2026年11月15日撮影。' — likely other monkeys, not clearly Punch-titled. Left enumerated_only; optional research_only if owner wants."
+ },
+ {
+  "slug": "zoo-at-home",
+  "video_id": "(43 rows)",
+  "issue": "43 not-audited uploads contain 'パンチくん' in title but are 番外編 (other zoos: 波勝崎モンキーベイ, よこはまズーラシア, 上野 etc.) mentions comparing to Punch — correctly not audited",
+  "severity": "low",
+  "fixed": false,
+  "note": "Spot-checked via raw meta (jDKiRLCmrOo re-fetched: 日立市かみね動物園, no Punch on screen). Non-Punch content."
+ },
+ {
+  "slug": "atsu-animal-banzai",
+  "video_id": "(308 rows)",
+  "issue": "308 not-audited uploads carry #がんばれパンチ hashtag but are other animals (alpaca/red panda/crow etc.)",
+  "severity": "low",
+  "fixed": false,
+  "note": "Hashtag-only rows; correctly out of scope. The 8 genuinely Punch-titled description-head rows were added by verifier as research_only."
+ },
+ {
+  "slug": "namia-channel",
+  "video_id": "7gAJxs0UmFQ",
+  "issue": "views_count 33819 (re-fetch 2026-12-19) vs raw meta 33811 (2026-12-17); ktNNsd76Jq0 raw meta media_type=video vs re-fetch/tabs short",
+  "severity": "low",
+  "fixed": false,
+  "note": "Live count drift; re-fetch authoritative for added rows. Checker flags are expected false positives."
+ },
+ {
+  "slug": "master_out",
+  "video_id": "(63 rows)",
+  "issue": "63 PROPOSED rows (atsu-animal-banzai 49, atsu-kimama-life 14) have blank views_count/views_checked_at because those videos had no fetched meta (unavailable/429 at fetch)",
+  "severity": "low",
+  "fixed": false,
+  "note": "Existing archive also has 105 rows with blank views_count, so acceptable convention; flagged for owner. No fabricated numbers."
+ },
+ {
+  "slug": "master_out",
+  "video_id": "(22 rows)",
+  "issue": "22 PROPOSED rows have archive_date 2026-12-12..2026-12-17 (after Punch's death 2026-12-11) — mostly memorial/flower-laying visits, plus Cheeky Punch upload-date rows",
+  "severity": "low",
+  "fixed": false,
+  "note": "Not a spec violation: dates are genuine filming dates of memorial visits (titles/descriptions state 撮影日) and existing archive has no date ceiling beyond 2026-12-11 guidance; owner should decide whether post-death memorial visits are in scope. Cheeky Punch upload-date exception applies."
+ },
+ {
+  "slug": "hiro-at-sea",
+  "video_id": "5UUYKbD4zuY, WYHdvaSWT-4",
+  "issue": "2 inventory IDs not in raw uploads_playlist.json (present only in tab_shorts.json; shorts tab overlap)",
+  "severity": "low",
+  "fixed": false,
+  "note": "Not missing; extras from Shorts tab, review_status=enumerated_only, non-Punch. Also 16 travel-japan-1m extras from Shorts tab. Enumerations cover 100% of raw uploads (missing=0 for all 27 creators)."
+ },
+ {
+  "slug": "punch-safari",
+  "video_id": "srJwXM3GiaY",
+  "issue": "Not in audit CSV; description contains #punch/#がんばれパンチ hashtags only, subject Grandpa Sotomaru",
+  "severity": "low",
+  "fixed": false,
+  "note": "Hashtag-only tags; likely non-Punch subject. Left enumerated_only."
+ }
+]
