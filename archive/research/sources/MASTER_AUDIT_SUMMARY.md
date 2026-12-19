@@ -38,13 +38,13 @@ The creator-specific 272-upload reconciliation is the authoritative source for t
 | Classification decisions: included / excluded / research_only / pending decision | 35 / 0 / 237 / 0 |
 | Date/description review complete | 56 |
 | Date/description review still pending | **216** |
-| Exact filming date recorded | 35 |
+| Exact filming date recorded | 36 |
 | Approximate filming period only | 1 |
-| Filming date unknown | 236 (216 pending + 20 reviewed without an exact date) |
+| Filming date unknown | 235 (216 pending + 19 reviewed without an exact date) |
 
 The 216 records are not missing uploads: they are a date-review backlog. The channel's uploads playlist is enumerated, but the date review is not complete. A zero in the master register's `pending` field means zero unclassified decisions only. It does not mean 272 descriptions were inspected for filming dates. The row-level work queue is `audit-results/go-punch-go/DATE_REAUDIT_QUEUE.csv`.
 
-The November/December gap is material: only 7 records currently have exact November filming dates, and 4 exact December dates exist in the raw reconciliation. Three of those December dates are Dec 12–13, outside the requested enclosure-footage period (last enclosure day Dec 8); the fourth is Dec 6 footage uploaded Dec 17. One additional upload says only “late November” and must remain approximate. These values are provisional until the 216 pending records and the 20 reviewed-but-undated records receive a proper evidence pass. Never assign an upload date as a filming date.
+The November/December gap is material: 8 records currently have exact November filming dates, and 4 exact December dates exist in the raw reconciliation. Three of those December dates are Dec 12–13, outside the requested enclosure-footage period (last enclosure day Dec 8); the fourth is Dec 6 footage uploaded Dec 17. One additional upload says only “late November” and must remain approximate. These values are provisional until the 216 pending records and the 20 reviewed-but-undated records receive a proper evidence pass. Never assign an upload date as a filming date.
 
 ## 2. Per-creator register
 
