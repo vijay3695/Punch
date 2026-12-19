@@ -21,8 +21,8 @@
 | Included rows skipped because already in archive | 210 |
 | Same video ID audited under 2+ creators | 0 |
 
-**Proposed additions by date basis:** `title` 1,226, `description` 922, `upload-date` 63.  
-**Proposed additions by video type:** `short` 1,174, `video` 1,037.
+**Proposed additions by date basis:** `title` 1,226, `description` 922, `upload-date` 63. The separate title-byte-exact check in `VERIFICATION_REPORT.md` covers 2,207 rows; it is not the proposal row count.  
+**Proposed additions by video type:** `short` 1,174, `video` 1,037. There are 24 rows with `archive_date` after 2026-12-11; 22 use explicit title/description dates (2026-12-12 through 2026-12-17), while 2 are Cheeky Punch upload-date fallbacks and must not be interpreted as filming dates.
 
 ## 2. Per-creator register
 
@@ -80,7 +80,7 @@
 
 - **Unwatched rows**: visual confirmation by frames was only saved for some creators (`panch-kun-diary` 82, `punchs-journey` 70, `drone-blog-4k` 66, `drone-kei` 41, `animal-pop` 27, `kae-koushiki` 17, `study-serafim` 4, `go-strong-punch` 4, `punchkun-channel` 3, `yuriwa` 1 sheet, `punchs-journey` thumbs 125). All other Punch-visibility judgements rest on title/description text.
 - **Large-channel partial reviews**: おうちで動物園 (15,945 uploads), HIRO@sea (3,702), atsu-kimama-life (2,279), Travel japan 1m (2,163), あつの動物バンザイ (1,140), Punchkun+go-chan (1,216), Punchkun_Fans (1,068): all uploads enumerated from the uploads playlist; non-Punch uploads were reviewed from flat titles only (`enumerated_only`). Catalogue status is `partial` where metadata coverage of non-Punch rows is not complete.
-- **Research-only mass**: 3,701 unresolved rows (see `MASTER_UNRESOLVED_VIDEOS.csv`); the bulk are undated 番外編 clips (おうちで動物園), undated Shorts (Go, Punch, go!), partner-attributed Travel japan 1m clips, and Go strong, Punch provenance holds.
+- **Research-only mass**: 3,707 audit decisions are `research_only`; the separate `MASTER_UNRESOLVED_VIDEOS.csv` contains 3,742 rows (these are different measures); the bulk are undated 番外編 clips (おうちで動物園), undated Shorts (Go, Punch, go!), partner-attributed Travel japan 1m clips, and Go strong, Punch provenance holds.
 - **Date rule applied strictly**: `upload_date` is only used for Cheeky Punch. Existing archive rows for Go, Punch, go! and おうちで動物園 that used upload-date are flagged as conflicts in the creator reports and are not re-proposed with upload-date.
 - **No archive or GitHub files were modified.** No commits, no GitHub Actions.
 
@@ -91,9 +91,9 @@ Counts by status: pending 14, rejected 7, verified 1. The raw YouTube search sca
 ## 6. Files in this delivery
 
 - `MASTER_CREATOR_AUDIT_REGISTER.csv` — one row per creator (metrics keys per spec)
-- `MASTER_PUNCH_CANDIDATES.csv` — every audited Punch candidate (8,476 rows, 22 audit columns + `_slug`)
-- `MASTER_UNRESOLVED_VIDEOS.csv` — unresolved items (3,701 rows)
-- `PROPOSED_ARCHIVE_ADDITIONS.csv` — 2,207 new eligible rows, exact 14 archive columns (import-ready; `review_status=candidate-verified`, `eligibility_status=included`)
+- `MASTER_PUNCH_CANDIDATES.csv` — every audited Punch candidate (8,520 data rows, 22 audit columns + `_slug`)
+- `MASTER_UNRESOLVED_VIDEOS.csv` — unresolved items (3,742 data rows)
+- `PROPOSED_ARCHIVE_ADDITIONS.csv` — 2,211 new eligible rows, exact 14 archive columns (candidate set; not yet approved for canonical import)
 - `NEW_CREATOR_LEADS.csv` — verified/pending/rejected lead record
 - `MASTER_AUDIT_SUMMARY.md` — this file
 - `audit-results/<slug>/` — 27 creator folders × 6 files (`CREATOR_CATALOGUE_INVENTORY.csv`, `CREATOR_PUNCH_VIDEO_AUDIT.csv`, `CREATOR_AUDIT_REPORT.md`, `UNRESOLVED_VIDEOS.csv`, `PLAYLIST_INVENTORY.csv`, `_metrics.json`)
