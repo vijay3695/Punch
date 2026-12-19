@@ -1,5 +1,15 @@
 # Animal Days YouTube Audit Report
 
+## Follow-up review and import
+
+The follow-up supersedes the original decision and import totals below. The 340 records now contain 174 eligible, 150 excluded, and 16 routed to further review. The canonical archive received 169 additions and corrections to 5 existing records.
+
+Confirmed footage of Punch with Grandpa Atomaru is included. In particular, bvnN5MyPkzQ explicitly names both animals and was imported. The Atomaru diary 4hMDDF6z66U describes a solo profile of the troop elder. The description uses Punch to identify the relationship without documenting his appearance. Five juvenile/daycare clips moved from excluded to review because Punch may appear alongside Atomaru.
+
+The summer compilation and a post-cutoff tribute also moved to review because earlier Punch footage could qualify. Three conflicting filming dates in the original additions moved to review rather than being silently normalized.
+
+## Original audit snapshot
+
 Audit date: 2026-12-19  
 Repository / branch: `vijay3695/Punch`, branch `punch-paws-preview`  
 Output folder: `archive/research/sources/audit-results/animal-days/`
