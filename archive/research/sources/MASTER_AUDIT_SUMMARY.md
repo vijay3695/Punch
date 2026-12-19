@@ -44,7 +44,7 @@ The creator-specific 272-upload reconciliation is the authoritative source for t
 
 The 216 records are not missing uploads: they are a date-review backlog. The channel's uploads playlist is enumerated, but the date review is not complete. A zero in the master register's `pending` field means zero unclassified decisions only. It does not mean 272 descriptions were inspected for filming dates. The row-level work queue is `audit-results/go-punch-go/DATE_REAUDIT_QUEUE.csv`.
 
-The November/December gap is material: 8 records currently have exact November filming dates, and 4 exact December dates exist in the raw reconciliation. Three of those December dates are Dec 12–13, outside the requested enclosure-footage period (last enclosure day Dec 8); the fourth is Dec 6 footage uploaded Dec 17. One additional upload says only “late November” and must remain approximate. These values are provisional until the 216 pending records and the 20 reviewed-but-undated records receive a proper evidence pass. Never assign an upload date as a filming date.
+The November/December gap is material: 8 records currently have exact November filming dates, and 4 exact December dates exist in the raw reconciliation. Three of those December dates are Dec 12–13, outside the requested enclosure-footage period (last enclosure day Dec 8); the fourth is Dec 6 footage uploaded Dec 17. One additional upload says only “late November” and must remain approximate. These values are provisional until the 216 pending records and the 19 reviewed-but-undated records receive a proper evidence pass. Never assign an upload date as a filming date.
 
 ## 2. Per-creator register
 
