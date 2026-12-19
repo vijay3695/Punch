@@ -26,6 +26,26 @@
 
 **Go, Punch, go! correction:** the creator-specific catalogue was extended to 272 uploads through 2026-12-18. Seven individual-creator commentary rows previously marked `excluded` in the large master candidate CSV are authoritatively overridden to `research_only` in `archive/research/sources/CLASSIFICATION_OVERRIDES.csv`; the new Dec 18 upload `6kDxNELrEWw` is also recorded there as research_only with a description-confirmed filming date of 2026-11-15. The large `MASTER_PUNCH_CANDIDATES.csv` itself remains stale for these rows and must not be treated as authoritative for them until it is reconciled. `*` Catalogue count includes the additional Dec 18 upload.
 
+
+
+## 2A. Go, Punch, go! date-review reconciliation (corrected 2026-12-19)
+
+The creator-specific 272-upload reconciliation is the authoritative source for this channel's filming-date work. The master register's `pending=0` is an **audit-decision** count, not a completed date-review count. These two dimensions must never be conflated:
+
+| Measure | Count |
+|---|---:|
+| Uploads enumerated | 272 |
+| Classification decisions: included / excluded / research_only / pending decision | 34 / 0 / 238 / 0 |
+| Date/description review complete | 53 |
+| Date/description review still pending | **219** |
+| Exact filming date recorded | 35 |
+| Approximate filming period only | 1 |
+| Filming date unknown | 236 (219 pending + 17 reviewed without an exact date) |
+
+The 219 records are not missing uploads: they are a date-review backlog. The channel's uploads playlist is enumerated, but the date review is not complete. A zero in the master register's `pending` field means zero unclassified decisions only. It does not mean 272 descriptions were inspected for filming dates. The row-level work queue is `audit-results/go-punch-go/DATE_REAUDIT_QUEUE_219.csv`.
+
+The November/December gap is material: only 7 records currently have exact November filming dates, and 4 exact December dates exist in the raw reconciliation. Three of those December dates are Dec 12–13, outside the requested enclosure-footage period (last enclosure day Dec 8); the fourth is Dec 6 footage uploaded Dec 17. One additional upload says only “late November” and must remain approximate. These values are provisional until the 219 pending records and the 17 reviewed-but-undated records receive a proper evidence pass. Never assign an upload date as a filming date.
+
 ## 2. Per-creator register
 
 | Creator | Slug | Identity | Catalogue | Enumerated | Reviewed | Punch cands | Incl. | Excl. | Research | Pend. | Proposed | Earliest filming |
