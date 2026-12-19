@@ -303,6 +303,12 @@ body{font-family:'DM Sans',Arial,system-ui,sans-serif;font-size:16px;background:
  .watch{font-size:12px}
 }
 
+
+.hero h1{container-type:inline-size;margin-top:0}
+.dedication{display:flex;align-items:center;gap:2cqw;white-space:nowrap;font-size:min(1em,15cqw)}
+.hero{position:relative}
+.walk-start{height:16cqw;flex:1}
+.hero-walk{position:absolute;border:0;pointer-events:none;z-index:4}
 </style>
 </head>
 <body>
@@ -313,8 +319,24 @@ body{font-family:'DM Sans',Arial,system-ui,sans-serif;font-size:16px;background:
 </nav>
 <section class="hero">
 <div>
-<div class="eyebrow">A photographic record of Punch-kun</div>
-<h1>Little Punch,<br><em>forever loved.</em></h1>
+
+<h1>Little Punch,<br><span class="dedication"><em>forever loved.</em><span class="walk-start"></span></span></h1>
+<iframe class="hero-walk" src="assets/punch-oran-mama.html" title="Punch pulling Oran Mama" aria-hidden="true" tabindex="-1"></iframe>
+<script>
+{
+ const start=document.querySelector('.walk-start'), hero=start.closest('.hero');
+ const walk=hero.querySelector('.hero-walk');
+ hero.append(walk);
+ function align(){
+   const box=start.getBoundingClientRect(), area=hero.getBoundingClientRect();
+   Object.assign(walk.style,{left:(box.left-area.left)+'px',top:(box.top-area.top)+'px',width:(area.right-box.left)+'px',height:box.height+'px'});
+ }
+ const observer=new ResizeObserver(align);
+ observer.observe(hero);
+ observer.observe(start);
+ align();
+}
+</script>
 <p class="hero-copy">A day-by-day collection of Punch's little steps, quiet cuddles and growing friendships. Explore the moments his keepers and visitors shared.</p>
 <div class="hero-actions"><a class="btn primary" id="latestBtn" href="#archive">Browse the archive ↓</a><a class="btn" href="#photoMemories">View photo memories</a></div>
 <div class="stats" aria-live="polite"><div class="stat"><strong id="statVideos">…</strong><span>Videos indexed</span></div><div class="stat"><strong id="statCreators">…</strong><span>Creators</span></div><div class="stat"><strong id="statDays">…</strong><span>Calendar days</span></div></div>
