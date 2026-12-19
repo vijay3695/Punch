@@ -34,3 +34,11 @@ This import validates record linkage, dates, IDs, schema, and audit decisions. I
 - Added `6kDxNELrEWw` as a research-only record dated November 15, 2026; visual confirmation of Punch in the footage remains pending.
 - Canonical index now contains 3,033 rows, of which 2,984 are public-calendar eligible under the website filter. Go, Punch, go! now has 7 public dated entries in November and 1 in December (December 6). The remaining 216 date-review items are not yet resolved.
 - Rebuilt daily/monthly counts from the corrected canonical index. Website cache key bumped to v23.
+
+
+## Global filming-date policy correction — 2026-12-19
+
+- Found 59 non-Cheeky records in the canonical index using `date_basis=upload-date`. These had been assigned upload dates as calendar dates under the old protocol.
+- Quarantined all 59 from the filming-date calendar: `archive_date` cleared, `date_basis` changed to `unknown`, and records retained in `archive/research/sources/LEGACY_UPLOAD_DATE_REVIEW_QUEUE.csv` for title/description/visual date re-check. 57 had been public-included; 2 were already channel-review.
+- The only remaining upload-date fallback in the public calendar is the user-approved Cheeky Punch exception. The website filter now enforces this exception and rejects upload-date records from all other creators.
+- Rebuilt daily/monthly counts from the corrected index. Public-calendar eligible rows after the correction: 2927.
