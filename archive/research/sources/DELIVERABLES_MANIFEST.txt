@@ -1,0 +1,36 @@
+PUNCH DAYS — FULL OUTSTANDING CREATOR AUDIT — DELIVERABLES MANIFEST
+===================================================================
+Generated: 2026-12-18 (audit data fetched 2026-12-17 JST)
+Source workspace: C:\Users\harsh\AppData\Local\Temp\opencode\punch-audit
+Delivery target:  C:\Users\harsh\OneDrive\Desktop\vijay\V1\Punch&Paws
+
+MASTER FILES (root of delivery folder)
+- MASTER_CREATOR_AUDIT_REGISTER.csv     27 creators, exact metric keys per spec
+- MASTER_PUNCH_CANDIDATES.csv           8,476 audited candidate rows (22 audit cols + _slug)
+- MASTER_UNRESOLVED_VIDEOS.csv          unresolved rows
+- PROPOSED_ARCHIVE_ADDITIONS.csv        2,207 NEW included rows, exact 14 archive columns
+- NEW_CREATOR_LEADS.csv                 verified / pending / rejected lead record
+- MASTER_AUDIT_SUMMARY.md               totals, per-creator register, findings, gaps, leads
+- NEW_CREATOR_LEADS_SCAN_RAW.json       raw YouTube search scan (96 hits / 48 channels)
+
+VERIFICATION (verification/)
+- VERIFICATION_REPORT.md
+- verification_issues.json
+
+PER-CREATOR FOLDERS (audit-results/<slug>/ — 27 folders × 6 files)
+- CREATOR_CATALOGUE_INVENTORY.csv
+- CREATOR_PUNCH_VIDEO_AUDIT.csv
+- CREATOR_AUDIT_REPORT.md
+- UNRESOLVED_VIDEOS.csv
+- PLAYLIST_INVENTORY.csv
+- _metrics.json
+
+Slugs:
+go-punch-go, panch-kun-diary, atsu-animal-banzai, atsu-kimama-life, cheeky-punch,
+zoo-at-home, hiro-at-sea, soreyuke-punch-kun, hidamarinomi-diary, drone-kei,
+drone-blog-4k, aozora, animal-pop, travel-japan-1m, fufufu-zakkicho, study-serafim,
+punch-safari, go-strong-punch, punch-chronicles, punchkun-channel, kae-koushiki,
+yuriwa, sarakuru-chitabi, namia-channel, punchs-journey, punchkun-gochan, punchkun-fans
+
+NOT MODIFIED: HINALEYI_PUNCH_VIDEO_INDEX.csv, HINALEYI_RESEARCH_LOG.md, sample-redesign.html,
+github/CREATOR_DIRECTORY.csv, github/PUNCH_DAYS_VIDEO_INDEX.csv (read-only reference copies in workspace)
