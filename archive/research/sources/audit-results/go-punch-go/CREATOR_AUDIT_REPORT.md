@@ -49,12 +49,12 @@
 - `commentary`: 20
 
 ## 8. Duplicates / existing archive comparison
-- Existing archive rows for this channel (GitHub `PUNCH_DAYS_VIDEO_INDEX.csv`, 2026-12-17): 8
-- Already indexed among audited candidates: 8
-- New candidate video IDs (not yet in archive): 263
+- Current canonical archive rows for this channel (2026-12-19 correction pass): 41
+- Already indexed among audited candidates: 40
+- New candidate video IDs (not yet in archive): 232
 - Duplicate video IDs inside inventory: 0 (inventory is unique by video_id)
 - Already-indexed IDs remain in the archive; the audit lists them under the same IDs with the audit-spec decision.
-- **Date-basis conflicts with existing archive rows** (archive used upload-date; audit rule requires explicit filming date):
+- **Legacy upload-date fallback rows removed from the public calendar** (filming date remains unknown):
   - YLHiKZ9x4S8: archive uses `upload-date` 2026-05-02 but audit finds no explicit filming date → research_only
   - k1TcSXHX-K8: archive uses `upload-date` 2026-06-14 but audit finds no explicit filming date → research_only
   - Vsqt1Dsq5cg: archive uses `upload-date` 2026-07-26 but audit finds no explicit filming date → research_only
@@ -71,7 +71,7 @@ No upload in the enumerated catalogue was reported unavailable in the fetched me
 - Seven legacy rows (`YLHiKZ9x4S8`, `k1TcSXHX-K8`, `Vsqt1Dsq5cg`, `cJgQTurnPKo`, `U3jB4lq3Qj4`, `EEKNQo5AnV0`, `NS6IngNoNdY`) had been assigned upload dates as filming dates. They are now research_only with blank archive dates until filming dates are independently verified.
 
 ## 11. December upload reconciliation (checked 2026-12-19)
-- The 2026-12-18 upload `6kDxNELrEWw` is recorded with its explicit filming date, **2026-11-15**; it remains pending visual confirmation and is not assigned to December 18.
+- The 2026-12-18 upload `6kDxNELrEWw` is recorded with its explicit filming date, **2026-11-15**; it remains research_only pending visual confirmation and is not assigned to December 18.
 - The 2026-12-10 upload `ckyovwVXjsI` says `Filmed: Late November 2026`. This is an approximate filming period, not an exact calendar day; it must not be placed on a guessed November date.
 - The Dec 1–9 uploads have now had several descriptions re-fetched: `gm2n7KogasM` explicitly says Dec 6; `IF_o-OlsUB4` and `qcT7hsU6kdM` do not state filming dates; `Vs00pXfYNAc` does not state a filming date. `ckyovwVXjsI` explicitly says only “Late November 2026.” Other dates must remain unresolved until evidence is found. Upload dates must not be substituted.
 - The 272-row reconciliation overlay at `GO_PUNCH_GO_MASTER_RECONCILIATION.csv` is the authoritative Go, Punch, go! row set for the master candidate file until the large master CSV can be rewritten. It contains all 272 creator rows, including the one missing from the 8,520-row master file. Use this overlay before the older master rows.
@@ -143,7 +143,7 @@ No upload in the enumerated catalogue was reported unavailable in the fetched me
 …and 160 more rows in `UNRESOLVED_VIDEOS.csv`.
 
 ## 11. Catalogue gaps & completeness statement
-**Catalogue enumeration:** `272` long-form uploads through 2026-12-18; no Shorts/Live tabs were found in the checked channel listing. **Filming-date audit completeness: NOT COMPLETE.** 236 uploads remain pending a fresh description check; one additional upload has only an approximate late-November filming period. Do not publish this creator's calendar coverage as complete. Existing archive rows for this channel used upload-date for several IDs and are flagged as date-basis conflicts.
+**Catalogue enumeration:** `272` long-form uploads through 2026-12-18; no Shorts/Live tabs were found in the checked channel listing. **Filming-date audit completeness: NOT COMPLETE.** 216 uploads remain pending a fresh description check; another 20 were reviewed but still have no exact filming date; one additional upload has only an approximate late-November filming period. Do not publish this creator's calendar coverage as complete. Existing archive rows for this channel used upload-date for several IDs and are flagged as date-basis conflicts.
 
 ## 12. Notes
 - The channel is a Punch-focused long-form documentary channel; 272 regular-video uploads are enumerated.
@@ -154,7 +154,7 @@ No upload in the enumerated catalogue was reported unavailable in the fetched me
 
 ## 12. Independent description cross-check — 2026-12-19
 
-A new cross-check used the creator's mirrored video pages on Zolotube to read the complete description text and compare it with the catalogue. Twenty-six descriptions were fully exposed and independently re-fetched in this pass; three more page loads did not expose description text and remain pending. Exact filming dates confirmed: `gm2n7KogasM` (2026-12-06), `rTmNG3szG3s` (2026-12-13), `8BJdpRbPRKA` (2026-12-13), `7fvtOy05_Zg` (2026-12-12), `7YRBB7I8Nrw` (2026-11-29), `g-9BtVRuqmQ` (2026-11-28), `kEsRAOL4Z2Q` (2026-11-27), and `6kDxNELrEWw` (2026-11-15). `ckyovwVXjsI` states only “Filmed: Late November 2026,” so no exact day is assigned. The descriptions for `IF_o-OlsUB4`, `qcT7hsU6kdM`, `Vs00pXfYNAc`, `7iUoJyvkz_U`, `HcUbYugSCOk`, `kV3dXbSSgKE`, `0t4ycRPWSvU`, `A1G4bTL_KyE`, `BsJJQRPwwTY`, `y458Oz0G-6g`, `faZWgdw3o-E`, `tLp6fSFP7ks`, `d7svjc5V5qU`, `JNKYMTSxCKk`, `SrDH2-xZvac`, `7VoSYHpZyNg`, `NS6IngNoNdY`, and `EEKNQo5AnV0` did not expose an exact filming date in the available description text. Those remain outside the dated calendar until footage or creator evidence establishes a day. Views were refreshed from the mirrored pages where exposed. No visual footage review was performed in this pass.
+A new cross-check used the creator's mirrored video pages on Zolotube to read the complete description text and compare it with the catalogue. Thirty-three descriptions were exposed and independently re-fetched from mirrored video pages in this pass. Seven recent pages were checked; four previously pending rows moved to reviewed because their visible descriptions contained no explicit filming-date statement. Exact filming dates confirmed: `gm2n7KogasM` (2026-12-06), `rTmNG3szG3s` (2026-12-13), `8BJdpRbPRKA` (2026-12-13), `7fvtOy05_Zg` (2026-12-12), `7YRBB7I8Nrw` (2026-11-29), `g-9BtVRuqmQ` (2026-11-28), `kEsRAOL4Z2Q` (2026-11-27), and `6kDxNELrEWw` (2026-11-15). `ckyovwVXjsI` states only “Filmed: Late November 2026,” so no exact day is assigned. The descriptions for `IF_o-OlsUB4`, `qcT7hsU6kdM`, `Vs00pXfYNAc`, `7iUoJyvkz_U`, `HcUbYugSCOk`, `kV3dXbSSgKE`, `0t4ycRPWSvU`, `A1G4bTL_KyE`, `BsJJQRPwwTY`, `y458Oz0G-6g`, `faZWgdw3o-E`, `tLp6fSFP7ks`, `d7svjc5V5qU`, `JNKYMTSxCKk`, `SrDH2-xZvac`, `7VoSYHpZyNg`, `NS6IngNoNdY`, and `EEKNQo5AnV0` did not expose an exact filming date in the available description text. Those remain outside the dated calendar until footage or creator evidence establishes a day. Views were refreshed from the mirrored pages where exposed. No visual footage review was performed in this pass.
 
 **Important:** This is a partial cross-check, not completion of all 272 descriptions. Current audit status: 53 reviewed / 219 pending. The remaining 219 must not be described as checked.
 
