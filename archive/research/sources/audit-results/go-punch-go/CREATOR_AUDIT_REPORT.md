@@ -7,17 +7,17 @@
 - Identity status: **confirmed**. Handle @go.punch2026 resolves to channel UCO6pAfw6EAF96MFAFqI3eNw ('Go, Punch, go!'); 272 uploads enumerated.
 - Channel title (YouTube): Go, Punch, go!
 
-## 2. Catalogue discovery (enumerated from YouTube, 2026-12-17)
+## 2. Catalogue discovery (checked through 2026-12-18)
 | Source | Result |
 |---|---|
 | Uploads playlist (`UU…`) | 272 entries |
-| Videos tab | 271 |
+| Videos tab | 272 |
 | Shorts tab | 0 |
 | Live/streams tab | 0 |
 | Playlists | 0 checked |
 
 - **Reported upload count:** (not exposed / see notes)
-- **Verified (enumerated) upload count:** 271
+- **Verified (enumerated) upload count:** 272
 - Catalogue status: **complete**
 - Regular videos: 272 enumerated / 272 reviewed · Shorts: 0 enumerated / 0 reviewed · Livestreams: 0 enumerated / 0 reviewed
 - Total uploads reviewed (individually examined, incl. candidates): 272 of 272
@@ -29,7 +29,7 @@
 | (no playlists tab) | 0 | 0 | — |
 
 ## 4. Punch candidates
-- Punch candidates identified and audited: **271** of 271 uploads
+- Punch candidates identified and audited: **272** of 272 uploads
 - Decisions: **included 34** · excluded 0 · research_only 238 · pending 0
 - Earliest verified filming date: 2026-04-04
 
