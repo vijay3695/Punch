@@ -32,5 +32,5 @@ This import validates record linkage, dates, IDs, schema, and audit decisions. I
 - Removed seven legacy Go, Punch, go! rows that had incorrectly used upload date as filming date; their `archive_date` is now blank and they remain research_only pending exact filming-date evidence.
 - Recovered the explicit November 28 filming date for `g-9BtVRuqmQ`; corrected it to included and added it to the canonical index and proposal set.
 - Added `6kDxNELrEWw` as a research-only record dated November 15, 2026; visual confirmation of Punch in the footage remains pending.
-- Canonical index now contains 3,033 rows, of which 2,984 are public-calendar eligible under the website filter. Go, Punch, go! now has 8 public dated entries in November and 1 in December (December 6). The remaining 216 date-review items are not yet resolved.
+- Canonical index now contains 3,033 rows, of which 2,984 are public-calendar eligible under the website filter. Go, Punch, go! now has 7 public dated entries in November and 1 in December (December 6). The remaining 216 date-review items are not yet resolved.
 - Rebuilt daily/monthly counts from the corrected canonical index. Website cache key bumped to v23.
