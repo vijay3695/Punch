@@ -30,7 +30,7 @@
 
 ## 4. Punch candidates
 - Punch candidates identified and audited: **272** of 272 uploads
-- Decisions: **included 34** · excluded 0 · research_only 238. Current review statuses: **reviewed 56** · **pending 216**.
+- Decisions: **included 35** · excluded 0 · research_only 237. Current review statuses: **reviewed 56** · **pending 216**.
 - Earliest verified filming date: 2026-04-04
 
 ## 5. Punch visibility & review depth
@@ -66,14 +66,18 @@
 ## 9. Inaccessible / unavailable videos
 No upload in the enumerated catalogue was reported unavailable in the fetched metadata.
 
-## 10. December upload reconciliation (checked 2026-12-19)
+## 10. Date reconciliation corrections (checked 2026-12-19)
+- `g-9BtVRuqmQ` was incorrectly held as research_only even though its description explicitly identifies November 28 filming. The source page states “November 28” and the record identifies own footage with Punch visible; decision corrected to included and archive date 2026-11-28.
+- Seven legacy rows (`YLHiKZ9x4S8`, `k1TcSXHX-K8`, `Vsqt1Dsq5cg`, `cJgQTurnPKo`, `U3jB4lq3Qj4`, `EEKNQo5AnV0`, `NS6IngNoNdY`) had been assigned upload dates as filming dates. They are now research_only with blank archive dates until filming dates are independently verified.
+
+## 11. December upload reconciliation (checked 2026-12-19)
 - The 2026-12-18 upload `6kDxNELrEWw` is recorded with its explicit filming date, **2026-11-15**; it remains pending visual confirmation and is not assigned to December 18.
 - The 2026-12-10 upload `ckyovwVXjsI` says `Filmed: Late November 2026`. This is an approximate filming period, not an exact calendar day; it must not be placed on a guessed November date.
 - The Dec 1–9 uploads have now had several descriptions re-fetched: `gm2n7KogasM` explicitly says Dec 6; `IF_o-OlsUB4` and `qcT7hsU6kdM` do not state filming dates; `Vs00pXfYNAc` does not state a filming date. `ckyovwVXjsI` explicitly says only “Late November 2026.” Other dates must remain unresolved until evidence is found. Upload dates must not be substituted.
 - The 272-row reconciliation overlay at `GO_PUNCH_GO_MASTER_RECONCILIATION.csv` is the authoritative Go, Punch, go! row set for the master candidate file until the large master CSV can be rewritten. It contains all 272 creator rows, including the one missing from the 8,520-row master file. Use this overlay before the older master rows.
 - All individual-creator commentary uploads are retained as research_only, not treated as news-channel exclusions.
 
-## 11. Unresolved items
+## 12. Unresolved items
 | video_id | title | problem | what remains |
 |---|---|---|---|
 | IF_o-OlsUB4 | 【パンチくん🐵】体調不良で検査・投薬中💧世界中から心配の声…元気になるまで待ってるよ♡ | No explicit filming date in title/description | Explicit filming-date statement from the creator or visible in-video overlay; do not infer |
@@ -83,7 +87,6 @@ No upload in the enumerated catalogue was reported unavailable in the fetched me
 | kV3dXbSSgKE | 【パンチくん🐵】大親友ができた‼️パンチをやたら気に入って葉っぱをすすめてきたよ〜♡ | No explicit filming date in title/description | Explicit filming-date statement from the creator or visible in-video overlay; do not infer |
 | BsJJQRPwwTY | 【パンチくん🐵】噛みついたオス猿に再び狙われた❗️素早く逃げたパンチだが油断できない💧 | No explicit filming date in title/description | Explicit filming-date statement from the creator or visible in-video overlay; do not infer |
 | y458Oz0G-6g | 【パンチくん🐵】近づきたい赤ちゃん猿💦急斜面で危ないよ❗️その瞬間抱き寄せてあげる兄パンチ♡感動‥ | No explicit filming date in title/description | Explicit filming-date statement from the creator or visible in-video overlay; do not infer |
-| g-9BtVRuqmQ | 【パンチくん🐵】雨に打たれひとりぼっち💧寂しいよね‥ウロウロ落ち着かない‥木をチュパチュパしてる💦 | No explicit filming date in title/description | Explicit filming-date statement from the creator or visible in-video overlay; do not infer |
 | faZWgdw3o-E | 【パンチくん🐵】すっかり群れに馴染んでる♡3猿団子になってるけどどこか普通の猿じゃない‼️ | No explicit filming date in title/description | Explicit filming-date statement from the creator or visible in-video overlay; do not infer |
 | tLp6fSFP7ks | 【パンチくん🐵】ずーっと土や板をガジガジしてる💦遊んだあとチビは母の元へ‥寂しいサインかも💧 | No explicit filming date in title/description | Explicit filming-date statement from the creator or visible in-video overlay; do not infer |
 | d7svjc5V5qU | 【パンチくん🐵】どんどん人間味が増してきたよ〜❗️こんな立ち方しちゃってるw | No explicit filming date in title/description | Explicit filming-date statement from the creator or visible in-video overlay; do not infer |
