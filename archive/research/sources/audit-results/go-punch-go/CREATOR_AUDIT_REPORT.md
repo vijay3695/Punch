@@ -35,13 +35,14 @@
 
 ## 5. Punch visibility & review depth
 - Punch visibility was accepted as `yes` only when title/description (or saved frames) explicitly describes Punch appearing in the footage; news/commentary or memorial videos about Punch without evidence of Punch on screen are retained as `research_only` unless the channel itself is a news/media outlet or the item is otherwise clearly outside scope; do not conflate an individual creator's commentary upload with a news-channel upload.
-- Every upload was individually examined through its YouTube title/description/format record; no candidate is claimed as visually watched unless frames were saved in `_raw`/`_frames`.
-- Saved visual evidence on disk: none saved for this creator (metadata/title/description review only)
+- The prior 272-row pass is **not a completed description-by-description re-audit**. The December 10 error proves that date evidence was missed. Do not treat blank `date_evidence` as proof that a description contains no filming date.
+- 236 uploads with no captured date evidence are now `review_status=pending`; their descriptions must be re-fetched and checked individually. No candidate is claimed as visually watched unless frames are saved in `_raw`/`_frames`.
+- Saved visual evidence on disk: none saved for this creator. Metadata records are not visual verification.
 
 ## 6. Date basis breakdown (audit rows)
-- `unknown`: 236
-- `description`: 34
-- `approximate-description`: 2
+- `unknown`: 236 (pending description recheck)
+- `description`: 35 (34 previously included, plus the 2026-11-15 date found on the 2026-12-18 upload)
+- `approximate-description`: 1 (late November 2026; no exact day)
 
 ## 7. Provenance breakdown (audit rows)
 - `original_footage`: 251
@@ -66,9 +67,11 @@
 No upload in the enumerated catalogue was reported unavailable in the fetched metadata.
 
 ## 10. December upload reconciliation (checked 2026-12-19)
-- The creator's channel listing includes the 2026-12-18 upload `6kDxNELrEWw`, absent from the prior 271-row inventory. Its description explicitly says the footage was filmed on 2026-11-15. It is recorded in the creator inventory and audit as research_only pending visual confirmation; it is not assigned to December 18 on the filming calendar.
-- The 2026-12-10 upload `ckyovwVXjsI` says `Filmed: Late November 2026`. The audit now preserves this approximate filming-period evidence without inventing an exact date.
-- The seven commentary-format rows formerly marked excluded in the master candidate CSV are covered by `archive/research/sources/CLASSIFICATION_OVERRIDES.csv`. That file is authoritative for the listed video IDs until the large master CSV can be rewritten. The 17 individual-creator commentary uploads are retained as research_only, not treated as a news-channel exclusion.
+- The 2026-12-18 upload `6kDxNELrEWw` is recorded with its explicit filming date, **2026-11-15**; it remains pending visual confirmation and is not assigned to December 18.
+- The 2026-12-10 upload `ckyovwVXjsI` says `Filmed: Late November 2026`. This is an approximate filming period, not an exact calendar day; it must not be placed on a guessed November date.
+- The 2026-12-01 through 2026-12-09 uploads still have no verified filming date in the current audit data. Their upload dates must not be substituted. These records remain pending.
+- The 272-row reconciliation overlay at `GO_PUNCH_GO_MASTER_RECONCILIATION.csv` is the authoritative Go, Punch, go! row set for the master candidate file until the large master CSV can be rewritten. It contains all 272 creator rows, including the one missing from the 8,520-row master file. Use this overlay before the older master rows.
+- All individual-creator commentary uploads are retained as research_only, not treated as news-channel exclusions.
 
 ## 11. Unresolved items
 | video_id | title | problem | what remains |
@@ -141,5 +144,6 @@ No upload in the enumerated catalogue was reported unavailable in the fetched me
 
 ## 12. Notes
 - The channel is a Punch-focused long-form documentary channel; 272 regular-video uploads are enumerated.
+- The user specifically requested a from-scratch audit of this creator. This report is a corrected inventory and triage baseline, not the finished audit. The remaining 236 description checks and visual verification must be completed before claiming a reliable or complete archive.
 - Provenance: channel's own zoo-visit footage unless the description cites outside sources (official X / press), in which case footage_type=commentary.
 
