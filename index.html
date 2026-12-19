@@ -109,7 +109,7 @@ footer{background:#f3e4d9;color:#79695f;padding:27px 34px;font-size:10px}
 .footer-inner{display:flex;justify-content:space-between;align-items:center;gap:20px}
 .footbrand{font:italic 19px Georgia,serif;color:#754735}
 @media(max-width:1100px){.layout{grid-template-columns:280px minmax(0,1fr)!important}.calendar{position:sticky!important;top:15px!important;order:0!important}.feed{order:0!important}}
-@media(max-width:900px){.community{padding:0 20px}.hero{gap:28px}.hero-visual{height:270px}.layout{grid-template-columns:270px minmax(0,1fr)}.video{grid-template-columns:150px minmax(0,1fr)}.toolbar{grid-template-columns:minmax(180px,1fr) 190px 150px auto}.clear-btn{display:none}}
+@media(max-width:900px){.hero{gap:28px}.hero-visual{height:270px}.layout{grid-template-columns:270px minmax(0,1fr)}.video{grid-template-columns:150px minmax(0,1fr)}.toolbar{grid-template-columns:minmax(180px,1fr) 190px 150px auto}.clear-btn{display:none}}
 @media(max-width:860px){.layout{display:flex!important;flex-direction:column!important}.calendar{order:1!important;width:100%;position:static!important}.feed{order:2!important;width:100%}}
 @media(max-width:680px){
 
@@ -210,7 +210,7 @@ footer{background:#f3e4d9;color:#79695f;padding:27px 34px;font-size:10px}
 <p class="hero-copy">A day-by-day record of Punch-kun, built from original keeper footage and independently sourced visitor recordings. Find moments by the day they were filmed, with upload dates shown separately.</p>
 <div class="hero-actions"><a class="btn primary" id="latestBtn" href="#archive">Browse the calendar <span aria-hidden="true">↓</span></a></div>
 <div class="stats" aria-live="polite">
-<div class="stat"><strong id="statVideos">…</strong><span>Videos indexed</span></div>
+<div class="stat"><strong id="statVideos">…</strong><span>Indexed records</span></div>
 <div class="stat"><strong id="statCreators">…</strong><span>Creators</span></div>
 <div class="stat"><strong id="statDays">…</strong><span>Calendar days</span></div>
 </div>
@@ -299,7 +299,7 @@ $('monthSelect').onchange=e=>{let a=e.target.value.split('-').map(Number);view=n
 $('search').oninput=e=>{q=e.target.value;pageSize=36;renderResults()};
 $('creatorFilter').onchange=e=>{creator=e.target.value;pageSize=36;renderResults()};
 $('videoTypeFilter').onchange=e=>{videoType=e.target.value;pageSize=36;renderResults()};
-async function init(){try{let r=await fetch('archive/PUNCH_DAYS_VIDEO_INDEX.csv?v=20261219-thumbnail-fallback-v26');if(!r.ok)throw Error('Archive request failed');records=parseCSV(await r.text());let dates=approved().map(r=>r.archive_date).sort();if(dates.length){END=new Date(dates.at(-1)+'T12:00:00');$('rangeNote').textContent='Timeline begins July 26, 2025 · verified video uploads and dated footage are shown separately';}let names=[...new Set(approved().map(r=>r.channel))].sort();$('creatorFilter').innerHTML='<option value="">All creators</option>'+names.map(n=>'<option value="'+esc(n)+'">'+esc(n)+'</option>').join('');$('statVideos').textContent=approved().length.toLocaleString();$('statCreators').textContent=names.length.toLocaleString();let days=Math.round((Date.UTC(END.getFullYear(),END.getMonth(),END.getDate())-Date.UTC(START.getFullYear(),START.getMonth(),START.getDate()))/86400000)+1;$('statDays').textContent=days.toLocaleString();let latest=dates.at(-1)||'2026-12-11';selected=new Date(latest+'T12:00:00');view=new Date(selected.getFullYear(),selected.getMonth(),1);render()}catch(e){$('results').innerHTML='<div class="empty"><div class="leaf">📚</div><strong>Archive could not load</strong>Please refresh the page to try again.</div>'}}
+async function init(){try{let r=await fetch('archive/PUNCH_DAYS_VIDEO_INDEX.csv?v=20261219-thumbnail-fallback-v27');if(!r.ok)throw Error('Archive request failed');records=parseCSV(await r.text());let dates=approved().map(r=>r.archive_date).sort();if(dates.length){END=new Date(dates.at(-1)+'T12:00:00');$('rangeNote').textContent='Timeline begins July 26, 2025 · verified video uploads and dated footage are shown separately';}let names=[...new Set(approved().map(r=>r.channel))].sort();$('creatorFilter').innerHTML='<option value="">All creators</option>'+names.map(n=>'<option value="'+esc(n)+'">'+esc(n)+'</option>').join('');$('statVideos').textContent=approved().length.toLocaleString();$('statCreators').textContent=names.length.toLocaleString();let days=Math.round((Date.UTC(END.getFullYear(),END.getMonth(),END.getDate())-Date.UTC(START.getFullYear(),START.getMonth(),START.getDate()))/86400000)+1;$('statDays').textContent=days.toLocaleString();let latest=dates.at(-1)||'2026-12-11';selected=new Date(latest+'T12:00:00');view=new Date(selected.getFullYear(),selected.getMonth(),1);render()}catch(e){$('results').innerHTML='<div class="empty"><div class="leaf">📚</div><strong>Archive could not load</strong>Please refresh the page to try again.</div>'}}
 init();
 </script>
 </body>
