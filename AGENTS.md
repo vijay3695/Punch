@@ -63,3 +63,8 @@ For each task, report only:
 4. Next concrete task.
 
 Do not pad the report with generic process narration. Do not claim completion of a whole creator catalogue or archive period after a partial search.
+
+
+## Source independence — mandatory
+- Do not use, link to, reproduce, credit, or imply any affiliation with `thankyou-punch.pages.dev` or the project branded “Thank You, Punch”. The Punch Days project is independent and must use only independently verified, permission-cleared source material.
+- Do not add a “Shared by the community” section or import photos/content from that site.
