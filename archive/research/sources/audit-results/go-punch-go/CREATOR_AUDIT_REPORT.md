@@ -1,16 +1,16 @@
 # Creator Audit Report — Go, Punch, go!
 
-**Audit date:** 2026-12-17 / 2026-12-18 (JST data fetched 2026-12-17; report generated 2026-12-18)
+**Audit date:** 2026-12-19 (channel catalogue checked through 2026-12-18)
 **Slug:** `go-punch-go` · **Channel:** https://www.youtube.com/@go.punch2026 · **YouTube channel ID:** UCO6pAfw6EAF96MFAFqI3eNw
 
 ## 1. Identity resolution
-- Identity status: **confirmed**. Handle @go.punch2026 resolves to channel UCO6pAfw6EAF96MFAFqI3eNw ('Go, Punch, go!'); 271 uploads enumerated.
+- Identity status: **confirmed**. Handle @go.punch2026 resolves to channel UCO6pAfw6EAF96MFAFqI3eNw ('Go, Punch, go!'); 272 uploads enumerated.
 - Channel title (YouTube): Go, Punch, go!
 
 ## 2. Catalogue discovery (enumerated from YouTube, 2026-12-17)
 | Source | Result |
 |---|---|
-| Uploads playlist (`UU…`) | 271 entries |
+| Uploads playlist (`UU…`) | 272 entries |
 | Videos tab | 271 |
 | Shorts tab | 0 |
 | Live/streams tab | 0 |
@@ -19,9 +19,9 @@
 - **Reported upload count:** (not exposed / see notes)
 - **Verified (enumerated) upload count:** 271
 - Catalogue status: **complete**
-- Regular videos: 271 enumerated / 271 reviewed · Shorts: 0 enumerated / 0 reviewed · Livestreams: 0 enumerated / 0 reviewed
-- Total uploads reviewed (individually examined, incl. candidates): 271 of 271
-- Earliest / latest upload (JST): 2026-03-21 → 2026-12-17
+- Regular videos: 272 enumerated / 272 reviewed · Shorts: 0 enumerated / 0 reviewed · Livestreams: 0 enumerated / 0 reviewed
+- Total uploads reviewed (individually examined, incl. candidates): 272 of 272
+- Earliest / latest upload (JST): 2026-03-21 → 2026-12-18
 
 ## 3. Playlists
 | Playlist | Entries | Unique IDs | Notes |
@@ -30,7 +30,7 @@
 
 ## 4. Punch candidates
 - Punch candidates identified and audited: **271** of 271 uploads
-- Decisions: **included 34** · excluded 0 · research_only 237 · pending 0
+- Decisions: **included 34** · excluded 0 · research_only 238 · pending 0
 - Earliest verified filming date: 2026-04-04
 
 ## 5. Punch visibility & review depth
@@ -39,8 +39,9 @@
 - Saved visual evidence on disk: none saved for this creator (metadata/title/description review only)
 
 ## 6. Date basis breakdown (audit rows)
-- `unknown`: 237
+- `unknown`: 236
 - `description`: 34
+- `approximate-description`: 2
 
 ## 7. Provenance breakdown (audit rows)
 - `original_footage`: 251
@@ -64,7 +65,12 @@
 ## 9. Inaccessible / unavailable videos
 No upload in the enumerated catalogue was reported unavailable in the fetched metadata.
 
-## 10. Unresolved items
+## 10. December upload reconciliation (checked 2026-12-19)
+- The creator's channel listing includes the 2026-12-18 upload `6kDxNELrEWw`, absent from the prior 271-row inventory. Its description explicitly says the footage was filmed on 2026-11-15. It is recorded in the creator inventory and audit as research_only pending visual confirmation; it is not assigned to December 18 on the filming calendar.
+- The 2026-12-10 upload `ckyovwVXjsI` says `Filmed: Late November 2026`. The audit now preserves this approximate filming-period evidence without inventing an exact date.
+- The seven commentary-format rows formerly marked excluded in the master candidate CSV are covered by `archive/research/sources/CLASSIFICATION_OVERRIDES.csv`. That file is authoritative for the listed video IDs until the large master CSV can be rewritten. The 17 individual-creator commentary uploads are retained as research_only, not treated as a news-channel exclusion.
+
+## 11. Unresolved items
 | video_id | title | problem | what remains |
 |---|---|---|---|
 | IF_o-OlsUB4 | 【パンチくん🐵】体調不良で検査・投薬中💧世界中から心配の声…元気になるまで待ってるよ♡ | No explicit filming date in title/description | Explicit filming-date statement from the creator or visible in-video overlay; do not infer |
