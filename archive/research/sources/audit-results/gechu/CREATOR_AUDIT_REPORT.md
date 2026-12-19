@@ -10,15 +10,15 @@
 | Livestreams | 0 |
 | Unclassified format | 0 |
 | Punch-related candidates | 640 |
-| Eligible videos | 281 |
+| Eligible videos | 499 |
 | Existing archive matches among eligible videos | 1 |
-| Missing videos recovered | 280 |
-| Title-based dates among eligible videos | 249 |
+| Missing videos recovered | 498 |
+| Title-based dates among eligible videos | 430 |
 | Description-based dates among eligible videos | 0 |
-| Upload-date fallbacks among eligible videos | 32 |
-| Excluded uploads | 801 |
-| Unresolved upload decisions | 346 |
-| Unresolved file records | 346 |
+| Upload-date fallbacks among eligible videos | 69 |
+| Excluded uploads | 831 |
+| Unresolved upload decisions | 98 |
+| Unresolved file records | 98 |
 | Detailed metadata extraction failures | 0 |
 | Partial metadata responses | 0 |
 | Flat listing only | 686 |
@@ -36,3 +36,7 @@ A subset of gechu thumbnails was checked before further thumbnail review was wai
 The surrounding title text and creator tags jointly identify Punch in ten clips about Oran Mama or Atomaru. Generic tags on clips about other monkeys still require footage evidence.
 
 Two July 26 birthday clips identify Punch through the activity, date and creator tags. The Ueno cart and 2024 China clips were excluded as unrelated.
+
+## Comment review
+
+Creator metadata and scene descriptions in public comments informed these decisions. Viewer identifications are supporting evidence. Original footage was not independently viewed.

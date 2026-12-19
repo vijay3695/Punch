@@ -12,6 +12,8 @@ FnF_TW8wStM explicitly states May 3, 2026 in its title. PoxZsjLD4J4 gives May 3 
 
 Public uploads total 340 across 154 regular videos and 186 Shorts. The public catalogue contains zero livestreams. Metadata extraction failures total 0.
 
-Of 225 candidate records, 177 qualified. The full catalogue has 150 exclusions and 13 unresolved records. The import includes 172 additions and five existing matches with corrections.
+Of 340 uploads, 179 qualify, 155 are excluded and 6 remain unresolved. The import includes 174 additions and five existing matches. Eligible dates come from 120 titles, 6 descriptions and 53 publication dates.
 
-Eligible date sources include 120 titles, 6 descriptions and 51 publication dates. Decisions use public metadata.
+## Comment review
+
+Creator metadata and scene descriptions in public comments informed these decisions. Viewer identifications are supporting evidence. Original footage was not independently viewed.
